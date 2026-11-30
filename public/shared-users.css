@@ -1,0 +1,34 @@
+.shared-users-toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  margin-bottom: 10px;
+}
+.panelhead.admin-panel-actions { justify-content: flex-end; }
+.shared-users-toolbar input, .shared-users-toolbar select {
+  box-sizing: border-box;
+  max-width: 100%;
+  min-width: 0;
+  height: 38px;
+  margin: 0;
+  padding: 6px 10px;
+  font-size: 14px;
+}
+.shared-users-toolbar #sharedUsersSearch { width: 280px; }
+.shared-users-toolbar select { width: 180px; }
+.shared-users-toolbar #sharedUsersRole { width: 205px; }
+.shared-users-toolbar button { margin-inline-start: auto; white-space: nowrap; }
+@media (max-width: 700px) {
+  .shared-users-toolbar #sharedUsersSearch { width: 100%; }
+  .shared-users-toolbar select { flex: 1 1 150px; }
+}
+.shared-roles{min-width:120px}.shared-roles summary,.shared-role-picker summary{display:flex;justify-content:space-between;align-items:center;gap:12px;list-style:none;cursor:pointer;color:#155c38}.shared-roles summary::-webkit-details-marker,.shared-role-picker summary::-webkit-details-marker{display:none}.shared-roles ul{padding:8px 0 0 18px;margin:0;font-size:14px;line-height:1.7}.shared-role-chevron{font-size:18px;line-height:1}.shared-roles[open] .shared-role-chevron,.shared-role-picker[open] .shared-role-chevron{transform:rotate(180deg)}.shared-role-picker{margin:14px 0;border:1px solid #c6ddcf;border-radius:6px;background:#f3fbf6}.shared-role-picker>summary{padding:10px 12px;font-weight:600;font-size:14px}.shared-role-options{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:12px;border-top:1px solid #d6e7dc;background:#fff}.shared-role-options label{display:flex;align-items:flex-start;gap:8px;font-size:14px;line-height:1.5}.shared-role-options input{width:16px;height:16px;min-height:0;margin:3px 0 0}.shared-roles summary:focus-visible,.shared-role-picker summary:focus-visible{outline:2px solid #17804d;outline-offset:3px}#sharedUsersTable small{display:block;color:#6c7f73;font-size:12px}#sharedUserForm .hr-grid{margin-top:8px}@media(max-width:800px){.shared-role-options{grid-template-columns:1fr}}
+.shared-role-guide{padding:9px 0;border-bottom:1px solid #dce9e0}.shared-role-guide summary{display:flex;justify-content:space-between;cursor:pointer;list-style:none;font-size:14px}.shared-role-guide summary::-webkit-details-marker{display:none}.shared-role-guide[open] .shared-role-chevron{transform:rotate(180deg)}.shared-role-guide p{font-size:14px;line-height:1.6;color:#52695b}
+
+.shared-user-identity {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  column-gap: 0.6em;
+}

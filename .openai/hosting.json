@@ -1,0 +1,22 @@
+{
+  "project_id": "appgprj_6afe565f3b808191a454f6b7f94dc6b3",
+  "d1": "DB",
+  "r2": "BUCKET",
+  "plugins": [
+    {
+      "id": "plugin_connector_1p_95d39881713c8191931482a62d6edff9",
+      "connector_ids": [
+        "connector_2128aebfecb84f64a069897515042a44"
+      ]
+    }
+  ],
+  "connectors": [
+    {
+      "id": "connector_2128aebfecb84f64a069897515042a44",
+      "action_selection_mode": "all"
+    }
+  ],
+  "capabilities": [
+    "mcp"
+  ]
+}

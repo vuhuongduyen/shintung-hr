@@ -1,0 +1,44 @@
+/* Screen palette: muted forest green, softened orange and low-glare surfaces.
+   Original document/PDF colours and the print layout remain independent. */
+@media screen{
+:root{--brand-green:#597861;--brand-orange:#bb8757;--blue:#3f654d;--muted:#58695e;--border:#c8d2c8;--surface:#edf0e9;color:#24372c;background:#e1e6de}
+body,main{background:#e1e6de;color:#24372c}
+aside{background:#526d59;color:#f1f4ee;border-right-color:#435d4b}
+.brand small,.navlabel,.sidefoot{color:#dbe5da}.brand,.sidefoot b{color:#f2f5ee}
+.logo{background:#edf0e8;color:#3b5b43;border-bottom-color:var(--brand-orange)}
+aside nav button{color:#f0f3eb}aside nav button:hover{background:#607c66;color:#fff}
+aside nav button.active{background:#bd895b;color:#1d2b21;box-shadow:inset 4px 0 #e5eadd}
+.tag{background:#dfe7db;color:#354f3d}
+main>header{background:#eaf0e6;border-bottom-color:#c8d2c8;border-top-color:#bb8757}
+.eyebrow,.crumb{color:#53675a}.avatar{background:#d7e3d4;color:#365640}
+.demobar{background:#eae4d6;border-color:#d6c9b6;color:#66533c}.demobar b,.demobar button{background:transparent;border-color:#bfa88a;color:#665039}
+.panel,.stat,.reportsection,.assessment-work-card,.reward-summary-card,.rules-tools,.reward-controls{background:var(--surface);border-color:#c6d1c5}
+.panelhead,.reportsection .panelhead{background:#e8ede4;border-bottom-color:#c8d2c8}
+button,.pdf-download,.rule-group-nav button{background:#eef1e9;color:#334f3e;border-color:#bdccbe}
+button:hover,.reporttabs a:hover,.report-entry:hover,.rules-links a:hover{background:#dfe8da}
+button.primary,.primary,.admin-tabs .selected,.reward-tabs .selected{background:#597861;color:#f8faf4;border-color:#47664f}
+button.primary:hover,.primary:hover{background:#47674f;color:#fff}
+button.danger{color:#943e39;border-color:#ceb3a9}
+input,select,textarea{background:#f2f4ee;color:#253b2d;border-color:#b9cabb}
+input[readonly],.reportsection input[readonly]{background:#e0e7dc;color:#425b48}
+input:focus,select:focus,textarea:focus{outline-color:#78987a;border-color:#597f60}
+input[type=checkbox],input[type=radio]{accent-color:#52755a}
+input::placeholder,textarea::placeholder{color:#6c7b70;opacity:1}
+th{background:#dfe7db;color:#4d6354}td{border-color:#d0d9cc}tbody tr:hover{background:#e4ebde}
+.note,.reward-note,.info-grid,.review-followup,.review-signing-panel{background:#e3eadc;color:#344f3a;border-color:#bfd0ba;border-left-color:#b2875c}
+.period-meta>div{background:#e5ecdf;border-color:#becdbc}.period-meta span{color:#526856}
+.period-table th,.followup-table th,.review-signing-table th{background:#dce6d7;color:#405b47}
+.period-table td,.period-table th,.followup-table td,.followup-table th,.review-signing-table td,.review-signing-table th{border-color:#b7c9b3}
+.badge.blue,.badge.green{background:#d8e5d2;color:#31583a}.badge.amber,.steps span.current{background:#eadeca;color:#75522c}.badge.red{background:#ecd8d3;color:#8d3833}
+.steps span{background:#dfe7d9;color:#4d6553}.stat strong,.reward-summary-card strong{color:#3b6545}.stat.amber strong{color:#8a5b2e}.stat.red strong{color:#9b433d}
+a,.idlink{color:#3a6247}.secondary,.hint,.subtitle,.reward-small{color:#566c5d}
+.report-entry,.reporttabs a,.rules-links a{background:#e6eddf;border-color:#becfba;color:#395c42}
+.rule-group-nav button[aria-pressed="true"]{background:#dce7d5;border-color:#728d6d;box-shadow:inset 0 3px #7d9a73}
+.formula,.reward-answer{background:#e8e4d7;color:#634f35;border-color:#c9c4b0}.reward-answer strong{color:#3b6144}
+.reward-total{background:#dce7d5}.participant-picker,.participant-panel{background:#edf1e7;border-color:#bdcfb9}
+.report-savebar{background:#e8eee2;border-color:#bdccb8}.assessment-stage .active,.decision-choice:has(input:checked),.director-grade-picker label:has(input:checked){background:#dbe7d2;border-color:#6c8a65;color:#35583c}
+.site-pagination{background:#e9eee3;border-color:#bdcdb7}.site-page-count{color:#566b58}.site-pagination .site-page-navigation button{background:#edf1e7;border-color:#c1cebc;color:#405c45}.site-pagination button[aria-current="page"]{background:#e7d9c5;border-color:#b58b5a;color:#6b4927}
+.car-language-switch{background:#e6eddf;border-color:#afc3aa}.car-language-switch button{background:transparent;color:#3d5a43}.car-language-switch button[aria-pressed="true"]{background:#55765b;color:#fff}
+#modal{background:#edf1e7;color:#253b2d;border-color:#adbfaa}#modal::backdrop{background:#18251c75}.modalhead{background:#e4ebdc;border-bottom-color:#bacbb4}
+button:focus-visible,a:focus-visible{outline-color:#906d43}
+}

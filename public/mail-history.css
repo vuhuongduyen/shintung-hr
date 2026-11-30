@@ -1,0 +1,28 @@
+#content:has(.mail-history-controls){container-type:inline-size}
+.mail-history-controls{
+ display:grid;
+ grid-template-columns:minmax(0,2fr) minmax(0,1.55fr) repeat(2,minmax(8rem,1fr)) minmax(0,1.1fr) auto;
+ gap:10px;
+ align-items:end;
+ padding:12px 16px;
+ border:1px solid #b9cebe;
+ background:#fff;
+ border-radius:9px;
+ margin:14px 0;
+}
+.mail-history-controls>div{min-width:0}
+.mail-history-controls label{display:block;font-size:13px;margin-bottom:5px}
+.mail-history-controls :is(input,select,button){box-sizing:border-box;min-width:0;height:38px}
+.mail-history-controls :is(input,select){width:100%}
+.mail-history-controls button{padding:0 14px;white-space:nowrap}
+.mail-history-table{width:100%;min-width:1000px;table-layout:fixed;border-collapse:collapse}.mail-history-table th,.mail-history-table td{border:1px solid #acc3b3;padding:12px;vertical-align:top;white-space:normal;overflow-wrap:anywhere;line-height:1.5}.mail-history-table th{background:#edf5ef;color:#37523e;font-size:12px}.mail-history-table td{font-size:13px}.mail-history-table th:nth-child(1){width:13%}.mail-history-table th:nth-child(2){width:15%}.mail-history-table th:nth-child(3){width:18%}.mail-history-table th:nth-child(4){width:17%}.mail-history-table th:nth-child(5){width:17%}.mail-history-table th:nth-child(6){width:11%}.mail-history-table th:nth-child(7){width:9%}.mail-history-table .badge{white-space:normal;line-height:1.5}.mail-history-actions{display:grid;gap:8px}.mail-history-actions button{padding:8px;font-size:12px;white-space:normal}.mail-history-pagination{display:flex;justify-content:flex-end;align-items:center;gap:14px;padding:14px;font-size:13px;flex-wrap:wrap}
+@container (max-width:820px){
+ .mail-history-controls{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@container (max-width:540px){
+ .mail-history-controls{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@container (max-width:340px){
+ .mail-history-controls{grid-template-columns:1fr}
+}
+@media(max-width:600px){.mail-history-pagination{justify-content:center}}

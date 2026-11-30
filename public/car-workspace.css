@@ -1,0 +1,94 @@
+/* Assigned CAR list: align the filters, headings and row actions on one grid. */
+#content:has(.car-workspace-filters) .pagehead .actions {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  align-items: stretch;
+  gap: .5rem;
+}
+#content:has(.car-workspace-filters) .pagehead .actions > button {
+  min-width: 7.5rem;
+  min-height: 2.5rem;
+  margin: 0;
+}
+.filters.car-workspace-filters {
+  display: grid;
+  grid-template-columns: minmax(15rem, 24rem) repeat(2, minmax(13rem, 16rem));
+  align-items: center;
+  gap: .625rem;
+  margin: 0 0 .875rem;
+}
+.filters.car-workspace-filters > :is(input, select) {
+  width: 100%;
+  min-width: 0;
+  max-width: none;
+  height: 2.5rem;
+  box-sizing: border-box;
+  margin: 0;
+}
+#assignedTable .car-workspace-table {
+  width: 100%;
+  min-width: 57rem;
+  table-layout: fixed;
+}
+.car-workspace-table th:nth-child(1) { width: 27%; }
+.car-workspace-table th:nth-child(2) { width: 17%; }
+.car-workspace-table th:nth-child(3) { width: 22%; }
+.car-workspace-table th:nth-child(n+4) { width: 17%; }
+#assignedTable .car-workspace-table :is(th, td) {
+  padding: .45rem .75rem;
+  text-align: left;
+}
+#assignedTable .car-workspace-table td {
+  vertical-align: middle;
+  font-size: .875rem;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+.car-workspace-table .idlink {
+  padding: 0;
+  margin: 0;
+  min-height: 0;
+  text-align: left;
+  line-height: inherit;
+}
+.car-workspace-table .secondary {
+  display: block;
+  margin-top: .25rem;
+  font-size: .8125rem;
+}
+.car-workspace-title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+#assignedTable .car-workspace-table td:nth-child(n+4) > button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: min(100%, 11.5rem);
+  min-height: 2rem;
+  height: auto;
+  box-sizing: border-box;
+  padding: .2rem .5rem;
+  margin: 0;
+  font-size: .875rem;
+  line-height: 1.2;
+  text-align: center;
+  white-space: normal;
+}
+.car-workspace-table td:last-child > .hint {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2rem;
+}
+@media (max-width: 900px) {
+  .filters.car-workspace-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .car-workspace-filters > input { grid-column: 1 / -1; }
+}
+@media (max-width: 540px) {
+  .filters.car-workspace-filters { grid-template-columns: minmax(0, 1fr); }
+  #content:has(.car-workspace-filters) .pagehead { flex-wrap: wrap; gap: .625rem; }
+  #content:has(.car-workspace-filters) .pagehead .actions { width: 100%; }
+  #content:has(.car-workspace-filters) .pagehead .actions > button { min-width: 0; }
+}

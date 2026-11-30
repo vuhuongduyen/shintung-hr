@@ -1,0 +1,6 @@
+main>header{position:relative;gap:14px;flex-wrap:wrap}main>header .identity{margin-left:auto}.car-language-switch{display:inline-flex;align-items:center;gap:2px;border:1px solid #bbd3bf;border-radius:6px;padding:2px;background:#fff;flex:none}.car-language-switch button{display:inline-flex;align-items:center;justify-content:center;width:auto;min-width:34px;min-height:26px;height:26px;padding:3px 9px;border:0;border-radius:4px;background:transparent;color:#49634e;font-size:12px;line-height:1.25;white-space:nowrap}.car-language-switch button[aria-pressed="true"]{background:#258642;color:#fff}.car-language-switch button:focus-visible{outline:2px solid #f68920;outline-offset:2px}html[lang="zh-Hant"] body{font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",Arial,sans-serif}html[lang="zh-Hant"] .period-actions button{white-space:normal}html[lang="zh-Hant"] .car-list-toolbar button{white-space:normal}@media(max-width:650px){main>header .identity{margin-left:0}.car-language-switch{margin-left:auto}}@media print{.car-language-switch{display:none!important}}
+
+.modalhead .car-language-switch{margin-left:auto;margin-right:8px}.modalhead h2{flex:1}html[lang="zh-Hant"] .modalhead h2{line-height:1.5}
+
+/* Avoid duplicating the same Chinese label in bilingual HR forms on screen. */
+@media screen{html[lang="zh-Hant"] .hr-zh{display:none}}

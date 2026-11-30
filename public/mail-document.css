@@ -1,0 +1,115 @@
+@media screen {
+ html:is(.mail-document,.assessment-workspace) { --mail-nav-width:clamp(140px,19vw,235px) }
+ html:is(.mail-document,.assessment-workspace) body>aside {display:flex;position:fixed;inset:0 auto 0 0;width:var(--mail-nav-width);height:100dvh;overflow:auto;z-index:10}
+ html:is(.mail-document,.assessment-workspace) body>main {width:auto;max-width:none;min-width:0;margin:0 0 0 var(--mail-nav-width)}
+ html:is(.mail-document,.assessment-workspace) body:has(>dialog[open])>main {visibility:hidden}
+ html.mail-opening main>:not(#mailOpening) {visibility:hidden}
+ html.mail-opening main>#content,html.mail-opening main>.demobar,html.mail-opening main>footer {display:none}
+ html.mail-opening main>#mailOpening {display:block;margin:1rem}
+ html:is(.mail-document,.assessment-workspace) dialog[open]{z-index:14}
+ html:is(.mail-document,.assessment-workspace) dialog.meeting-document-viewer[open]{z-index:15}
+ html:is(.mail-document,.assessment-workspace) #toast{z-index:20}
+ html:is(.mail-document,.assessment-workspace) main>#content { width:100%; max-width:none; padding-inline:clamp(8px,2vw,28px) }
+ html:is(.mail-document,.assessment-workspace) #fullReportForm.report-designed,
+ html:is(.mail-document,.assessment-workspace) :is(.car-report-heading,.report-intro,.report-designed-tabs,.car-signature-panel) { max-width:none }
+ html:is(.mail-document,.assessment-workspace) dialog[open],
+ html:is(.mail-document,.assessment-workspace) dialog#modal[open] {
+  position:fixed; inset:0 0 0 var(--mail-nav-width); width:calc(100% - var(--mail-nav-width)); height:100vh; height:100dvh;
+  min-width:0; max-width:none; max-height:none; margin:0; padding:0;
+  box-sizing:border-box; border:0; border-radius:0; overflow:auto;
+ }
+ html:is(.mail-document,.assessment-workspace) #modalBody {width:100%;max-width:none}
+ html:is(.mail-document,.assessment-workspace) #modalBody>.modalbody {padding:clamp(10px,2vw,28px);min-width:0}
+ html:is(.mail-document,.assessment-workspace) #modalBody>.modalhead {position:sticky;top:0;z-index:8}
+ html:is(.mail-document,.assessment-workspace) .assessment-car-attachment .meeting-document-body,
+ html:is(.mail-document,.assessment-workspace) .assessment-car-attachment .review-report-scroll {max-height:none;overflow:visible}
+ .assessment-car-attachment,.review-report-scroll section[data-sheet],
+ .review-report-scroll .car-signature-panel,.car-signature-list>section.car-signature-group {
+  padding:0;min-height:0;min-width:0;
+ }
+ .car-signature-panel>.car-signature-list {
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));
+ }
+ .car-signature-group {overflow-wrap:break-word;word-break:normal}
+ .car-signature-group>h3 {white-space:normal}
+ html:is(.mail-document,.assessment-workspace) [data-sheet] {scroll-margin-top:5.5rem}
+ html:is(.mail-document,.assessment-workspace) .assessment-work-form .formfoot,html:is(.mail-document,.assessment-workspace) .mail-summary-actions {
+  position:fixed;z-index:7;bottom:0;left:var(--mail-nav-width);right:0;
+  margin:0;padding:.65rem clamp(.5rem,2vw,1.5rem);border-top:1px solid #abc5b6;background:#f4faf5;
+  display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:.5rem
+ }
+ html:is(.mail-document,.assessment-workspace) :is(.modalbody,.direct-document):has(.assessment-work-form,.mail-summary-actions){padding-bottom:9rem!important}
+ html:is(.mail-document,.assessment-workspace) .mail-sign-status {margin-right:auto;font-size:.9rem}
+ @media(max-width:600px){
+  html:is(.mail-document,.assessment-workspace) {--mail-nav-width:clamp(6.7rem,24vw,8.5rem)}
+  html:is(.mail-document,.assessment-workspace) body>aside {padding:.5rem .28rem}
+  html:is(.mail-document,.assessment-workspace) aside .brand-copy,html:is(.mail-document,.assessment-workspace) aside .sidefoot,html:is(.mail-document,.assessment-workspace) aside .navlabel {display:none}
+  html:is(.mail-document,.assessment-workspace) aside #nav {display:block}
+  html:is(.mail-document,.assessment-workspace) aside #nav button,html:is(.mail-document,.assessment-workspace) aside #nav summary {padding:.4rem .2rem;font-size:.78rem;white-space:normal}
+  html:is(.mail-document,.assessment-workspace) aside .navicon {display:none}
+  html:is(.mail-document,.assessment-workspace) .assessment-work-form .formfoot button {padding:.4rem .5rem;font-size:.85rem}
+
+  .review-report-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  html:is(.mail-document,.assessment-workspace) .assessment-work-form .formgrid {grid-template-columns:minmax(0,1fr)}
+ }
+}
+#mailOpening{display:none}
+
+.hr-reward-entry {padding:1rem;border:1px solid #a7c5b3;border-radius:.5rem;background:#f4faf5}
+.hr-reward-entry form {display:grid;gap:.5rem;max-width:55rem}
+.hr-reward-entry textarea,.hr-reward-entry select {width:100%;min-width:0}
+.examiner-results label,.reward-original .reward-condition{display:flex;align-items:baseline;gap:.55rem;margin:0;padding:.48rem .25rem;font-weight:normal}
+.examiner-results input[type=radio],.reward-original input[type=checkbox]{width:1rem;height:1rem;flex:none}
+.reward-original{color:inherit;background:white;padding:.3rem}
+.reward-original h3{font-weight:700;margin:0;padding:.6rem .25rem;border-bottom:1px solid currentColor}
+.reward-original>.reward-condition{border-bottom:1px solid #c6cfc8}
+.reward-original table{width:100%;border-collapse:collapse}
+.reward-original [hidden]{display:none}
+.reward-original textarea,.reward-original input[type=number]{display:block;width:100%;box-sizing:border-box}
+
+/* STC-FR-04-07 uses the same role frames in the mail reader and the CAR workspace. */
+.assessment-role-list{display:grid;gap:.7rem;min-width:0}
+.assessment-role-frame{min-height:0;min-width:0;padding:0;background:#fff;border:1px solid #aabbb0;border-radius:6px}
+.assessment-role-frame.is-current{border-color:#58846b}
+.assessment-role-frame>header{height:auto;min-height:0;display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:.25rem .65rem;background:#edf3ef;border:0;border-bottom:1px solid #c8d6cc;border-radius:5px 5px 0 0;padding:.5rem .8rem;color:#203f31}
+.assessment-role-frame.is-current>header{background:#dfede3;box-shadow:inset 3px 0 #397353}
+.assessment-role-frame>header h3,.assessment-role-body h4{margin:0;font-size:1rem}
+.assessment-role-frame>header span{font-size:.875rem}
+.assessment-role-body{padding:.65rem .8rem;min-width:0}
+.assessment-role-body p,.assessment-role-body h3,.assessment-role-body h4{margin:.25rem 0 .4rem}
+.assessment-role-body .assessment-meta{color:#4d6155;font-size:.875rem}
+.assessment-role-body .formgrid{gap:.6rem .9rem;margin:0 0 .6rem}
+.assessment-role-body .formgrid>div{min-width:0}
+.assessment-role-body textarea{min-height:3.3rem}
+.assessment-role-body :is(#aw_reference,#aw_links){min-height:2.6rem}
+.assessment-role-body fieldset{min-inline-size:0}
+.assessment-role-body .examiner-results{border:0;margin:0 0 .65rem;padding:0}
+.assessment-role-body .examiner-results legend,.assessment-risk-input legend{font-size:.875rem;font-weight:700;padding:0}
+.assessment-role-body .examiner-results label{padding:.25rem 0}
+.assessment-risk-line{display:flex;gap:.25rem .65rem;flex-wrap:wrap;align-items:baseline;font-size:.875rem;line-height:1.5;font-variant-numeric:tabular-nums}
+.assessment-risk-input{width:fit-content;max-width:100%;padding:0;margin:.3rem 0 .7rem;border:0}
+.assessment-risk-input>div{display:grid;grid-template-columns:repeat(4,minmax(0,3.9rem));gap:.35rem}
+.assessment-risk-input label{margin:0;min-width:0;font-size:.8rem}
+.assessment-risk-input label span{display:block;margin-bottom:.15rem}
+.assessment-risk-input input{width:100%;min-width:0;box-sizing:border-box;height:2rem;padding:.2rem .35rem;text-align:center;font-variant-numeric:tabular-nums}
+.assessment-risk-input input[readonly]{background:#eaf3ed;font-weight:700}
+#hrRewardDossier{padding:0;min-height:0}
+.assessment-role-record>td:first-child>h3{background:#e7efe9;border-left:3px solid #568469;padding:.35rem .55rem}
+.assessment-document table.assessment-rpn{width:auto;max-width:100%;margin:.35rem 0 .65rem;table-layout:auto}
+.assessment-document .assessment-rpn :is(th,td){width:auto;padding:.18rem .4rem;line-height:1.3;font-variant-numeric:tabular-nums}
+@media(max-width:700px){
+ .assessment-role-frame>header,.assessment-role-body{padding:.45rem .55rem}
+ .assessment-role-body .formgrid{grid-template-columns:minmax(0,1fr)}
+ .assessment-document .assessment-role-record>td{display:block;width:100%;box-sizing:border-box}
+ .assessment-document .assessment-role-record{display:table-row}
+ .assessment-document .assessment-role-record .assessment-signature{text-align:left;margin:0;padding:.3rem .55rem}
+ .assessment-document .assessment-role-record .assessment-signature>*{display:inline-block;margin:.1rem .3rem}
+ .assessment-document .assessment-sections,.assessment-document .assessment-sections>tbody,.assessment-document .assessment-sections>tbody>tr{display:block;width:100%}
+ .assessment-document .assessment-sections>tbody>tr>th,.assessment-document .assessment-sections>tbody>tr>td{display:block;width:100%;box-sizing:border-box}
+ .assessment-document .assessment-sections>colgroup{display:none}
+}
+
+.assessment-work-form .formfoot[hidden], .assessment-return-panel[hidden] { display: none !important; }
+.assessment-return-panel { margin: 1rem 0; padding: 1rem; border: 1px solid #98b1a5; border-radius: .5rem; background: white; }
+.assessment-return-panel textarea { width: 100%; box-sizing: border-box; }
+.assessment-return-panel .actions { justify-content: flex-end; flex-wrap: wrap; }

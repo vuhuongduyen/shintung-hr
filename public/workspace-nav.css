@@ -1,0 +1,29 @@
+aside #nav{display:flex;flex-direction:column;gap:8px;overflow:visible;min-height:0;margin-top:0;flex:1}
+.workspace-nav-group{min-height:0;display:block;border-radius:7px;background:#496550;border:1px solid #6b856b;overflow:hidden}
+.workspace-nav-group>summary{display:flex;align-items:center;justify-content:space-between;gap:10px;list-style:none;padding:11px 12px;cursor:pointer;color:#f2f5ed;font-size:14px;font-weight:700;letter-spacing:.5px}
+.workspace-nav-group>summary::-webkit-details-marker{display:none}
+.workspace-nav-group>summary:hover{background:#5b7961}
+.workspace-chevron{font-size:18px;transition:transform .12s ease}
+.workspace-nav-group:not([open]) .workspace-chevron{transform:rotate(-90deg)}
+.workspace-nav-group>summary:focus-visible{outline:2px solid #d3ab7b;outline-offset:-3px}
+.workspace-nav-children{overflow-y:auto;max-height:calc(100vh - 385px);min-height:0;padding:4px 5px 6px;background:#526d59;scrollbar-width:thin;scrollbar-color:#91a68a #526d59}
+aside #nav .workspace-nav-children button{display:flex;align-items:flex-start;font-size:13px;line-height:1.4;padding:9px 9px 9px 13px;margin:2px 0;min-height:35px;font-weight:500;letter-spacing:0}
+aside #nav .workspace-nav-children .navicon{width:23px;flex:0 0 23px}
+aside #nav .workspace-top-link{display:flex;align-items:center;min-height:44px;margin:0;padding:11px 12px;font-size:14px;font-weight:700;border:1px solid #6b856b;line-height:1.4}
+.workspace-shared-nav{border-top:1px solid #7e927c;padding-top:10px;margin-top:2px}
+aside #nav .workspace-shared-nav button{border-color:transparent;font-weight:500}
+.brand small{letter-spacing:1px;line-height:1.4}.goals-workspace aside .sidefoot>b,.goals-workspace aside .sidefoot>p{display:none}
+.goals-welcome .panelbody{padding:18px}.goals-welcome .panelbody p:first-child{margin-top:0}
+@media(max-height:700px) and (min-width:701px){aside{padding-top:20px;padding-bottom:16px}.navlabel{margin-top:22px}.workspace-nav-children{max-height:calc(100vh - 320px)}.sidefoot{padding-top:10px;padding-bottom:0}}
+@media(max-width:700px){aside #nav{display:block;overflow:visible}aside #nav>*{margin:8px 0}.workspace-nav-children{max-height:230px}.workspace-shared-nav{padding-top:8px}}
+@media print{.workspace-nav-group,.workspace-top-link,.workspace-shared-nav{display:none!important}}
+
+.brand .logo{flex-shrink:0}.brand-copy{min-width:0;font-size:12px;line-height:1.45;letter-spacing:.3px}.brand-copy>span{display:block}.brand .brand-copy small{font-size:10px;letter-spacing:0;margin-top:4px;font-weight:500;line-height:1.4}
+
+/* Shared typography and icon alignment across all main workspace menus. */
+aside #nav>.workspace-top-link,aside #nav>.workspace-nav-group>summary{font-family:Arial,sans-serif;font-size:.875rem;font-weight:700;line-height:1.4;letter-spacing:.5px;box-sizing:border-box;text-align:left}
+aside #nav>.workspace-nav-group>summary{min-height:42px}
+aside #nav>.workspace-nav-group>summary>span:first-child{display:flex;align-items:center;min-width:0;flex:1}
+aside #nav>.workspace-top-link>.navicon,aside #nav>.workspace-nav-group>summary .navicon{display:inline-flex;align-items:center;justify-content:flex-start;width:23px;flex:0 0 23px;font-size:14px;line-height:1}
+aside #nav>.workspace-nav-group>summary .navicon svg{display:block;flex:none}
+aside #nav .workspace-nav-children button{font-family:Arial,sans-serif;font-size:.875rem}
