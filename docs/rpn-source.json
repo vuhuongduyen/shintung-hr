@@ -1,0 +1,267 @@
+{
+  "id": "rpn-spd-20261121",
+  "source": {
+    "filename": "Diem S P D.xls",
+    "sha256": "f48d0b598cd864aeeffd87d5116e32826ab0f4e42f0416096cd2f34f4be5d5dc"
+  },
+  "dimensions": {
+    "sev": {
+      "sheet": "Severity",
+      "range": "Severity!B3:D12",
+      "rows": [
+        {
+          "id": "sev10",
+          "score": 10,
+          "label": "Nguy hiểm, không có cảnh báo: ảnh hưởng vận hành an toàn",
+          "effect": "Hazardous without warning",
+          "original": "Very high severity ranking when a potential failure mode affects safe system operation without warning",
+          "source": "Severity!B3:D3"
+        },
+        {
+          "id": "sev9",
+          "score": 9,
+          "label": "Nguy hiểm, có cảnh báo: ảnh hưởng vận hành an toàn",
+          "effect": "Hazardous with warning",
+          "original": "Very high severity ranking when a potential failure mode affects safe system operation with warning",
+          "source": "Severity!B4:D4"
+        },
+        {
+          "id": "sev8",
+          "score": 8,
+          "label": "Hệ thống không hoạt động, hư hỏng nghiêm trọng nhưng không ảnh hưởng an toàn",
+          "effect": "Very High",
+          "original": "System inoperable with destructive failure without compromising safety",
+          "source": "Severity!B5:D5"
+        },
+        {
+          "id": "sev7",
+          "score": 7,
+          "label": "Hệ thống không hoạt động, gây hư hỏng thiết bị",
+          "effect": "High",
+          "original": "System inoperable with equipment damage",
+          "source": "Severity!B6:D6"
+        },
+        {
+          "id": "sev6",
+          "score": 6,
+          "label": "Hệ thống không hoạt động, gây hư hỏng nhỏ",
+          "effect": "Moderate",
+          "original": "System inoperable with minor damage",
+          "source": "Severity!B7:D7"
+        },
+        {
+          "id": "sev5",
+          "score": 5,
+          "label": "Hệ thống không hoạt động nhưng không gây hư hỏng",
+          "effect": "Low",
+          "original": "System inoperable without damage",
+          "source": "Severity!B8:D8"
+        },
+        {
+          "id": "sev4",
+          "score": 4,
+          "label": "Hệ thống vẫn hoạt động nhưng suy giảm hiệu năng đáng kể",
+          "effect": "Very Low",
+          "original": "System operable with significant degradation of performance",
+          "source": "Severity!B9:D9"
+        },
+        {
+          "id": "sev3",
+          "score": 3,
+          "label": "Hệ thống hoạt động với một phần hiệu năng suy giảm",
+          "effect": "Minor",
+          "original": "System operable with some degradation of performance",
+          "source": "Severity!B10:D10"
+        },
+        {
+          "id": "sev2",
+          "score": 2,
+          "label": "Hệ thống hoạt động, chỉ bị ảnh hưởng rất nhỏ",
+          "effect": "Very Minor",
+          "original": "System operable with minimal interference",
+          "source": "Severity!B11:D11"
+        },
+        {
+          "id": "sev1",
+          "score": 1,
+          "label": "Không có ảnh hưởng",
+          "effect": "None",
+          "original": "No effect",
+          "source": "Severity!B12:D12"
+        }
+      ]
+    },
+    "prob": {
+      "sheet": "Probability",
+      "range": "Probability!B3:D12",
+      "rows": [
+        {
+          "id": "prob10",
+          "score": 10,
+          "label": "Rất cao: hơn 1 lỗi trên 2 cơ hội",
+          "effect": "Very High:  Failure is almost inevitable",
+          "original": ">1 in 2",
+          "source": "Probability!B3:D3"
+        },
+        {
+          "id": "prob9",
+          "score": 9,
+          "label": "1 lỗi trên 3 cơ hội",
+          "effect": "Very High:  Failure is almost inevitable",
+          "original": "1 in 3",
+          "source": "Probability!B4:D4"
+        },
+        {
+          "id": "prob8",
+          "score": 8,
+          "label": "1 lỗi trên 8 cơ hội",
+          "effect": "High:  Repeated failures",
+          "original": "1 in 8",
+          "source": "Probability!B5:D5"
+        },
+        {
+          "id": "prob7",
+          "score": 7,
+          "label": "1 lỗi trên 20 cơ hội",
+          "effect": "High:  Repeated failures",
+          "original": "1 in 20",
+          "source": "Probability!B6:D6"
+        },
+        {
+          "id": "prob6",
+          "score": 6,
+          "label": "1 lỗi trên 80 cơ hội",
+          "effect": "Moderate:  Occasional failures",
+          "original": "1 in 80",
+          "source": "Probability!B7:D7"
+        },
+        {
+          "id": "prob5",
+          "score": 5,
+          "label": "1 lỗi trên 400 cơ hội",
+          "effect": "Moderate:  Occasional failures",
+          "original": "1 in 400",
+          "source": "Probability!B8:D8"
+        },
+        {
+          "id": "prob4",
+          "score": 4,
+          "label": "1 lỗi trên 2.000 cơ hội",
+          "effect": "Moderate:  Occasional failures",
+          "original": "1 in 2,000",
+          "source": "Probability!B9:D9"
+        },
+        {
+          "id": "prob3",
+          "score": 3,
+          "label": "1 lỗi trên 15.000 cơ hội",
+          "effect": "Low:  Relatively few failures",
+          "original": "1 in 15,000",
+          "source": "Probability!B10:D10"
+        },
+        {
+          "id": "prob2",
+          "score": 2,
+          "label": "1 lỗi trên 150.000 cơ hội",
+          "effect": "Low:  Relatively few failures",
+          "original": "1 in 150,000",
+          "source": "Probability!B11:D11"
+        },
+        {
+          "id": "prob1",
+          "score": 1,
+          "label": "Rất hiếm: ít hơn 1 lỗi trên 1.500.000 cơ hội",
+          "effect": "Remote:  Failure is unlikely",
+          "original": "<1 in 1,500,000",
+          "source": "Probability!B12:D12"
+        }
+      ]
+    },
+    "det": {
+      "sheet": "Detectability",
+      "range": "Detectability!B3:D12",
+      "rows": [
+        {
+          "id": "det10",
+          "score": 10,
+          "label": "Không thể phát hiện nguyên nhân/cơ chế và dạng lỗi bằng biện pháp kiểm soát thiết kế",
+          "effect": "Absolute Uncertainty",
+          "original": "Design control cannot detect potential cause/mechanism and subsequent failure mode",
+          "source": "Detectability!B3:D3"
+        },
+        {
+          "id": "det9",
+          "score": 9,
+          "label": "Khả năng phát hiện cực kỳ thấp",
+          "effect": "Very Remote",
+          "original": "Very remote chance the design control will detect potential cause/mechanism and subsequent failure mode",
+          "source": "Detectability!B4:D4"
+        },
+        {
+          "id": "det8",
+          "score": 8,
+          "label": "Khả năng phát hiện rất xa/thấp",
+          "effect": "Remote",
+          "original": "Remote chance the design control will detect potential cause/mechanism and subsequent failure mode",
+          "source": "Detectability!B5:D5"
+        },
+        {
+          "id": "det7",
+          "score": 7,
+          "label": "Khả năng phát hiện rất thấp",
+          "effect": "Very Low",
+          "original": "Very low chance the design control will detect potential cause/mechanism and subsequent failure mode",
+          "source": "Detectability!B6:D6"
+        },
+        {
+          "id": "det6",
+          "score": 6,
+          "label": "Khả năng phát hiện thấp",
+          "effect": "Low",
+          "original": "Low chance the design control will detect potential cause/mechanism and subsequent failure mode",
+          "source": "Detectability!B7:D7"
+        },
+        {
+          "id": "det5",
+          "score": 5,
+          "label": "Khả năng phát hiện trung bình",
+          "effect": "Moderate",
+          "original": "Moderate chance the design control will detect potential cause/mechanism and subsequent failure mode",
+          "source": "Detectability!B8:D8"
+        },
+        {
+          "id": "det4",
+          "score": 4,
+          "label": "Khả năng phát hiện khá cao",
+          "effect": "Moderately High",
+          "original": "Moderately High chance the design control will detect potential cause/mechanism and subsequent failure mode",
+          "source": "Detectability!B9:D9"
+        },
+        {
+          "id": "det3",
+          "score": 3,
+          "label": "Khả năng phát hiện cao",
+          "effect": "High",
+          "original": "High chance the design control will detect potential cause/mechanism and subsequent failure mode",
+          "source": "Detectability!B10:D10"
+        },
+        {
+          "id": "det2",
+          "score": 2,
+          "label": "Khả năng phát hiện rất cao",
+          "effect": "Very High",
+          "original": "Very high chance the design control will detect potential cause/mechanism and subsequent failure mode",
+          "source": "Detectability!B11:D11"
+        },
+        {
+          "id": "det1",
+          "score": 1,
+          "label": "Biện pháp kiểm soát thiết kế sẽ phát hiện được nguyên nhân/cơ chế và dạng lỗi",
+          "effect": "Almost Certain",
+          "original": "Design control will detect potential cause/mechanism and subsequent failure mode",
+          "source": "Detectability!B12:D12"
+        }
+      ]
+    }
+  }
+}
