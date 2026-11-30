@@ -1,0 +1,27 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert/strict');
+const context={localStorage:{getItem:()=>null},Map,Number,Math,queueMicrotask};
+vm.createContext(context);
+vm.runInContext(fs.readFileSync('public/pagination.js','utf8').split("const pagerContent=")[0],context);
+const run=s=>vm.runInContext(s,context);
+assert.deepEqual(JSON.parse(JSON.stringify(run('sitePageBounds(23,5,5)'))),{total:23,size:5,pages:5,page:5,start:20,end:23});
+assert.equal(run('sitePageBounds(23,99,10).page'),3);
+assert.equal(run('sitePageBounds(0,-1,10).page'),1);
+assert.equal(run('sitePageBounds(0,1,10).end'),0);
+assert.equal(run('sitePageBounds(20,2,10).pages'),2);
+assert.equal(run('sitePageBounds(23,1,7).size'),7);
+assert(run('sitePagerScreenSize(1200,1600,90,300)')>run('sitePagerScreenSize(600,400,150,300)'));
+assert.equal(run('sitePageBounds(23,1,0).size'),10);
+const rows=Array.from({length:23},(_,i)=>({textContent:'CAR '+i,attrs:{},setAttribute(k,v){this.attrs[k]=v},removeAttribute(k){delete this.attrs[k]},hasAttribute(k){return k in this.attrs}}));
+context.rows=rows;
+run('sitePagerRenderBar=()=>{}; var state={rows,page:3,size:10,top:{},bottom:{}}; sitePagerApply(state)');
+assert.equal(rows.filter(r=>!r.hasAttribute('data-page-hidden')).length,3);
+assert.equal(rows[20].hasAttribute('data-page-hidden'),false);
+assert.equal(rows.length,23); // All filtered rows remain available to PDF export.
+run('state.rows=rows.slice(0,2);sitePagerApply(state)');
+assert.equal(run('state.page'),1);
+assert.equal(run('state.rows.filter(row=>!row.hasAttribute("data-page-hidden")).length'),2);
+run("page='cars';sitePagerStates.set('cars:table:0',{page:3});sitePagerStates.set('mail:inbox:table:0',{page:2});sitePagerResetCurrent()");
+assert.equal(run("sitePagerStates.get('cars:table:0').page"),1);
+assert.equal(run("sitePagerStates.get('mail:inbox:table:0').page"),2);
+assert(fs.readFileSync('public/pagination.css','utf8').includes('@media print'));
+console.log('PASS: bounds, last/empty pages, allowed sizes, visible rows, retained full PDF data, clamp after filtering, independent menu state, print rules.');

@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import vm from 'node:vm';
+const source=fs.readFileSync(new URL('../../public/employee-evaluation.js',import.meta.url),'utf8');
+const fn=source.slice(source.indexOf('function hrOwnAssignments('),source.indexOf('function bindHrEvaluationButtons('));
+const user={email:'me@example.test',isEvaluator:true};
+const context={hrSession:{user},esc:String};vm.createContext(context);vm.runInContext(fn+'\nthis.select=hrOwnAssignments;this.buttons=hrEvaluationButtons;',context);
+const c={id:'case',state:'issued',assignments:[{id:'own',email:'ME@EXAMPLE.TEST',group:0,state:'waiting'},{id:'other',email:'other@example.test',group:1,state:'waiting'}]};
+test('evaluation action exposes only own assignments of released records',()=>{assert.deepEqual(Array.from(context.select(c,user),a=>a.id),['own']);for(const state of ['draft','superseded'])assert.equal(context.select({...c,state},user).length,0);assert.equal(context.select(c,{...user,isEvaluator:false}).length,0);assert.equal(context.select(c,{email:''}).length,0);});
+test('buttons target individual own forms including submitted history',()=>{assert.match(context.buttons(c),/data-hr-evaluator-assignment="own"/);assert.doesNotMatch(context.buttons(c),/assignment="other"/);assert.match(context.buttons({...c,state:'approved'}),/Phiếu đánh giá/);});
+test('no dedicated menu; existing list binds the permission-aware buttons',()=>{assert.doesNotMatch(source,/\['assigned','Phiếu được giao'\]/);assert.match(source,/\$\{hrEvaluationButtons\(c\)\}/);assert.match(source,/bindHrBulkSelection\(\);bindHrEvaluationButtons\(\);/);});

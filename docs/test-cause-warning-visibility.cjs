@@ -1,0 +1,13 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert/strict');
+const values={how:'Khách hàng phát hiện 42 hộp nhầm trong 2 thùng.',why:'Hai loại hộp để chung nên thủ kho lấy nhầm hộp.',causeExplanation:'Giải trình đã lưu'},listeners={};let panel;
+const field=name=>({name,parentNode:{append(){},after(node){panel=node;}},after(){},setAttribute(){},removeAttribute(){}}),how=field('how'),why=field('why');
+const form={querySelector(s){return s==='#r_how'?how:s==='#r_why'?why:null},addEventListener(name,fn){listeners[name]=fn}};
+const ctx=vm.createContext({reportDraft:{locked:false},esc:s=>s,FormData:class{constructor(){return Object.entries(values)}},setTimeout:fn=>fn(),clearTimeout(){},document:{createElement(){return {append(child){this.child=child;},querySelector(){return this.message||(this.message={innerHTML:''})}}}}});
+vm.runInContext(fs.readFileSync('public/cause-policy-core.js','utf8'),ctx);
+const ui=fs.readFileSync('public/cause-policy-ui.js','utf8');vm.runInContext(ui.slice(0,ui.indexOf('const reportBeforeCausePolicy')),ctx);ctx.mountCauseWarnings({report:{...values}},form);
+assert.equal(panel.child.name,'causeExplanation');
+assert.equal(panel.child.value,values.causeExplanation);assert.equal(panel.child.readOnly,true);
+assert.deepEqual(listeners,{});assert.equal(form.refreshCauseWarnings,undefined);
+panel=null;ctx.mountCauseWarnings({report:{how:'Lẫn hộp',why:'Nhầm lẫn'}},form);
+assert.equal(panel,null);assert.deepEqual(listeners,{});
+console.log('PASS: entering or editing a report installs no cause warnings and retains previously saved explanations');

@@ -1,0 +1,9 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import * as H from '../../lib/hr-domain.mjs';
+const src=fs.readFileSync(new URL('../../app/api/hr/[...action]/route.ts',import.meta.url),'utf8');
+const block=src.slice(src.indexOf(" else if(path==='case-sample'){"),src.indexOf(" else if(path==='case-create'||path==='due-drafts'){"));
+const run=new Function('a','get','all','H','U','rules','mutate',`return (async()=>{let result,input={requestId:'sample-request'};${block.replace(" else if(path==='case-sample')",'if(true)').replaceAll(':any','')}return result;})()`);
+test('sample endpoint denies nonowners and does not duplicate an existing sample',async()=>{let writes=0;const get=async()=>({value:{id:'existing'}});await assert.rejects(run({isOwner:false,isEvaluator:true},get,null,H,null,null,()=>writes++),/FORBIDDEN/);assert.deepEqual(await run({id:'owner',isOwner:true,isEvaluator:true},get,null,H,null,null,()=>writes++),{id:'UI-SAMPLE-owner',alreadyExists:true});assert.equal(writes,0);});
+test('sample creation assigns only requesting owner and never signs or queues email',async()=>{let saved;const employee={id:'TESTVIDEO001',name:'Nguyễn Văn Mẫu'};const person={id:'me',email:'me@test',name:'Owner'};const helper={...H,buildDraftCase:()=>({employee,assignments:[{id:'own',email:person.email,state:'draft'}],events:[]})};await run({id:'owner',email:person.email,isOwner:true,isEvaluator:true},async(dataset,id)=>dataset==='employees'?{value:employee}:null,async()=>[person],helper,{hasDirectoryRole:()=>true},{},async(...args)=>{saved=args;return {id:args[1]}});const c=saved[2];assert.equal(c.testMode,true);assert.equal(c.uiSample,true);assert.equal(c.state,'issued');assert.equal(c.assignments[0].state,'waiting');assert.equal(c.hrSignature,undefined);assert.equal(c.releaseSignature,undefined);assert.equal(c.lastMailIds,undefined);assert.equal(saved.length,7);});

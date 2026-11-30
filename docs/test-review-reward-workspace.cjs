@@ -1,0 +1,12 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const nav={innerHTML:''},crumb={textContent:''},heading={textContent:''},subtitle={textContent:''};let tabs=null,reviewCalls=0,rewardCalls=0,focused=false;
+const header={querySelector:s=>s==='h1'?heading:subtitle,after:t=>tabs=t};
+const ctx=vm.createContext({page:'overview',navs:[['reviews','x','Review tháng'],['rewards','x','Khen thưởng']],state:{cars:[{id:170,status:4}],reviews:[{id:'one'}],rewards:[]},document:{createElement:()=>({setAttribute(){},remove(){tabs=null},querySelectorAll(){return this.buttons||=( [...this.innerHTML.matchAll(/data-review-reward-tab="([^"]+)"/g)].map(m=>({dataset:{reviewRewardTab:m[1]}})));}})},$:s=>s==='#content .pagehead'?header:s==='#nav'?nav:s==='#crumb'?crumb:s==='#reviewRewardTabs'?tabs:{focus(){focused=true}},renderWorkspaceNav:()=>'<button data-nav-route="reviews">Review tháng</button><button data-nav-route="rewards">Khen thưởng</button><button data-nav-route="assigned">CAR</button>',reviews(){reviewCalls++},rewardPage(){rewardCalls++},render(){if(ctx.page==='reviews')ctx.reviews();if(ctx.page==='rewards')ctx.rewardPage();},go:p=>{ctx.page=p;ctx.render();}});
+const before=JSON.stringify(ctx.state);vm.runInContext(fs.readFileSync('public/review-reward-workspace.js','utf8'),ctx);
+assert.doesNotMatch(nav.innerHTML,/data-nav-route="rewards"/);assert.match(nav.innerHTML,/Review & Khen thưởng/);assert.match(nav.innerHTML,/data-nav-route="assigned"/);
+ctx.go('reviews');assert.equal(reviewCalls,1);assert.match(tabs.innerHTML,/data-review-reward-tab="reviews" class="selected"/);assert.equal(heading.textContent,'Review & Khen thưởng');assert.equal(crumb.textContent,'CAR / Review & Khen thưởng');
+tabs.querySelectorAll()[1].onclick();assert.equal(focused,true);assert.equal(ctx.page,'rewards');assert.equal(rewardCalls,1);assert.match(tabs.innerHTML,/data-review-reward-tab="rewards" class="selected"/);assert.match(nav.innerHTML,/class="active"/);
+ctx.rewardPage();assert.equal(rewardCalls,2);assert.match(tabs.innerHTML,/data-review-reward-tab="rewards" class="selected"/);
+ctx.page='cars';ctx.openReviewRewardWorkspace();assert.equal(ctx.page,'rewards');
+assert.equal(JSON.stringify(ctx.state),before);
+console.log('Shared review/reward workspace: one menu, both tabs, active state, direct refresh, remembered entry and unchanged CAR/review/reward records passed');
