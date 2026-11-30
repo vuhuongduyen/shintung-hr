@@ -1,0 +1,13 @@
+const fs=require('fs'),vm=require('vm'),assert=require('node:assert/strict');
+const ctx=vm.createContext({reviewHandoffMailGuide:()=>'',rulePages:[],goalsPolicySections:[],hrGuideGroups:[{id:'mail',topics:[]}],ruleTable:(headers,rows)=>({headers,rows})});
+vm.runInContext(fs.readFileSync('public/mail-policy.js','utf8'),ctx);
+assert.equal(ctx.rulePages[0].id,'mailNotificationPolicy');
+assert.ok(vm.runInContext('mailPolicy.car.length+mailPolicy.common.length>10',ctx));
+assert.ok(ctx.goalsPolicySections[0].rows.some(r=>r[0].includes('Gửi lại')));
+assert.ok(vm.runInContext("mailPolicyTable('hr').rows.some(r=>r[0].includes('ký nộp lại'))",ctx));
+assert.equal(ctx.hrGuideGroups[0].topics.length,1);
+const texts=vm.runInContext('Object.values(mailPolicy).flat(Infinity).filter(x=>typeof x===\'string\')',ctx);
+const translations=vm.runInNewContext(fs.readFileSync('public/i18n-catalog.js','utf8')+';CAR_ZH_HANT');
+for(const text of texts)assert.ok(translations[text],text);
+const html=fs.readFileSync('public/index.html','utf8');assert.ok(html.indexOf('mail-policy.js')>html.indexOf('employee-evaluation.js'));assert.ok(html.indexOf('mail-policy.js')<html.indexOf('i18n.js'));
+console.log('PASS all three policy menus registered, return/resubmit rules present, all policy strings translated');

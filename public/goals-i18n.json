@@ -1,0 +1,2770 @@
+{
+  "register": [
+    "Đăng ký mục tiêu",
+    "目標登記"
+  ],
+  "reports": [
+    "Báo cáo",
+    "報告"
+  ],
+  "approvals": [
+    "Đánh giá và phê duyệt",
+    "評估與審核"
+  ],
+  "results": [
+    "Kết quả",
+    "結果"
+  ],
+  "new": [
+    "Đăng ký dự án",
+    "登記專案"
+  ],
+  "refresh": [
+    "Làm mới",
+    "重新整理"
+  ],
+  "title": [
+    "Tên dự án",
+    "專案名稱"
+  ],
+  "kind": [
+    "Loại dự án",
+    "專案類型"
+  ],
+  "mode": [
+    "Hình thức",
+    "形式"
+  ],
+  "individual": [
+    "Cá nhân",
+    "個人"
+  ],
+  "team": [
+    "Nhóm",
+    "團隊"
+  ],
+  "ai": [
+    "Dùng AI để cải tiến quy trình",
+    "運用 AI 改善流程"
+  ],
+  "process": [
+    "Cải tiến quy trình thông thường",
+    "一般流程改善"
+  ],
+  "target": [
+    "Đạt chỉ tiêu đã thống nhất",
+    "達成已約定指標"
+  ],
+  "goal": [
+    "Mục tiêu",
+    "目標"
+  ],
+  "measure": [
+    "Cách kiểm tra kết quả",
+    "成果驗證方式"
+  ],
+  "start": [
+    "Ngày bắt đầu",
+    "開始日期"
+  ],
+  "due": [
+    "Hạn hoàn thành",
+    "完成期限"
+  ],
+  "owner": [
+    "Người đăng ký / trưởng nhóm",
+    "登記人／組長"
+  ],
+  "reviewer": [
+    "Người đánh giá",
+    "評估人員"
+  ],
+  "approver": [
+    "TỔNG GIÁM ĐỐC duyệt mục tiêu và điểm",
+    "總經理核准目標與分數"
+  ],
+  "members": [
+    "Thành viên và phần việc đăng ký",
+    "成員及登記工作"
+  ],
+  "work": [
+    "Phần việc phụ trách",
+    "負責工作"
+  ],
+  "stages": [
+    "Giai đoạn tính điểm (nếu có)",
+    "計分階段（如適用）"
+  ],
+  "stageHint": [
+    "Chỉ khai báo khi đã thống nhất chấm từng giai đoạn. Tổng tỷ trọng phải bằng 100%; tỷ trọng áp dụng cho điểm đã duyệt của từng người.",
+    "僅於已約定分階段計分時填寫。權重合計須為 100%，各階段權重適用於各人的核准分數。"
+  ],
+  "stageName": [
+    "Tên giai đoạn",
+    "階段名稱"
+  ],
+  "weight": [
+    "Tỷ trọng (%)",
+    "權重（%）"
+  ],
+  "addStage": [
+    "Thêm giai đoạn",
+    "新增階段"
+  ],
+  "remove": [
+    "Bỏ",
+    "移除"
+  ],
+  "save": [
+    "Lưu nháp",
+    "儲存草稿"
+  ],
+  "submit": [
+    "Gửi duyệt",
+    "送審"
+  ],
+  "edit": [
+    "Sửa đăng ký",
+    "修改登記"
+  ],
+  "detail": [
+    "Xem hồ sơ",
+    "查看案件"
+  ],
+  "empty": [
+    "Chưa có hồ sơ phù hợp.",
+    "尚無符合條件的案件。"
+  ],
+  "loading": [
+    "Đang tải mục tiêu…",
+    "正在載入目標…"
+  ],
+  "subtitle": [
+    "Đăng ký, theo dõi, nghiệm thu và ghi nhận điểm theo tài khoản thực tế.",
+    "依實際帳號登記、追蹤、驗收並記錄分數。"
+  ],
+  "noMail": [
+    "Gửi đăng ký sẽ tạo mail báo TỔNG GIÁM ĐỐC xem xét; nhắc báo cáo trước hạn 7 ngày. Thư dùng Gmail HR đã cấu hình, chưa xác minh đúng tài khoản gửi thì giữ chờ gửi.",
+    "送出登記後建立通知總經理審閱的郵件，並於回報截止前7天提醒。使用已設定的人資 Gmail；未確認正確寄件帳號時保留待寄。"
+  ],
+  "status": [
+    "Tình trạng",
+    "狀態"
+  ],
+  "draft": [
+    "Nháp",
+    "草稿"
+  ],
+  "returned": [
+    "Trả sửa đăng ký",
+    "退回修改登記"
+  ],
+  "pending": [
+    "Đã đăng ký — chờ duyệt điểm",
+    "已登記 — 待核分"
+  ],
+  "active": [
+    "Đang thực hiện",
+    "執行中"
+  ],
+  "submitted": [
+    "Chờ nghiệm thu",
+    "待驗收"
+  ],
+  "changes": [
+    "Chờ bổ sung minh chứng",
+    "待補充佐證"
+  ],
+  "completed": [
+    "Đã ghi nhận kết quả",
+    "已記錄結果"
+  ],
+  "failed": [
+    "Kết thúc chưa đạt",
+    "結束時未達標"
+  ],
+  "points": [
+    "Điểm trưởng nhóm / cá nhân được duyệt",
+    "組長／個人核准分數"
+  ],
+  "proposed": [
+    "Điểm theo quy tắc",
+    "規則分數"
+  ],
+  "approve": [
+    "Phê duyệt điểm",
+    "核准分數"
+  ],
+  "return-plan": [
+    "Trả sửa",
+    "退回修改"
+  ],
+  "note": [
+    "Nhận xét / lý do",
+    "評語／理由"
+  ],
+  "adjustHint": [
+    "Nếu duyệt khác mức theo quy tắc, bắt buộc ghi lý do. Thành viên hoàn thành nhận một nửa điểm trưởng nhóm.",
+    "核准分數若與規則不同，須填寫理由。完成工作的成員取得組長分數的一半。"
+  ],
+  "report": [
+    "Báo cáo tháng",
+    "月報"
+  ],
+  "month": [
+    "Tháng báo cáo",
+    "報告月份"
+  ],
+  "done": [
+    "Đã làm được gì?",
+    "已完成哪些工作？"
+  ],
+  "issues": [
+    "Đang gặp khó khăn gì?",
+    "目前遇到哪些困難？"
+  ],
+  "next": [
+    "Tiếp theo sẽ làm gì?",
+    "接下來要做什麼？"
+  ],
+  "sendReport": [
+    "Lưu báo cáo",
+    "儲存報告"
+  ],
+  "feedback": [
+    "Phản hồi báo cáo",
+    "回覆報告"
+  ],
+  "responseDue": [
+    "Hạn phản hồi (5 ngày làm việc)",
+    "回覆期限（5 個工作日）"
+  ],
+  "calendarMissing": [
+    "Chưa thiết lập lịch làm việc để tính hạn phản hồi.",
+    "尚未設定工作日曆，無法計算回覆期限。"
+  ],
+  "submit-result": [
+    "Nộp kết quả nghiệm thu",
+    "提交驗收成果"
+  ],
+  "result": [
+    "Kết quả đạt được",
+    "已取得成果"
+  ],
+  "evidence": [
+    "Minh chứng / số liệu / liên kết hồ sơ",
+    "佐證／數據／文件連結"
+  ],
+  "stage": [
+    "Bước xử lý",
+    "處理階段"
+  ],
+  "whole": [
+    "Toàn bộ dự án",
+    "整個專案"
+  ],
+  "accept": [
+    "Đạt – trình duyệt kết quả",
+    "合格，送成果審核"
+  ],
+  "reject": [
+    "Chưa đạt – yêu cầu bổ sung",
+    "未達標，要求補件"
+  ],
+  "request-evidence": [
+    "Yêu cầu bổ sung",
+    "要求補充"
+  ],
+  "passed": [
+    "Chọn người đã hoàn thành đạt yêu cầu",
+    "選擇已完成且符合要求的人員"
+  ],
+  "passedHint": [
+    "Chọn từng người đã hoàn thành phần việc và ghi rõ căn cứ đánh giá. Người không được chọn được kết luận không đạt. Kết quả sẽ trình TỔNG GIÁM ĐỐC; chưa cộng điểm.",
+    "勾選已完成工作的人員並說明評估依據。未勾選者評為不合格。結論將送總經理審核，尚不計分。"
+  ],
+  "supplementDue": [
+    "Hạn nộp bổ sung",
+    "補充繳交期限"
+  ],
+  "upload": [
+    "Đính kèm minh chứng",
+    "附加佐證"
+  ],
+  "fileHint": [
+    "PDF, ảnh PNG/JPEG/WebP, Word, Excel, TXT hoặc CSV; tối đa 10 MB/tệp.",
+    "PDF、PNG/JPEG/WebP 圖片、Word、Excel、TXT 或 CSV；每個檔案上限 10 MB。"
+  ],
+  "attachments": [
+    "Tệp minh chứng",
+    "佐證檔案"
+  ],
+  "history": [
+    "Lịch sử xử lý",
+    "處理歷史"
+  ],
+  "saveSuccess": [
+    "Đã lưu thành công.",
+    "儲存成功。"
+  ],
+  "close": [
+    "Đóng",
+    "關閉"
+  ],
+  "select": [
+    "Chọn…",
+    "選擇…"
+  ],
+  "employee": [
+    "Nhân viên",
+    "員工"
+  ],
+  "profile": [
+    "Thiết lập nhân viên / kỳ xét",
+    "員工／評核期設定"
+  ],
+  "user": [
+    "Tài khoản đăng nhập",
+    "登入帳號"
+  ],
+  "linkHint": [
+    "HR cập nhật nhân viên, tài khoản và ngày tăng bậc tại Quản trị → Hồ sơ cá nhân.",
+    "HR 在管理 → 個人檔案更新員工、帳號及晉升日期。"
+  ],
+  "joined": [
+    "Ngày vào làm",
+    "到職日期"
+  ],
+  "cycleStart": [
+    "Ngày bắt đầu tính điểm kỳ hiện tại",
+    "本期開始計分日期"
+  ],
+  "cycleEnd": [
+    "Ngày xét dự kiến của kỳ",
+    "本期預定評核日期"
+  ],
+  "lastReview": [
+    "Ngày đánh giá gần nhất",
+    "最近評估日期"
+  ],
+  "nextReview": [
+    "Ngày đánh giá tiếp theo",
+    "下次評估日期"
+  ],
+  "required": [
+    "Điểm yêu cầu",
+    "所需分數"
+  ],
+  "earned": [
+    "Điểm đã đạt",
+    "已取得分數"
+  ],
+  "missing": [
+    "Điểm còn thiếu",
+    "尚缺分數"
+  ],
+  "cycleHint": [
+    "Để trống điểm yêu cầu: hệ thống tính 5 × số tháng tròn / 12, tối đa kỳ 24 tháng. Tháng lẻ hoặc mức riêng cần HR nhập điểm và căn cứ; không tự làm tròn.",
+    "所需分數留白時，系統依 5 × 完整月數 ÷ 12 計算，最多 24 個月。不足整月或特殊門檻須由人資填寫分數及依據，不自動捨入。"
+  ],
+  "notSet": [
+    "Chưa thiết lập",
+    "尚未設定"
+  ],
+  "reassess": [
+    "Ghi nhận ngày đánh giá lại",
+    "記錄再次評估日期"
+  ],
+  "promote": [
+    "Xác nhận đã nâng bậc",
+    "確認已晉升"
+  ],
+  "promoteHint": [
+    "Chỉ xác nhận sau quyết định nâng bậc thực tế. Thao tác lưu kỳ cũ và bắt đầu kỳ mới từ 0; không tự quyết định tăng lương.",
+    "僅於實際晉升決定後確認。此操作保留舊期並將新期從 0 分開始，不自動決定加薪。"
+  ],
+  "confirmPromotion": [
+    "Tôi xác nhận nhân viên đã được nâng bậc theo quyết định thực tế.",
+    "我確認員工已依實際決定獲准晉升。"
+  ],
+  "date": [
+    "Ngày thực tế / ngày hẹn",
+    "實際日期／預約日期"
+  ],
+  "calendar": [
+    "Lịch làm việc cho phản hồi",
+    "回覆期限工作日曆"
+  ],
+  "calendarHint": [
+    "HR xác nhận các ngày làm việc và ngày nghỉ. Hạn 5 ngày được tính từ ngày sau ngày gửi báo cáo, theo giờ Việt Nam; lịch mới áp dụng cho báo cáo mới.",
+    "人資確認工作日及休假日。5 天期限自報告送出次日起按越南時間計算；新日曆適用於新報告。"
+  ],
+  "workdays": [
+    "Ngày làm việc (0=CN, 1=T2, …, 6=T7)",
+    "工作日（0=週日，1=週一，…，6=週六）"
+  ],
+  "holidays": [
+    "Ngày nghỉ YYYY-MM-DD, mỗi dòng một ngày",
+    "休假日 YYYY-MM-DD，每行一日"
+  ],
+  "confirmCalendar": [
+    "Tôi xác nhận lịch làm việc này áp dụng cho MỤC TIÊU.",
+    "我確認此工作日曆適用於目標功能。"
+  ],
+  "saveSettings": [
+    "Lưu thiết lập",
+    "儲存設定"
+  ],
+  "noProfile": [
+    "Chưa liên kết nhân viên với tài khoản. HR cần thiết lập tại Kết quả trước khi đăng ký dự án.",
+    "尚未將員工連結至帳號。登記專案前，人資須於結果頁完成設定。"
+  ],
+  "scoreHistory": [
+    "Chi tiết điểm và lịch sử kỳ",
+    "分數明細與期別歷史"
+  ],
+  "unassigned": [
+    "Điểm ngoài kỳ / chưa thiết lập kỳ",
+    "期外分數／尚未設定期別"
+  ],
+  "GOAL_AUTH": [
+    "Vui lòng đăng nhập để sử dụng MỤC TIÊU.",
+    "請登入以使用目標功能。"
+  ],
+  "GOAL_FORBIDDEN": [
+    "Bạn không có quyền thực hiện thao tác ở bước này.",
+    "您無權在此步驟執行此操作。"
+  ],
+  "GOAL_CONFLICT": [
+    "Hồ sơ đã thay đổi. Làm mới và kiểm tra trước khi lưu lại.",
+    "案件已變更，請重新整理並檢查後再儲存。"
+  ],
+  "GOAL_PLAN_INVALID": [
+    "Điền đủ mục tiêu, cách kiểm tra và thời hạn hợp lệ.",
+    "請完整填寫目標、驗證方式及有效期限。"
+  ],
+  "GOAL_MEMBERS_INVALID": [
+    "Kiểm tra thành viên: không trùng, có trưởng nhóm; dự án nhóm ít nhất 2 người.",
+    "請檢查成員：不可重複，須有組長；團隊專案至少 2 人。"
+  ],
+  "GOAL_LINK_REQUIRED": [
+    "Nhân viên cần liên kết tài khoản đang hoạt động và có phần việc rõ ràng.",
+    "員工須連結啟用中的帳號並明確填寫工作。"
+  ],
+  "GOAL_REVIEWERS_INVALID": [
+    "Chọn người đánh giá và sếp duyệt đang hoạt động, đúng vai trò.",
+    "請選擇啟用中且角色正確的評估人員與核准主管。"
+  ],
+  "GOAL_SELF_APPROVAL": [
+    "Người tham gia dự án không được tự duyệt hoặc tự nghiệm thu dự án.",
+    "專案參與者不可自行核准或驗收專案。"
+  ],
+  "GOAL_STAGES_INVALID": [
+    "Giai đoạn cần có tên, tỷ trọng dương và tổng đúng 100%.",
+    "各階段須有名稱及正權重，總和須為 100%。"
+  ],
+  "GOAL_NOTE_REQUIRED": [
+    "Vui lòng ghi rõ nhận xét hoặc lý do.",
+    "請明確填寫評語或理由。"
+  ],
+  "GOAL_POINTS_INVALID": [
+    "Điểm không hợp lệ.",
+    "分數無效。"
+  ],
+  "GOAL_ADJUST_REASON": [
+    "Điểm khác quy tắc cần ghi rõ căn cứ điều chỉnh.",
+    "分數與規則不同時，須填寫調整依據。"
+  ],
+  "GOAL_REPORT_INVALID": [
+    "Chọn tháng, ghi việc đã làm và việc tiếp theo.",
+    "請選擇月份並填寫已完成及下一步工作。"
+  ],
+  "GOAL_REPORT_DUPLICATE": [
+    "Bạn đã gửi báo cáo tháng này. Xem lại báo cáo đã lưu.",
+    "您已送出本月報告，請查看已儲存報告。"
+  ],
+  "GOAL_EVIDENCE_REQUIRED": [
+    "Cần kết quả và minh chứng hoặc tệp đính kèm.",
+    "須提供成果及佐證或附件。"
+  ],
+  "GOAL_STAGE_INVALID": [
+    "Giai đoạn không hợp lệ hoặc đã nghiệm thu.",
+    "階段無效或已驗收。"
+  ],
+  "GOAL_DATE_INVALID": [
+    "Ngày hoặc kỳ xét không hợp lệ.",
+    "日期或評核期無效。"
+  ],
+  "GOAL_ACTION_INVALID": [
+    "Thao tác không hợp lệ.",
+    "操作無效。"
+  ],
+  "GOAL_NOT_FOUND": [
+    "Không tìm thấy hồ sơ hoặc tệp.",
+    "找不到案件或檔案。"
+  ],
+  "GOAL_SIZE": [
+    "Hồ sơ hoặc số lượng tệp vượt giới hạn.",
+    "案件大小或檔案數量超出限制。"
+  ],
+  "GOAL_FILE_INVALID": [
+    "Tệp không đúng định dạng hoặc vượt 10 MB.",
+    "檔案格式不支援或超過 10 MB。"
+  ],
+  "GOAL_LINK_DUPLICATE": [
+    "Tài khoản này đã liên kết với nhân viên khác.",
+    "此帳號已連結至其他員工。"
+  ],
+  "GOAL_LINK_LOCKED": [
+    "Nhân viên đã có dự án; không thay đổi liên kết tài khoản tại đây.",
+    "此員工已有專案，不可在此變更帳號連結。"
+  ],
+  "GOAL_CYCLE_LOCKED": [
+    "Kỳ đã có điểm. Dùng Đánh giá lại hoặc Xác nhận đã nâng bậc để giữ lịch sử.",
+    "本期已有分數，請使用重新評估或確認已晉升以保留歷史。"
+  ],
+  "GOAL_SERVER": [
+    "Chưa hoàn tất yêu cầu. Vui lòng thử lại hoặc báo quản trị.",
+    "無法完成請求，請重試或通知管理員。"
+  ],
+  "samples": [
+    "Tạo 2 mục tiêu giả lập",
+    "建立 2 個模擬目標"
+  ],
+  "sampleHint": [
+    "Bản nháp giả lập, chưa giao việc hoặc ghi điểm thực tế. Khi sử dụng thật, chọn Sửa để thay nhân viên và người đánh giá đã liên kết trước khi gửi duyệt. Nhấn tạo lại không tạo bản trùng.",
+    "模擬草稿，尚未指派實際工作或計分。正式使用前請編輯並選擇已連結的員工與評估人員，再送審。重複建立不會產生重複資料。"
+  ],
+  "GOAL_SAMPLE_SETUP": [
+    "Hãy thay nhân viên giả lập và chọn người đánh giá thực tế, lưu lại trước khi gửi duyệt.",
+    "請先替換模擬員工並指定實際評估人員，儲存後再送審。"
+  ],
+  "sampleProgress": [
+    "Tạo diễn tiến giả lập",
+    "建立模擬流程"
+  ],
+  "simulationHint": [
+    "THỰC HÀNH GIẢ LẬP: báo cáo, phản hồi, phê duyệt và điểm chỉ để minh họa; không phải thao tác của người thật, không gửi email và không cộng vào kỳ xét nâng bậc. Lịch mẫu dùng thứ Hai–thứ Sáu, chưa áp dụng ngày lễ; ngày xử lý tiếp theo được mô phỏng là 01/07/2027.",
+    "模擬練習：報告、回覆、核准及分數僅供示範，非本人實際操作，不發送郵件且不列入晉升評核。範例日曆為週一至週五，未含假日；後續處理模擬日期為 2027/07/01。"
+  ],
+  "sampleScenario": [
+    "Mẫu cá nhân sẽ hoàn tất báo cáo, bổ sung minh chứng và nghiệm thu 1 điểm. Mẫu nhóm hoàn thành giai đoạn 1 (40%), giai đoạn 2 chờ nghiệm thu. Có thể thực hành phản hồi, trả bổ sung, nghiệm thu từng thành viên hoặc ghi không đạt. Không tạo lại diễn tiến đã có.",
+    "個人範例將完成報告、補件及驗收 1 分；團隊範例已完成第 1 階段（40%），第 2 階段待驗收。可練習回覆、補件、各成員驗收或判定未達標；不覆寫既有流程。"
+  ],
+  "sampleResults": [
+    "Kết quả giả lập – không tính nâng bậc",
+    "模擬結果－不列入晉升"
+  ],
+  "realResults": [
+    "Điểm và kỳ xét thực tế",
+    "實際分數與評核期"
+  ],
+  "approvedMember": [
+    "Điểm được duyệt của từng người",
+    "各人核准分數"
+  ],
+  "earnedSample": [
+    "Điểm đã đạt (giả lập)",
+    "已取得分數（模擬）"
+  ],
+  "remainingSample": [
+    "Điểm dự án chưa đạt",
+    "專案尚未取得分數"
+  ],
+  "sampleReporter": [
+    "Vai trò người báo cáo giả lập",
+    "模擬報告人角色"
+  ],
+  "help_register": [
+    "Đăng ký mục tiêu trước khi thực hiện. TỔNG GIÁM ĐỐC có thể duyệt hoặc điều chỉnh mức điểm sau đó; trong lúc chờ, nhân viên vẫn thực hiện và báo cáo đúng hạn.",
+    "執行前先登記目標。總經理可稍後核准或調整分數；待核期間，員工仍須執行並準時回報。"
+  ],
+  "help_reports": [
+    "Nhấn Ghi nhận báo cáo, chọn dự án và tháng, nhập đã làm, khó khăn, việc tiếp theo rồi Lưu báo cáo. Dự án đang chờ nghiệm thu vẫn được báo cáo tháng; dự án đã kết thúc chỉ xem lịch sử.",
+    "點選填寫報告，選擇專案及月份，輸入成果、困難與下一步後儲存。待驗收專案仍可填月報；已結案專案僅供查看歷史。"
+  ],
+  "help_approvals": [
+    "Người được chỉ định thực hiện Đánh giá. TỔNG GIÁM ĐỐC duyệt hoặc sửa điểm trước khi có kết luận; sau đánh giá, dùng Phê duyệt kết quả để xác nhận và điều chỉnh điểm nếu cần. Chủ hệ thống được kiểm tra đầy đủ; HR thông thường xem theo dõi.",
+    "指定人員負責評估。總經理可於評估結論產生前核分或調分；評估後使用「核准成果」確認並視需要調整分數。系統擁有者可完整檢查；一般 HR 僅查看追蹤。"
+  ],
+  "help_results": [
+    "Điểm được ghi sau nghiệm thu. Thành viên nhóm đạt phần việc nhận một nửa điểm trưởng nhóm. Điểm giai đoạn đã đạt được giữ lại nếu phần còn lại không đạt.",
+    "驗收後記分。團隊成員完成工作可取得組長分數的一半；其餘部分未達標時保留已通過階段分數。"
+  ],
+  "next_draft": [
+    "Bước tiếp theo: hoàn thiện đăng ký rồi gửi TỔNG GIÁM ĐỐC duyệt mục tiêu và điểm.",
+    "下一步：完成登記後送總經理核准目標與分數。"
+  ],
+  "next_returned": [
+    "Bước tiếp theo: sửa theo yêu cầu và gửi duyệt lại.",
+    "下一步：依要求修改並重新送審。"
+  ],
+  "next_pending": [
+    "Đang chờ duyệt điểm; vào Báo cáo để cập nhật tháng hoặc gửi kết quả nghiệm thu.",
+    "待核分期間，可前往報告更新月報或提交驗收成果。"
+  ],
+  "next_active": [
+    "Bước tiếp theo: vào Báo cáo để cập nhật tháng hoặc gửi kết quả nghiệm thu.",
+    "下一步：前往報告更新月報或送出驗收成果。"
+  ],
+  "next_changes": [
+    "Bước tiếp theo: bổ sung minh chứng theo yêu cầu rồi gửi nghiệm thu lại.",
+    "下一步：依要求補充證據並重新送驗。"
+  ],
+  "next_submitted": [
+    "Đang chờ người đánh giá nghiệm thu. Xử lý tại menu Phê duyệt.",
+    "待評估人員驗收，請於審核選單處理。"
+  ],
+  "next_completed": [
+    "Đã ghi nhận kết quả. Xem điểm từng người tại menu Kết quả.",
+    "已記錄結果，請於結果選單查看各人分數。"
+  ],
+  "next_failed": [
+    "Chưa đạt mục tiêu. Điểm giai đoạn đã được nghiệm thu vẫn được giữ.",
+    "未達目標，已驗收通過的階段分數仍保留。"
+  ],
+  "recordReport": [
+    "Ghi nhận báo cáo",
+    "填寫報告"
+  ],
+  "reportProject": [
+    "Dự án cần báo cáo",
+    "報告所屬專案"
+  ],
+  "noReportProject": [
+    "Chưa có dự án bạn được phép báo cáo. Dự án cần được duyệt mục tiêu và điểm, bạn là thành viên và dự án chưa kết thúc. Dự án đang chờ nghiệm thu vẫn được cập nhật báo cáo tháng.",
+    "目前沒有可填寫報告的專案。專案須已核准目標與分數，您須為成員且專案尚未結束；待驗收期間仍可更新月報。"
+  ],
+  "reportEntryHint": [
+    "Mỗi người ghi một báo cáo cho mỗi tháng. Người đánh giá phản hồi trong 5 ngày làm việc theo lịch đã thiết lập. Lưu báo cáo không thay đổi trạng thái chờ nghiệm thu.",
+    "每人每月填寫一份報告。評估人員依設定日曆於 5 個工作日內回覆。儲存報告不改變待驗收狀態。"
+  ],
+  "employees": [
+    "Theo dõi mục tiêu",
+    "目標追蹤"
+  ],
+  "employeeIntro": [
+    "Theo dõi mục tiêu, điểm tích lũy và thời gian tới kỳ xét nâng bậc của từng nhân viên. Bấm một dòng để xem chi tiết.",
+    "追蹤各員工的目標、累積分數及距下次晉升評核時間。點選一列查看詳情。"
+  ],
+  "employeeOwnIntro": [
+    "Bạn chỉ xem hồ sơ mục tiêu và kỳ xét của chính mình.",
+    "您僅可查看自己的目標與評核期。"
+  ],
+  "employeeSearch": [
+    "Tìm mã, tên nhân viên hoặc bộ phận",
+    "搜尋員工編號、姓名或部門"
+  ],
+  "employeeFilter": [
+    "Lọc tình trạng",
+    "篩選狀態"
+  ],
+  "filter_all": [
+    "Tất cả nhân viên",
+    "所有員工"
+  ],
+  "filter_noGoal": [
+    "Chưa đăng ký mục tiêu",
+    "尚未登記目標"
+  ],
+  "filter_unlinked": [
+    "Chưa liên kết tài khoản",
+    "尚未連結帳號"
+  ],
+  "filter_noCycle": [
+    "Chưa thiết lập kỳ xét",
+    "尚未設定評核期"
+  ],
+  "filter_dueYear": [
+    "Đến hạn trong 365 ngày",
+    "365 天內到期"
+  ],
+  "filter_late": [
+    "Đã quá ngày xét",
+    "已逾評核日期"
+  ],
+  "filter_short": [
+    "Chưa đủ điểm kỳ xét",
+    "評核期分數不足"
+  ],
+  "flowDraft": [
+    "Đăng ký / sửa nháp",
+    "登記／修改草稿"
+  ],
+  "flowApproval": [
+    "Chờ duyệt mục tiêu",
+    "待核准目標"
+  ],
+  "flowWork": [
+    "Thực hiện / báo cáo",
+    "執行／報告"
+  ],
+  "flowAcceptance": [
+    "Đánh giá / duyệt kết quả",
+    "評估／成果核准"
+  ],
+  "flowResult": [
+    "Ghi nhận kết quả",
+    "記錄結果"
+  ],
+  "employeeFlow": [
+    "Sơ đồ tiến độ mục tiêu",
+    "目標進度流程"
+  ],
+  "cycleUnset": [
+    "Chưa thiết lập kỳ xét",
+    "尚未設定評核期"
+  ],
+  "reviewOverdue": [
+    "Quá ngày xét",
+    "逾評核日期"
+  ],
+  "reviewToday": [
+    "Đến ngày xét hôm nay",
+    "今日到評核日"
+  ],
+  "dayUnit": [
+    "ngày",
+    "天"
+  ],
+  "monthUnit": [
+    "tháng",
+    "個月"
+  ],
+  "yearUnit": [
+    "năm",
+    "年"
+  ],
+  "untilReview": [
+    "Thời gian tới kỳ xét",
+    "距評核期時間"
+  ],
+  "cyclePoints": [
+    "Điểm kỳ xét / yêu cầu",
+    "評核期分數／要求"
+  ],
+  "registration": [
+    "Đăng ký mục tiêu",
+    "目標登記"
+  ],
+  "workflowProgress": [
+    "Tiến độ xử lý",
+    "處理進度"
+  ],
+  "accountUnlinked": [
+    "Chưa liên kết tài khoản",
+    "尚未連結帳號"
+  ],
+  "registered": [
+    "Đã đăng ký",
+    "已登記"
+  ],
+  "notRegistered": [
+    "Chưa đăng ký",
+    "尚未登記"
+  ],
+  "emptyEmployees": [
+    "Không có nhân viên phù hợp bộ lọc.",
+    "沒有符合篩選條件的員工。"
+  ],
+  "cycleRange": [
+    "Kỳ tích lũy điểm",
+    "分數累積期間"
+  ],
+  "cyclePointHint": [
+    "Điểm trong danh sách là điểm của kỳ xét hiện tại. Điểm trong từng dự án là tổng điểm đã nghiệm thu của người này ở dự án đó. Đủ điểm là một tiêu chí, không tự động quyết định nâng bậc.",
+    "清單顯示目前評核期分數；各專案顯示該員工於該專案已驗收的總分。達到分數僅為一項條件，不自動決定晉升。"
+  ],
+  "cycleSetupHint": [
+    "HR cần xác nhận kỳ tích lũy và ngày xét nâng bậc tiếp theo. Không tự lấy ngày xét hợp đồng hoặc ngày vào làm để suy đoán kỳ xét.",
+    "人資須確認累積期間及下次晉升評核日期，不以合約評核日或到職日自行推算。"
+  ],
+  "clickStageHint": [
+    "Bấm một bước để lọc mục tiêu ở bước đó; bấm lại để xem toàn bộ.",
+    "點選步驟篩選該階段目標，再次點選顯示全部。"
+  ],
+  "projectEarned": [
+    "Điểm đã nghiệm thu của người này",
+    "此員工已驗收分數"
+  ],
+  "waitingOn": [
+    "Người phụ trách bước tiếp theo",
+    "下一步負責人"
+  ],
+  "reportCount": [
+    "Số báo cáo đã ghi nhận",
+    "已記錄報告數"
+  ],
+  "lastReport": [
+    "Báo cáo gần nhất",
+    "最近報告"
+  ],
+  "openGoalRecord": [
+    "Mở hồ sơ mục tiêu",
+    "開啟目標案件"
+  ],
+  "noGoalsAtStage": [
+    "Nhân viên chưa có mục tiêu ở bước này.",
+    "員工目前沒有此階段的目標。"
+  ],
+  "notRegisteredHint": [
+    "Nhân viên chưa có mục tiêu đăng ký trên hệ thống. Sau khi liên kết tài khoản, nhân viên có thể đăng ký mục tiêu cá nhân hoặc tham gia mục tiêu nhóm.",
+    "員工尚未於系統登記目標。連結帳號後，可登記個人目標或參與團隊目標。"
+  ],
+  "sampleRole": [
+    "Vai trò giả lập",
+    "模擬角色"
+  ],
+  "showRealEmployees": [
+    "Xem nhân viên thực tế",
+    "查看實際員工"
+  ],
+  "showSampleEmployees": [
+    "Xem mẫu còn 1 năm tới kỳ xét",
+    "查看距評核期 1 年範例"
+  ],
+  "employeeSampleHint": [
+    "MINH HỌA: ngày xem giả lập 01/07/2027, ngày xét 01/07/2028, còn 1 năm. Kỳ đầu mẫu từ 01/01/2027 đến 01/07/2028 (18 tháng), yêu cầu 7,5 điểm. Ngày vào làm, kỳ xét và điểm này không phải dữ liệu nhân sự thực tế.",
+    "示範：模擬查看日期為 2027/07/01，評核日為 2028/07/01，尚餘 1 年。首次範例評核期為 2027/01/01 至 2028/07/01（18 個月），要求 7.5 分。到職日、評核期與分數並非實際人事資料。"
+  ],
+  "employeeDataHint": [
+    "Mục tiêu chỉ là một trong các tiêu chí xét tăng bậc. Trạng thái tại đây chỉ đánh giá điểm Mục tiêu, không phải kết luận tăng bậc. Dữ liệu nhân viên và thời gian nghỉ do HR cập nhật tại Quản trị → Hồ sơ cá nhân.",
+    "目標只是晉級評核標準之一。此處狀態僅評核目標積分，不代表晉級結論。員工及休假資料由人事於管理 → 個人檔案更新。"
+  ],
+  "employeeCount": [
+    "Nhân viên",
+    "員工"
+  ],
+  "registeredEmployees": [
+    "Có mục tiêu",
+    "已有目標"
+  ],
+  "flowCountHint": [
+    "Số trong mỗi bước là số dự án, không phải số nhân viên. Một nhân viên có thể tham gia nhiều dự án ở các bước khác nhau. Bấm bước để lọc danh sách nhân viên.",
+    "各步驟數字為專案數，非員工數。一位員工可參與不同階段的多個專案。點選步驟可篩選員工清單。"
+  ],
+  "allStages": [
+    "Xem tất cả các bước",
+    "查看所有階段"
+  ],
+  "employeeRule": [
+    "Vào Theo dõi mục tiêu để xem ngày xét tiếp theo, thời gian còn lại, điểm kỳ xét và tình trạng đăng ký. Bấm dòng nhân viên để mở sơ đồ tiến độ và mục tiêu liên quan; bấm từng bước để lọc, Mở hồ sơ mục tiêu để xem báo cáo và nghiệm thu. HR thiết lập tài khoản và kỳ xét ngay trong chi tiết nhân viên.",
+    "於目標追蹤查看下次評核日、剩餘時間、評核期分數及登記狀態。點選員工列開啟流程與相關目標；點選步驟篩選，開啟目標案件查看報告及驗收。人資可於員工詳情設定帳號與評核期。"
+  ],
+  "timeLeft": [
+    "Còn",
+    "尚餘"
+  ],
+  "importRoster": [
+    "Nhập danh sách kỳ tăng bậc",
+    "匯入晉升評核名單"
+  ],
+  "importRosterHint": [
+    "Nhập gói dữ liệu đã đối chiếu từ file nhân viên. Danh sách này chỉ dùng cho Mục tiêu; không thay đổi kỳ hợp đồng, không tự liên kết tài khoản và không xác nhận đã nâng bậc.",
+    "匯入已核對的員工資料。此名單僅用於目標管理，不變更合約期、不自動連結帳號，也不確認已晉升。"
+  ],
+  "rosterData": [
+    "Dữ liệu danh sách nhân viên",
+    "員工名單資料"
+  ],
+  "followingReview": [
+    "Kỳ kế tiếp dự kiến",
+    "預計後續評核日"
+  ],
+  "followingHint": [
+    "Theo chu kỳ 2 năm; chỉ mở kỳ mới khi HR ghi nhận đã nâng bậc.",
+    "依兩年週期；僅於人資記錄已晉升後開啟新週期。"
+  ],
+  "initialExempt": [
+    "Kỳ đầu chưa áp dụng điểm Mục tiêu",
+    "首期尚不適用目標分數"
+  ],
+  "initialPending": [
+    "Chờ xác nhận cách áp dụng điểm kỳ đầu",
+    "待確認首期分數適用方式"
+  ],
+  "employeeIntroCompact": [
+    "Chọn nhân viên để xem tiến độ, điểm đã đạt và kết quả từng mục tiêu.",
+    "選擇員工以查看進度、已取得積分及各項目標成果。"
+  ],
+  "planReturnShort": [
+    "Trả lại mục tiêu",
+    "退回目標"
+  ],
+  "evidenceReturnShort": [
+    "Bổ sung minh chứng",
+    "補充佐證"
+  ],
+  "planReturnPath": [
+    "Duyệt → Trả lại → Sửa và gửi lại",
+    "審核 → 退回 → 修改後重送"
+  ],
+  "evidenceReturnPath": [
+    "Nghiệm thu → Bổ sung → Nộp lại",
+    "驗收 → 補件 → 重新提交"
+  ],
+  "settingsShort": [
+    "Thiết lập",
+    "設定"
+  ],
+  "demoEmployeeShort": [
+    "NV giả lập",
+    "模擬員工"
+  ],
+  "realListShort": [
+    "NV thực tế",
+    "實際員工"
+  ],
+  "quickGuide": [
+    "Hướng dẫn",
+    "操作說明"
+  ],
+  "clearFilter": [
+    "Bỏ lọc bước",
+    "清除階段篩選"
+  ],
+  "pointExplanation": [
+    "Cách tính điểm và kỳ xét",
+    "分數與評核期說明"
+  ],
+  "notRegisteredShort": [
+    "Chưa có mục tiêu. Liên kết tài khoản để nhân viên đăng ký.",
+    "尚無目標。請連結帳號以供員工登記。"
+  ],
+  "walkthroughNotice": [
+    "Mốc thời gian mẫu: 01/07/2027. Bấm Bước tiếp để xem quy trình giả lập; không ảnh hưởng hồ sơ, điểm hoặc email thực tế.",
+    "模擬基準日期：2027/07/01。點選下一步查看模擬流程，不影響實際案件、分數或郵件。"
+  ],
+  "walkthroughStep": [
+    "Bước mẫu",
+    "示範步驟"
+  ],
+  "nextDemoStep": [
+    "Bước tiếp",
+    "下一步"
+  ],
+  "resetDemo": [
+    "Làm lại mẫu",
+    "重新示範"
+  ],
+  "demoOwner": [
+    "Nhân viên Minh (giả lập)",
+    "模擬員工 Minh"
+  ],
+  "demoDirector": [
+    "TỔNG GIÁM ĐỐC (vai trò giả lập)",
+    "總經理（模擬角色）"
+  ],
+  "demoReviewer": [
+    "Người đánh giá (giả lập)",
+    "評估人員（模擬角色）"
+  ],
+  "returnHistory": [
+    "Lịch sử trả lại / bổ sung",
+    "退回／補件紀錄"
+  ],
+  "walkthroughHistory": [
+    "Nhật ký các bước đã làm",
+    "已執行步驟紀錄"
+  ],
+  "action": [
+    "Thao tác",
+    "操作"
+  ],
+  "walkthrough_0": [
+    "Đã lập nháp mục tiêu cá nhân, dự kiến 1 điểm.",
+    "已建立個人目標草稿，預計 1 分。"
+  ],
+  "walkthrough_1": [
+    "Đã gửi, chờ TỔNG GIÁM ĐỐC duyệt mục tiêu và điểm.",
+    "已送出，待總經理核准目標與分數。"
+  ],
+  "walkthrough_2": [
+    "Bị trả lại: cần nêu rõ nguồn số liệu và cách kiểm tra.",
+    "已退回：須註明資料來源及檢核方式。"
+  ],
+  "walkthrough_3": [
+    "Nhân viên đã sửa nội dung, sẵn sàng gửi lại.",
+    "員工已修改內容，可重新送審。"
+  ],
+  "walkthrough_4": [
+    "Đã gửi lại, chờ duyệt. Lịch sử trả lại vẫn được giữ.",
+    "已重新送審；保留原退回紀錄。"
+  ],
+  "walkthrough_5": [
+    "Đã duyệt 1 điểm. Nhân viên bắt đầu thực hiện.",
+    "已核准 1 分，員工開始執行。"
+  ],
+  "walkthrough_6": [
+    "Đã gửi báo cáo tháng: kết quả, khó khăn, bước tiếp theo.",
+    "已提交月報：成果、困難與下一步。"
+  ],
+  "walkthrough_7": [
+    "Người đánh giá đã phản hồi trong 5 ngày làm việc.",
+    "評估人員已於 5 個工作日內回覆。"
+  ],
+  "walkthrough_8": [
+    "Đã nộp kết quả và minh chứng, chờ nghiệm thu.",
+    "已提交成果及佐證，等待驗收。"
+  ],
+  "walkthrough_9": [
+    "Yêu cầu bổ sung minh chứng, hạn nộp 25/03/2027.",
+    "要求補充佐證，期限為 2027/03/25。"
+  ],
+  "walkthrough_10": [
+    "Đã bổ sung và nộp lại, chờ nghiệm thu.",
+    "已補件並重新提交，等待驗收。"
+  ],
+  "walkthrough_11": [
+    "Người đánh giá kết luận đạt, chờ TỔNG GIÁM ĐỐC duyệt kết quả; chưa cộng điểm.",
+    "評估人員判定合格，待總經理核准成果，尚未計分。"
+  ],
+  "feedbackDue": [
+    "Hạn phản hồi",
+    "回覆期限"
+  ],
+  "pendingFeedback": [
+    "Chờ phản hồi",
+    "待回覆"
+  ],
+  "latestSubmission": [
+    "Kết quả nộp gần nhất",
+    "最近提交成果"
+  ],
+  "cutoffDate": [
+    "Hạn chốt điểm",
+    "分數截止日"
+  ],
+  "cutoffShort": [
+    "Chốt điểm",
+    "分數截止"
+  ],
+  "cutoffPoints": [
+    "Điểm tính xét / yêu cầu",
+    "評核計分／要求"
+  ],
+  "cutoffStatus": [
+    "Tiêu chí Mục tiêu",
+    "目標評核標準"
+  ],
+  "latePoints": [
+    "Điểm đạt sau hạn chốt",
+    "截止後取得分數"
+  ],
+  "cutoff_unset": [
+    "Chưa đủ thiết lập kỳ xét",
+    "評核期設定尚未完整"
+  ],
+  "cutoff_exempt": [
+    "Kỳ đầu chưa áp dụng điểm Mục tiêu",
+    "首期尚不適用目標分數"
+  ],
+  "cutoff_pending": [
+    "Chưa đủ điểm Mục tiêu — còn thời hạn",
+    "目標積分尚不足，仍在期限內"
+  ],
+  "cutoff_met": [
+    "Đạt tiêu chí Mục tiêu đúng hạn",
+    "已於期限內達成目標標準"
+  ],
+  "cutoff_ineligible": [
+    "Chưa đạt tiêu chí Mục tiêu đúng hạn",
+    "未於期限內達成目標標準"
+  ],
+  "flowCountShort": [
+    "Bấm bước để xem hồ sơ. Số hiển thị là số dự án.",
+    "點選步驟查看案件，數字為專案數。"
+  ],
+  "projectUnit": [
+    "dự án",
+    "專案"
+  ],
+  "flowDone": [
+    "Đã xong",
+    "已完成"
+  ],
+  "flowCurrent": [
+    "Đang xử lý",
+    "處理中"
+  ],
+  "flowFuture": [
+    "Chưa tới bước này",
+    "尚未到此步驟"
+  ],
+  "flowReturned": [
+    "Trả lại · Chờ bổ sung",
+    "已退回，待補件"
+  ],
+  "returnRoute": [
+    "Chiều trả hồ sơ",
+    "案件退回方向"
+  ],
+  "returnRecipient": [
+    "Người nhận bổ sung",
+    "補件接收人"
+  ],
+  "returnSender": [
+    "Người trả",
+    "退回人"
+  ],
+  "tapFlowStep": [
+    "Bấm một bước trên sơ đồ để xem nội dung, người phụ trách và lịch sử.",
+    "點選流程步驟查看內容、負責人及紀錄。"
+  ],
+  "readySampleNotice": [
+    "Nhân viên Minh là dữ liệu giả lập được tạo sẵn. Mốc theo dõi mẫu: 01/07/2027. Không tính vào hồ sơ hay điểm nhân viên thực tế.",
+    "Minh 為預先建立的模擬員工。模擬追蹤日期：2027/07/01，不計入實際員工案件或分數。"
+  ],
+  "cutoffRuleShort": [
+    "Chốt điểm vào ngày 15 của tháng liền trước tháng tăng bậc theo kế hoạch, đến hết ngày chốt theo giờ Việt Nam. Chỉ tính điểm đã nghiệm thu trong hạn; điểm sau hạn được lưu riêng và không đổi kết luận của kế hoạch đã chốt.",
+    "分數於原定晉升月份的前一個月 15 日截止，以越南時間截止日終了為準。僅計入期限內已驗收分數；逾期分數另行保留，不變更已截止計畫的結論。"
+  ],
+  "leaveManage": [
+    "Thời gian nghỉ",
+    "休假期間"
+  ],
+  "leaveIntro": [
+    "HR nhập và sửa thời gian nghỉ dùng chung tại Quản trị → Hồ sơ cá nhân. Mục tiêu dùng dữ liệu này để giảm điểm yêu cầu theo ngày nghỉ thực tế; không trừ điểm đã đạt, không đổi ngày tăng bậc hoặc chu kỳ 2 năm.",
+    "人事於管理 → 個人檔案統一輸入及修改休假資料。目標依實際休假天數調降要求積分；不扣除已得積分，不變更晉級日或兩年週期。"
+  ],
+  "leaveAdd": [
+    "Thêm khoảng nghỉ",
+    "新增休假期間"
+  ],
+  "leaveKind": [
+    "Loại nghỉ",
+    "休假類型"
+  ],
+  "leaveMaternity": [
+    "Nghỉ thai sản",
+    "產假"
+  ],
+  "leaveLong": [
+    "Nghỉ dài hạn",
+    "長期休假"
+  ],
+  "leaveStart": [
+    "Ngày bắt đầu nghỉ",
+    "休假開始日"
+  ],
+  "leaveEnd": [
+    "Ngày nghỉ cuối cùng",
+    "休假最後一日"
+  ],
+  "leaveReason": [
+    "Căn cứ / lý do cập nhật",
+    "更新依據／原因"
+  ],
+  "leaveAuditHint": [
+    "Mỗi lần lưu đều ghi nhận người cập nhật, thời gian và dữ liệu trước/sau. Không cần nhập thông tin bệnh lý.",
+    "每次儲存均記錄更新人、時間及修改前後資料。無須填寫疾病資訊。"
+  ],
+  "leaveRemove": [
+    "Bỏ dòng",
+    "移除此列"
+  ],
+  "leaveNone": [
+    "Chưa ghi nhận thời gian nghỉ được giảm điểm yêu cầu.",
+    "尚無可減免目標分數的休假紀錄。"
+  ],
+  "GOAL_LEAVE_INVALID": [
+    "Kiểm tra loại nghỉ, ngày bắt đầu và ngày nghỉ cuối cùng. Ngày kết thúc không được trước ngày bắt đầu; tối đa 100 khoảng nghỉ.",
+    "請檢查休假類型、開始日及最後一日。結束日不可早於開始日，最多 100 段休假期間。"
+  ],
+  "leaveBase": [
+    "Điểm yêu cầu ban đầu",
+    "原要求分數"
+  ],
+  "leaveDays": [
+    "Ngày nghỉ được trừ trong kỳ",
+    "本期減免休假天數"
+  ],
+  "leaveReduction": [
+    "Điểm yêu cầu được giảm",
+    "減免要求分數"
+  ],
+  "leaveAdjusted": [
+    "Điểm yêu cầu sau giảm",
+    "減免後要求分數"
+  ],
+  "leaveHistory": [
+    "Các khoảng nghỉ HR đã ghi nhận",
+    "HR 已登記的休假期間"
+  ],
+  "masterTitle": [
+    "Hồ sơ cá nhân",
+    "個人檔案"
+  ],
+  "masterIntro": [
+    "Dữ liệu nhân viên dùng chung cho Đánh giá nhân viên và Mục tiêu. HR cập nhật tại đây; Mục tiêu hiện chỉ áp dụng cho Khối văn phòng.",
+    "員工資料供員工評估與目標共同使用。HR 在此更新；目前目標僅適用於辦公部門。"
+  ],
+  "masterOffice": [
+    "Khối văn phòng",
+    "辦公部門"
+  ],
+  "masterProduction": [
+    "Khối sản xuất",
+    "生產部門"
+  ],
+  "masterUnclassified": [
+    "Chưa phân loại khối",
+    "尚未分類部門"
+  ],
+  "masterBlock": [
+    "Khối",
+    "部門類別"
+  ],
+  "masterAll": [
+    "Tất cả các khối",
+    "所有部門類別"
+  ],
+  "masterAdd": [
+    "Thêm nhân viên",
+    "新增員工"
+  ],
+  "masterImport": [
+    "Nhập danh sách",
+    "匯入名單"
+  ],
+  "masterEdit": [
+    "Sửa",
+    "編輯"
+  ],
+  "masterId": [
+    "Mã nhân viên",
+    "員工編號"
+  ],
+  "masterName": [
+    "Họ tên",
+    "姓名"
+  ],
+  "masterDepartment": [
+    "Bộ phận",
+    "單位"
+  ],
+  "masterJob": [
+    "Chức danh",
+    "職稱"
+  ],
+  "masterStatus": [
+    "Tình trạng",
+    "狀態"
+  ],
+  "masterActive": [
+    "Đang làm",
+    "在職"
+  ],
+  "masterInactive": [
+    "Đã nghỉ",
+    "已離職"
+  ],
+  "masterAccount": [
+    "Tài khoản đăng nhập liên kết",
+    "連結登入帳號"
+  ],
+  "masterLast": [
+    "Ngày tăng bậc gần nhất",
+    "最近晉升日期"
+  ],
+  "masterNext": [
+    "Ngày tăng bậc sắp tới",
+    "下次晉升日期"
+  ],
+  "masterDatesHint": [
+    "8 nhân viên được chỉ định dùng mốc 01/01/2027. Những người còn lại tính ngày 01 tháng vào làm, chu kỳ 2 năm. HR có thể điều chỉnh ngày khi có xác nhận.",
+    "指定 8 位員工以 2027/01/01 為基準；其餘依到職月份 1 日，每兩年循環。HR 可依確認資訊調整日期。"
+  ],
+  "masterContract": [
+    "Thông tin hợp đồng",
+    "合約資料"
+  ],
+  "masterContractMissing": [
+    "Chưa thiết lập hợp đồng",
+    "尚未設定合約"
+  ],
+  "masterMonths": [
+    "Thời hạn hợp đồng (tháng)",
+    "合約期限（月）"
+  ],
+  "masterConditional": [
+    "Ký có điều kiện (tháng)",
+    "附條件續約（月）"
+  ],
+  "masterEffective": [
+    "Ngày hiệu lực hợp đồng thực tế",
+    "合約實際生效日"
+  ],
+  "masterEnd": [
+    "Ngày kết thúc hợp đồng thực tế",
+    "合約實際結束日"
+  ],
+  "masterContractHint": [
+    "Giữ nguyên dữ liệu hợp đồng đang có. Nhân viên chưa có hợp đồng sẽ chưa được tự tạo hồ sơ đánh giá. Hồ sơ đã phát hành giữ thông tin theo kỳ cũ.",
+    "保留既有合約資料。尚未設定合約者不自動建立評估案件。已發行案件保留原評核期資料。"
+  ],
+  "masterUsers": [
+    "Người dùng",
+    "使用者"
+  ],
+  "masterImportHint": [
+    "Dán các dòng từ Excel, không gồm dòng tiêu đề, theo thứ tự cột bên dưới. Ngày dùng dd/mm/yyyy hoặc yyyy-mm-dd. Mỗi mã nhân viên chỉ một dòng; nhân viên đang có được cập nhật theo mã và giữ nguyên hợp đồng, tài khoản.",
+    "從 Excel 貼上資料列，不含標題列，欄位順序如下。日期使用 dd/mm/yyyy 或 yyyy-mm-dd。每個員工編號一列；既有員工依編號更新並保留合約與帳號。"
+  ],
+  "masterImportColumns": [
+    "Mã NV\tHọ tên\tNgày vào làm\tKhối (Văn phòng/Sản xuất)\tBộ phận\tChức danh\tNgày tăng bậc gần nhất\tNgày tăng bậc sắp tới",
+    "員工編號\t姓名\t到職日\t類別（office/production）\t單位\t職稱\t最近晉升日\t下次晉升日"
+  ],
+  "masterImportPartial": [
+    "Số dòng đã lưu; sửa dòng bị lỗi trước khi nhập tiếp:",
+    "已儲存列數；繼續匯入前請修正錯誤列："
+  ],
+  "MASTER_REQUIRED": [
+    "Cần mã NV, họ tên và ngày vào làm hợp lệ; danh sách nhập không trùng mã và tối đa 500 dòng.",
+    "須填有效員工編號、姓名及到職日；匯入不得重複編號，最多 500 列。"
+  ],
+  "MASTER_BLOCK": [
+    "Chọn Khối văn phòng hoặc Khối sản xuất và tình trạng nhân viên.",
+    "請選擇辦公或生產部門類別及員工狀態。"
+  ],
+  "employeePagination": [
+    "Phân trang nhân viên",
+    "員工分頁"
+  ],
+  "previousPage": [
+    "Trang trước",
+    "上一頁"
+  ],
+  "nextPage": [
+    "Trang tiếp theo",
+    "下一頁"
+  ],
+  "leaveEdit": [
+    "Sửa",
+    "編輯"
+  ],
+  "leaveEditing": [
+    "Đang sửa",
+    "編輯中"
+  ],
+  "sampleBrief": [
+    "Dữ liệu giả lập · Không tính vào điểm nhân viên thực tế.",
+    "模擬資料，不計入實際員工分數。"
+  ],
+  "retry": [
+    "Thử lại",
+    "重試"
+  ],
+  "autoRefreshError": [
+    "Chưa tải được dữ liệu mới. Đang giữ dữ liệu hiện có; hệ thống sẽ tự thử lại.",
+    "無法取得最新資料。目前保留既有資料；系統將自動重試。"
+  ],
+  "employeeResults": [
+    "Kết quả mục tiêu",
+    "目標成果"
+  ],
+  "employeeResultHint": [
+    "Bấm tên mục tiêu để xem phần việc, báo cáo, kết quả nộp và lịch sử xử lý. Điểm từng dự án là tổng điểm đã nghiệm thu; điểm tính xét phía trên chỉ thuộc kỳ xét hiện tại và trong hạn chốt.",
+    "點選目標名稱可查看負責工作、報告、提交成果及處理紀錄。各專案分數為已驗收總分；上方評核分數僅計入目前評核期且於截止日前取得的分數。"
+  ],
+  "selectEmployeeFlow": [
+    "Chọn một nhân viên để xem tiến độ",
+    "選擇員工以查看進度"
+  ],
+  "projectResultHint": [
+    "Điểm dưới đây là điểm của nhân viên này ở từng mục tiêu. Bấm tên mục tiêu để xem báo cáo, minh chứng và lịch sử.",
+    "以下為此員工在各目標的分數。點選目標名稱可查看報告、佐證與紀錄。"
+  ],
+  "noProjectResults": [
+    "Chưa có mục tiêu đăng ký nên chưa có kết quả và điểm mục tiêu.",
+    "尚未登記目標，因此尚無目標成果與分數。"
+  ],
+  "dashboardScope": [
+    "Số liệu thực tế của Khối văn phòng theo quyền xem. Dữ liệu giả lập hiển thị riêng, không cộng vào thống kê thực tế.",
+    "依檢視權限顯示辦公部門實際資料。模擬資料另行顯示，不計入實際統計。"
+  ],
+  "dashboardProjects": [
+    "Mục tiêu đã đăng ký",
+    "已登記目標"
+  ],
+  "dashboardMet": [
+    "Nhân viên đủ điểm",
+    "分數已達標員工"
+  ],
+  "dashboardEarned": [
+    "Điểm tính xét đã đạt",
+    "已取得評核分數"
+  ],
+  "dashboardProgress": [
+    "Tiến độ các mục tiêu",
+    "目標進度"
+  ],
+  "dashboardAttention": [
+    "Cần chú ý trước hạn chốt điểm",
+    "分數截止前須留意"
+  ],
+  "dashboardNoAttention": [
+    "Chưa có nhân viên thiếu điểm đến hạn chốt trong 30 ngày hoặc đã quá hạn.",
+    "目前沒有分數不足且於 30 天內截止或已逾期的員工。"
+  ],
+  "dashboardDemo": [
+    "Kết quả minh họa · Nhân viên Minh",
+    "成果示範 · 員工 Minh"
+  ],
+  "dashboardDemoHint": [
+    "Dữ liệu giả lập tại ngày 01/07/2027: mục tiêu cá nhân đã nghiệm thu; mục tiêu nhóm đạt giai đoạn 1, còn giai đoạn 2 chờ nghiệm thu. Bấm Kết quả để xem minh chứng và lịch sử.",
+    "模擬資料日期為 2027/07/01：個人目標已驗收；團隊目標已通過第 1 階段，第 2 階段待驗收。點選成果查看佐證與紀錄。"
+  ],
+  "dashboardDemoComplete": [
+    "Cá nhân đã đạt",
+    "個人已取得"
+  ],
+  "dashboardDemoStage": [
+    "Nhóm đã đạt giai đoạn 1",
+    "團隊第 1 階段已取得"
+  ],
+  "dashboardDemoTotal": [
+    "Tổng điểm giả lập",
+    "模擬總分"
+  ],
+  "approvedPointsShort": [
+    "Điểm được duyệt",
+    "核准分數"
+  ],
+  "earnedPointsShort": [
+    "Điểm đã đạt",
+    "已取得分數"
+  ],
+  "resultTableHint": [
+    "Bấm tên mục tiêu để mở hoặc thu gọn chi tiết. Điểm hiển thị là của nhân viên này.",
+    "點選目標名稱可展開或收合明細。顯示分數為此員工的分數。"
+  ],
+  "optionalEvidence": [
+    "Minh chứng (không bắt buộc)",
+    "佐證（選填）"
+  ],
+  "optionalEvidenceHint": [
+    "Có thể gửi báo cáo hoặc kết quả chưa kèm minh chứng. Người đánh giá có thể yêu cầu bổ sung trước khi xác nhận đạt.",
+    "可先提交未附佐證的報告或成果。評核人可要求補件後再確認通過。"
+  ],
+  "evidenceNote": [
+    "Mô tả minh chứng",
+    "佐證說明"
+  ],
+  "evidenceLinks": [
+    "Link web (mỗi dòng một link, tối đa 10)",
+    "網頁連結（每行一個，最多 10 個）"
+  ],
+  "evidenceFiles": [
+    "Tải file / hình ảnh",
+    "上傳檔案／圖片"
+  ],
+  "noEvidence": [
+    "Chưa có minh chứng",
+    "尚無佐證"
+  ],
+  "uploadedEvidence": [
+    "Tệp đã tải lên (được giữ nếu gửi báo cáo lỗi)",
+    "已上傳檔案（報告送出失敗時仍保留）"
+  ],
+  "GOAL_LINK_INVALID": [
+    "Link phải bắt đầu bằng https:// hoặc http://, tối đa 10 link và không chứa thông tin đăng nhập.",
+    "連結須以 https:// 或 http:// 開頭，最多 10 個，且不得包含登入資訊。"
+  ],
+  "GOAL_RESULT_REQUIRED": [
+    "Vui lòng nhập kết quả đạt được.",
+    "請填寫已達成的成果。"
+  ],
+  "request-report-evidence": [
+    "Yêu cầu bổ sung báo cáo",
+    "要求補充報告"
+  ],
+  "supplement-report": [
+    "Bổ sung minh chứng",
+    "補充佐證"
+  ],
+  "sample": [
+    "Dữ liệu giả lập",
+    "模擬資料"
+  ],
+  "cycleActions": [
+    "Thao tác kỳ xét",
+    "評核期操作"
+  ],
+  "masterAccountHint": [
+    "HR cần thêm tài khoản tại Quản trị → Người dùng, sau đó chọn tài khoản để liên kết với nhân viên tại đây. Phải hoàn tất liên kết thì nhân viên mới đăng ký mục tiêu được. Nếu tài khoản đã có, chọn liên kết, không tạo lại.",
+    "人事須先於管理 → 使用者新增帳號，再於此處選擇帳號並連結員工。完成連結後，員工才能登記目標。若帳號已存在，直接選擇連結，無須重建。"
+  ],
+  "masterActions": [
+    "Thao tác",
+    "操作"
+  ],
+  "masterLastCalculated": [
+    "Tính ngược từ kỳ sắp tới",
+    "依下次晉級日回推"
+  ],
+  "reportTracking": [
+    "Theo dõi báo cáo tháng",
+    "每月回報追蹤"
+  ],
+  "reportPeriod": [
+    "Kỳ báo cáo / hạn nộp",
+    "回報期／截止日"
+  ],
+  "reportDue": [
+    "Hạn báo cáo",
+    "回報截止日"
+  ],
+  "reportSubmitted": [
+    "Ngày đã nộp",
+    "提交日期"
+  ],
+  "lateDays": [
+    "Số ngày trễ",
+    "逾期天數"
+  ],
+  "reportLate": [
+    "Đã nộp trễ",
+    "已逾期提交"
+  ],
+  "reportOverdue": [
+    "Quá hạn — chưa nộp",
+    "已逾期 — 尚未提交"
+  ],
+  "reportOnTime": [
+    "Đã nộp đúng hạn",
+    "已準時提交"
+  ],
+  "reportPending": [
+    "Chưa tới hạn",
+    "尚未到期"
+  ],
+  "reportIssues": [
+    "Lỗi báo cáo trễ",
+    "逾期回報紀錄"
+  ],
+  "reportAnchorHint": [
+    "Hạn báo cáo theo ngày bắt đầu mục tiêu, lặp lại mỗi tháng. Tháng thiếu ngày tương ứng dùng ngày cuối tháng. Chọn kỳ cần nộp; báo cáo trễ vẫn được ghi nhận trong kết quả, không tự trừ điểm.",
+    "回報期限依目標開始日逐月計算；當月無對應日則取月底。請選擇回報期；逾期提交仍保留於結果，不自動扣分。"
+  ],
+  "GOAL_REPORT_PERIOD": [
+    "Chọn kỳ báo cáo đã mở theo ngày bắt đầu mục tiêu.",
+    "請選擇依目標開始日已開放的回報期。"
+  ],
+  "monthlyPolicy0": [
+    "Báo cáo tháng và nhắc trước hạn",
+    "每月回報及到期前提醒"
+  ],
+  "monthlyPolicy1": [
+    "Hạn báo cáo tính theo ngày bắt đầu mục tiêu; nhắc trước 7 ngày và lưu việc báo cáo trễ.",
+    "回報期限依目標開始日計算；提前七天提醒並記錄逾期。"
+  ],
+  "monthlyPolicy2": [
+    "Mốc báo cáo tháng",
+    "每月回報基準"
+  ],
+  "monthlyPolicy3": [
+    "Hạn đầu tiên bằng ngày bắt đầu mục tiêu cộng 1 tháng; các hạn sau cộng lần lượt 2, 3… tháng từ ngày bắt đầu ban đầu. Ví dụ bắt đầu 10/01 thì báo cáo trước hết ngày 10/02, 10/03… theo giờ Việt Nam. Nếu tháng không có ngày tương ứng, lấy ngày cuối tháng; tháng sau quay lại ngày gốc.",
+    "首次期限為目標開始日加一個月，後續依原始開始日加二、三個月。例：01/10 開始，須於 02/10、03/10 越南時間當日結束前回報。當月無對應日期時取月底，下月回復原始日期。"
+  ],
+  "monthlyPolicy4": [
+    "Người báo cáo và kỳ báo cáo",
+    "回報人與回報期"
+  ],
+  "monthlyPolicy5": [
+    "Mỗi người tham gia cập nhật phần việc của mình trong Báo cáo → Ghi nhận báo cáo. Hạn báo cáo tính từ ngày bắt đầu mục tiêu, kể cả đang chờ duyệt điểm. Không ghi lỗi cho hạn trước 26/11/2026.",
+    "每位參與者於「報告 → 登記報告」更新自身工作。報告期限依目標開始日計算，包含待核分期間；不對 2026/11/26 前的期限記錄逾期。"
+  ],
+  "monthlyPolicy6": [
+    "Mail nhắc chuẩn bị báo cáo",
+    "回報準備提醒郵件"
+  ],
+  "monthlyPolicy7": [
+    "Hệ thống kiểm tra hằng ngày lúc 08:30 giờ Việt Nam và gửi tối đa 1 mail nhắc cho mỗi người, mỗi mục tiêu, mỗi kỳ vào trước hạn 7 ngày lịch. Chỉ nhắc người chưa nộp, còn làm việc thuộc Khối văn phòng và có tài khoản/email đang hoạt động. Không gửi cho dữ liệu giả lập. Nếu bỏ lỡ lượt chạy, gửi bù trong khoảng từ ngày nhắc đến hết hạn; đã nộp hoặc quá hạn thì không gửi mail nhắc chuẩn bị nữa.",
+    "系統每日越南時間 08:30 檢查，於截止前七個日曆天，為每人、每目標、每回報期最多寄送一次提醒。僅提醒未提交、仍在職的辦公部門員工，且須有有效帳號及電子郵件；不寄送模擬資料。錯過執行時可在提醒日起至截止日補寄，已提交或逾期則不再寄準備提醒。"
+  ],
+  "monthlyPolicy8": [
+    "Cảnh báo và lưu lỗi trễ",
+    "逾期警示與紀錄"
+  ],
+  "monthlyPolicy9": [
+    "Sau hết ngày hạn nộp theo giờ Việt Nam, kỳ chưa nộp hiển thị Quá hạn — chưa nộp. Khi nộp bổ sung, đổi thành Đã nộp trễ và giữ hạn, ngày nộp, số ngày trễ trong Kết quả của từng mục tiêu. Lỗi được lưu khi kiểm tra tự động, báo cáo đã nộp lưu mốc hạn ngay khi gửi. Không tự trừ điểm hoặc tự kết luận tăng bậc; người đánh giá xem xét theo quy định.",
+    "越南時間截止日結束後，未提交者顯示「已逾期 — 尚未提交」。補交後改為「已逾期提交」，各目標結果保留期限、提交日及逾期天數。排程檢查保存逾期紀錄；提交時保存期限。不自動扣分或判定晉級，評估人依規定審查。"
+  ],
+  "monthlyPolicy10": [
+    "Kết thúc và gửi thư lỗi",
+    "結案與寄信異常"
+  ],
+  "monthlyPolicy11": [
+    "Báo cáo tiếp tục theo tháng khi mục tiêu đang thực hiện, chờ bổ sung hoặc chờ nghiệm thu, kể cả đã qua hạn hoàn thành dự kiến; dừng tạo kỳ sau ngày ghi nhận kết quả cuối cùng. Thư dùng Gmail HR đã cấu hình, chỉ gửi khi xác minh đúng tài khoản. Chưa kết nối thì giữ thư chờ và báo HR; chưa có mã xác nhận gửi thì không tự gửi lại để tránh trùng. Cảnh báo và lưu lỗi hoạt động độc lập với việc gửi thư.",
+    "目標執行中、待補件或待驗收時持續每月回報，即使超過預定完成日；最終結果確認日之後不再產生新期。郵件僅經已驗證的設定人事 Gmail 寄送。未連線則保留待寄並通知人事；無寄送確認碼不自動重寄，以防重複。逾期警示及紀錄不依賴郵件寄送成功。"
+  ],
+  "apPreview": [
+    "Mẫu duyệt mức điểm mục tiêu",
+    "目標核定積分範例"
+  ],
+  "apTitle": [
+    "TỔNG GIÁM ĐỐC — Phê duyệt điểm mục tiêu",
+    "總經理 — 目標積分審核"
+  ],
+  "apDemo": [
+    "Mẫu tương tác • Không lưu hồ sơ hoặc cộng điểm thật",
+    "互動範例 • 不儲存正式紀錄或計入實際積分"
+  ],
+  "apProgress": [
+    "Tiến độ hiện tại (%) — không bắt buộc",
+    "目前進度（%）— 選填"
+  ],
+  "apName": [
+    "[GIẢ LẬP] Cải tiến tổng hợp báo cáo tuần",
+    "[模擬] 每週報表彙整改進"
+  ],
+  "apEmployee": [
+    "Nhân viên Minh (giả lập)",
+    "Minh 員工（模擬）"
+  ],
+  "apOwner": [
+    "Người trình / trưởng nhóm",
+    "送審人／組長"
+  ],
+  "apDuration": [
+    "Thời gian dự kiến",
+    "預計期間"
+  ],
+  "apThree": [
+    "3 tháng",
+    "3 個月"
+  ],
+  "apSix": [
+    "6 tháng",
+    "6 個月"
+  ],
+  "apNine": [
+    "9 tháng",
+    "9 個月"
+  ],
+  "apFifteen": [
+    "15 tháng",
+    "15 個月"
+  ],
+  "apGoal": [
+    "Giảm thời gian tổng hợp báo cáo từ 120 xuống tối đa 45 phút; độ chính xác tối thiểu 98%.",
+    "報表彙整時間由 120 分鐘降至最多 45 分鐘，準確率至少 98%。"
+  ],
+  "apHalf": [
+    "Đã có kết quả thử nghiệm: 43 phút/báo cáo, chính xác 49/50 mục. Tiếp tục kiểm chứng và hoàn thiện hướng dẫn.",
+    "已有試行成果：每份報告 43 分鐘，50 項中 49 項正確；持續驗證並完成說明。"
+  ],
+  "apFull": [
+    "Đã kiểm chứng đủ 4 tuần: trung bình 42 phút/báo cáo, chính xác 49/50 mục (98%). Đã hoàn thiện hướng dẫn thao tác.",
+    "已完成四週驗證：每份報告平均 42 分鐘，50 項中 49 項正確（98%）。已完成作業說明。"
+  ],
+  "apEvidence": [
+    "Minh chứng kèm theo (mẫu)",
+    "附加佐證（範例）"
+  ],
+  "apFiles": [
+    "Bảng đo thời gian • Bảng đối chiếu 50 mục • Hình ảnh kết quả thử nghiệm",
+    "工時量測表 • 50 項核對表 • 試行結果圖片"
+  ],
+  "apSuggestion": [
+    "Điểm hệ thống gợi ý",
+    "系統建議積分"
+  ],
+  "apApproved": [
+    "Điểm TỔNG GIÁM ĐỐC duyệt",
+    "總經理核定積分"
+  ],
+  "apBasis": [
+    "Căn cứ gợi ý",
+    "建議依據"
+  ],
+  "apRule": [
+    "Chỉ ghi nhận điểm sau khi người đánh giá kết luận đạt và TỔNG GIÁM ĐỐC phê duyệt kết quả. Duyệt mức điểm hoặc khai hoàn thành không tự cộng điểm.",
+    "僅在評估人員判定合格且總經理核准成果後認列積分。核准分數或填報完成不會自動加分。"
+  ],
+  "apAdjust": [
+    "Lý do điều chỉnh / nhận xét",
+    "調整理由／意見"
+  ],
+  "apRequired": [
+    "Khi đổi điểm so với mức gợi ý, cần ghi rõ lý do điều chỉnh.",
+    "變更建議積分時，須填寫調整理由。"
+  ],
+  "apSubmit": [
+    "Duyệt điểm — mô phỏng",
+    "核定積分 — 模擬"
+  ],
+  "apReturn": [
+    "Yêu cầu bổ sung — mô phỏng",
+    "要求補件 — 模擬"
+  ],
+  "apHalfNote": [
+    "Chỉ ghi nhận điểm sau khi người đánh giá kết luận đạt và TỔNG GIÁM ĐỐC phê duyệt kết quả. Duyệt mức điểm hoặc khai hoàn thành không tự cộng điểm.",
+    "僅在評估人員判定合格且總經理核准成果後認列積分。核准分數或填報完成不會自動加分。"
+  ],
+  "apFullNote": [
+    "Chỉ ghi nhận điểm sau khi người đánh giá kết luận đạt và TỔNG GIÁM ĐỐC phê duyệt kết quả. Duyệt mức điểm hoặc khai hoàn thành không tự cộng điểm.",
+    "僅在評估人員判定合格且總經理核准成果後認列積分。核准分數或填報完成不會自動加分。"
+  ],
+  "apTeam": [
+    "Điểm mỗi thành viên hoàn thành phần việc",
+    "每位完成分工的組員積分"
+  ],
+  "apTeamRule": [
+    "Bằng một nửa điểm trưởng nhóm được duyệt.",
+    "為組長核定積分的一半。"
+  ],
+  "apSuccess": [
+    "Đã mô phỏng duyệt mức điểm cho mục tiêu; chưa ghi nhận điểm đạt.",
+    "已模擬核定目標積分，尚未計入已取得積分。"
+  ],
+  "apReturned": [
+    "Đã mô phỏng trả bổ sung. Không thay đổi hồ sơ thật.",
+    "已模擬退回補件，未更動正式紀錄。"
+  ],
+  "apReasonError": [
+    "Vui lòng ghi lý do điều chỉnh hoặc nội dung cần bổ sung.",
+    "請填寫調整理由或需要補充的內容。"
+  ],
+  "apChoice": [
+    "Đăng ký mục tiêu trước khi thực hiện. TỔNG GIÁM ĐỐC có thể duyệt hoặc điều chỉnh mức điểm sau đó; trong lúc chờ, nhân viên vẫn thực hiện và báo cáo đúng hạn.",
+    "執行前先登記目標。總經理可稍後核准或調整分數；待核期間，員工仍須執行並準時回報。"
+  ],
+  "apPolicy0": [
+    "Duyệt mức điểm mục tiêu — giao diện mẫu",
+    "核准目標分數 — 介面範例"
+  ],
+  "apPolicy1": [
+    "Đăng ký mục tiêu trước khi thực hiện. TỔNG GIÁM ĐỐC có thể duyệt hoặc điều chỉnh mức điểm sau đó; trong lúc chờ, nhân viên vẫn thực hiện và báo cáo đúng hạn.",
+    "執行前先登記目標。總經理可稍後核准或調整分數；待核期間，員工仍須執行並準時回報。"
+  ],
+  "apPolicy2": [
+    "Cách xem mẫu",
+    "如何檢視範例"
+  ],
+  "apPolicy3": [
+    "Mục tiêu → Đánh giá và phê duyệt. Hồ sơ giả lập cho phép thử thao tác, không lưu điểm thật hoặc gửi mail.",
+    "目標 → 評估與審核。模擬案件可試用操作，不保存真實積分或寄信。"
+  ],
+  "apPolicy4": [
+    "Điểm gợi ý và điều chỉnh",
+    "建議積分與調整"
+  ],
+  "apPolicy5": [
+    "Hệ thống gợi ý theo loại dự án, cá nhân/nhóm và thời gian dự kiến. TỔNG GIÁM ĐỐC xem tiến độ, kết quả, minh chứng rồi quyết định mức điểm; khi điều chỉnh cần ghi lý do. Thành viên hoàn thành phần việc được một nửa điểm trưởng nhóm.",
+    "系統依專案類別、個人／團隊及預計期間建議積分。總經理檢視進度、成果及佐證後決定積分；調整時須填理由。完成分工的組員獲組長積分的一半。"
+  ],
+  "apPolicy6": [
+    "Phân biệt duyệt điểm và ghi nhận kết quả",
+    "區分核定積分與成果確認"
+  ],
+  "apPolicy7": [
+    "Chỉ ghi nhận điểm sau khi người đánh giá kết luận đạt và TỔNG GIÁM ĐỐC phê duyệt kết quả. Duyệt mức điểm hoặc khai hoàn thành không tự cộng điểm.",
+    "僅在評估人員判定合格且總經理核准成果後認列積分。核准分數或填報完成不會自動加分。"
+  ],
+  "apNotStarted": [
+    "Chưa thực hiện — đăng ký mục tiêu từ đầu. Chưa có kết quả hoặc minh chứng.",
+    "尚未執行 — 從開始登記目標，尚無成果或佐證。"
+  ],
+  "apNoEvidence": [
+    "Chưa có minh chứng; bổ sung khi thực hiện và đánh giá kết quả.",
+    "尚無佐證；執行及成果評估時補充。"
+  ],
+  "pointClarification0": [
+    "Đăng ký và gửi mục tiêu trước khi bắt đầu thực hiện. Nêu rõ mục tiêu, cách kiểm tra, thời hạn, người đánh giá và phần việc từng người.",
+    "開始執行前須登記並送出目標，載明目標、驗證方式、期限、評估人員及各人分工。"
+  ],
+  "pointClarification1": [
+    "Đăng ký, duyệt mức điểm và ghi nhận điểm",
+    "目標登記、核定積分與取得積分"
+  ],
+  "pointClarification2": [
+    "Đăng ký và gửi mục tiêu trước khi bắt đầu thực hiện. Nêu rõ mục tiêu, cách kiểm tra, thời hạn, người đánh giá và phần việc từng người.",
+    "開始執行前須登記並送出目標，載明目標、驗證方式、期限、評估人員及各人分工。"
+  ],
+  "pointClarification3": [
+    "Mục tiêu → Phê duyệt → Mẫu duyệt mức điểm mục tiêu. Mẫu hiển thị điểm gợi ý và mức điểm TỔNG GIÁM ĐỐC duyệt; không lưu quyết định hoặc cộng điểm thật.",
+    "目標 → 審核 → 目標核定積分範例。範例顯示建議積分與總經理核定積分，不儲存決定或計入實際積分。"
+  ],
+  "pointClarification4": [
+    "Chỉ ghi nhận điểm sau khi người đánh giá kết luận đạt và TỔNG GIÁM ĐỐC phê duyệt kết quả. Duyệt mức điểm hoặc khai hoàn thành không tự cộng điểm.",
+    "僅在評估人員判定合格且總經理核准成果後認列積分。核准分數或填報完成不會自動加分。"
+  ],
+  "pointSubmissionRule": [
+    "Đăng ký mục tiêu trước khi thực hiện. TỔNG GIÁM ĐỐC có thể duyệt hoặc điều chỉnh mức điểm sau đó; trong lúc chờ, nhân viên vẫn thực hiện và báo cáo đúng hạn.",
+    "執行前先登記目標。總經理可稍後核准或調整分數；待核期間，員工仍須執行並準時回報。"
+  ],
+  "registrationTimingTitle": [
+    "Thời điểm đăng ký mục tiêu",
+    "目標登記時機"
+  ],
+  "registrationTimingBody": [
+    "Đăng ký và gửi mục tiêu trước khi bắt đầu thực hiện. Nêu rõ mục tiêu, cách kiểm tra, thời hạn, người đánh giá và phần việc từng người.",
+    "開始執行前須登記並送出目標，載明目標、驗證方式、期限、評估人員及各人分工。"
+  ],
+  "evaluateGoal": [
+    "Đánh giá",
+    "評估"
+  ],
+  "approvalDecision": [
+    "Duyệt mức điểm cho mục tiêu",
+    "核定目標積分"
+  ],
+  "suggestedGoalPoints": [
+    "Điểm hệ thống gợi ý",
+    "系統建議積分"
+  ],
+  "approvedGoalPoints": [
+    "Mức điểm được duyệt",
+    "核定積分"
+  ],
+  "approvalNotAward": [
+    "Phê duyệt điểm chỉ xác định mức điểm của mục tiêu. Chỉ ghi nhận điểm cho người đạt sau khi TỔNG GIÁM ĐỐC phê duyệt kết quả.",
+    "核准分數僅決定目標的分值。總經理核准成果後，才為合格人員認列積分。"
+  ],
+  "approvalBasis": [
+    "Gợi ý theo loại dự án, hình thức và thời gian dự kiến. Dự án nhóm: thành viên hoàn thành phần việc được một nửa điểm trưởng nhóm.",
+    "依專案類別、形式及預計期間建議。團隊中完成分工的組員取得組長積分的一半。"
+  ],
+  "adjustmentReason": [
+    "Lý do điều chỉnh / nhận xét phê duyệt",
+    "調整理由／審核意見"
+  ],
+  "adjustmentRequired": [
+    "Có thể điều chỉnh điểm đã duyệt trước khi chốt kết quả. Khi đổi mức điểm cần ghi lý do; lịch sử lưu điểm cũ, mới, người sửa và thời gian.",
+    "成果結案前可調整已核准分數。變更時須說明原因；紀錄保存原分數、新分數、修改人及時間。"
+  ],
+  "confirmGoalPoints": [
+    "Xác nhận duyệt mức điểm",
+    "確認核定積分"
+  ],
+  "approvalOnlyDirector": [
+    "Chỉ TỔNG GIÁM ĐỐC được chỉ định mới được chỉnh và duyệt điểm. Bạn đang xem hồ sơ.",
+    "僅指定總經理可調整及核定積分。目前為檢視模式。"
+  ],
+  "approvalNotPending": [
+    "Hồ sơ không ở trạng thái chờ duyệt mục tiêu. Mức điểm hiện có chỉ được xem, không sửa lại điểm đã duyệt tại đây.",
+    "案件目前不處於目標待審狀態。此處僅可檢視，不能更改已核定積分。"
+  ],
+  "approvalSampleReadonly": [
+    "Đây là hồ sơ giả lập, chỉ xem trong màn xử lý hồ sơ; không ghi quyết định hoặc điểm thật.",
+    "此為模擬案件，在案件處理畫面中僅供檢視，不記錄正式決定或實際積分。"
+  ],
+  "evaluationOnlyAssigned": [
+    "Chỉ người được chỉ định đánh giá trong hồ sơ mới được xác nhận kết quả hoặc yêu cầu bổ sung.",
+    "僅案件中指定的評估人可確認成果或要求補件。"
+  ],
+  "evaluationAwaitResult": [
+    "Chưa có kết quả đang chờ nghiệm thu. Có thể phản hồi báo cáo đã gửi; đánh giá kết quả khi người phụ trách nộp hồ sơ nghiệm thu.",
+    "目前無待驗收成果。可回覆已提交報告；負責人提交驗收資料後再評估成果。"
+  ],
+  "evaluationAwardHint": [
+    "Đối chiếu kết quả và minh chứng. Nếu đạt, trình TỔNG GIÁM ĐỐC duyệt kết quả; nếu chưa đạt, yêu cầu bổ sung và ghi hạn nộp, chưa trình TỔNG GIÁM ĐỐC.",
+    "核對成果及佐證。合格時送總經理核准成果；未達標時要求補件並指定期限，暫不送總經理。"
+  ],
+  "reviewPolicy0": [
+    "Mở hồ sơ để xử lý",
+    "開啟案件處理"
+  ],
+  "reviewPolicy1": [
+    "Mục tiêu → Đánh giá và phê duyệt. Trên từng dòng, bấm Xem hồ sơ, Đánh giá hoặc Phê duyệt. Hồ sơ thật dùng trực tiếp các nút này; không cần mở màn mẫu riêng.",
+    "目標 → 評估與審核。每列可點選查看案件、評估或審核。正式案件直接使用這些按鈕，不需另開範例。"
+  ],
+  "reviewPolicy2": [
+    "Đánh giá và phê duyệt theo tài khoản",
+    "依帳號權限評估與審核"
+  ],
+  "reviewPolicy3": [
+    "Quyền xem và thao tác",
+    "檢視與操作權限"
+  ],
+  "reviewPolicy4": [
+    "Người đăng ký chọn người đánh giá. Đánh giá và phản hồi chỉ do tài khoản được chỉ định thực hiện; TỔNG GIÁM ĐỐC được chỉ định duyệt mức điểm bất kỳ lúc nào sau gửi đăng ký, kể cả đã có báo cáo hoặc kết quả đánh giá. HR có nút Xem đánh giá / Xem phê duyệt để theo dõi, không thay quyền quyết định. Hồ sơ mẫu chỉ đọc được ghi rõ.",
+    "登記人指定評估人，僅該帳號可評估及回覆。指定總經理可於送出登記後隨時核分，包括已有報告或評估結果時。人資以查看評估／查看審核追蹤，不代替決策；唯讀範例會明確標示。"
+  ],
+  "reviewPolicy5": [
+    "Duyệt mức điểm",
+    "核定積分"
+  ],
+  "reviewPolicy6": [
+    "Bấm Phê duyệt trên dòng hồ sơ để xem mục tiêu, cách kiểm tra, kết quả đã nộp nếu có, điểm hệ thống gợi ý và điểm duyệt. TỔNG GIÁM ĐỐC có thể điều chỉnh, phải ghi lý do khi khác mức điền sẵn. Khi lưu, hệ thống kiểm tra quyền, trạng thái và phiên bản hồ sơ; lưu tài khoản, thời gian, mức điểm và nhận xét. Duyệt điểm không tự ghi nhận điểm đạt.",
+    "在案件列點選審核，可查看目標、驗證方法、已提交成果、系統建議積分與核定積分。總經理可調整，與預填值不同時須填理由。儲存時檢查權限、狀態及版本，記錄帳號、時間、積分及意見。核定積分不自動計入已取得積分。"
+  ],
+  "reviewPolicy7": [
+    "Đánh giá kết quả",
+    "成果評估"
+  ],
+  "relatedGoalRecords": [
+    "Hồ sơ liên quan của mục tiêu",
+    "目標相關資料"
+  ],
+  "registrationDossier": [
+    "Mục tiêu đăng ký",
+    "已登記目標"
+  ],
+  "reportDossier": [
+    "Báo cáo và minh chứng",
+    "報告與佐證"
+  ],
+  "reviewRelatedPolicy": [
+    "Trong khung Đánh giá hoặc Phê duyệt, bấm Mục tiêu đăng ký, Báo cáo và minh chứng hoặc Lịch sử xử lý để xem đầy đủ hồ sơ cùng mục tiêu. Bao gồm phần việc từng người, từng báo cáo, kết quả đã nộp, phản hồi, yêu cầu bổ sung, tệp và link minh chứng. Chuyển phần xem không xóa điểm hoặc nhận xét đang nhập. Quyền tải tệp vẫn kiểm tra theo tài khoản và dự án.",
+    "在評估或審核視窗中，點選已登記目標、報告與佐證或處理紀錄，可查看同一目標的完整資料，包含每人分工、各期報告、已提交成果、回覆、補件要求、附件及佐證連結。切換檢視不清除正在輸入的積分或意見。下載附件仍依帳號及專案權限檢查。"
+  ],
+  "reviewRelatedTitle": [
+    "Xem đầy đủ hồ sơ trước khi quyết định",
+    "決定前檢視完整資料"
+  ],
+  "compactPolicy0": [
+    "Dữ liệu nhân viên dùng chung",
+    "共用員工資料"
+  ],
+  "compactPolicy1": [
+    "HR nhập và sửa dữ liệu tại Quản trị → Hồ sơ cá nhân; Đánh giá nhân viên và Mục tiêu cùng sử dụng. Thời gian nghỉ được cập nhật tại đây theo mục quy định nghỉ dài hạn bên dưới.",
+    "人事於管理 → 個人檔案輸入及修改資料；員工評估與目標共用此資料。休假期間亦於此處更新，詳見下方長期休假規定。"
+  ],
+  "compactPolicy2": [
+    "Liên kết tài khoản hiện có",
+    "連結既有帳號"
+  ],
+  "compactPolicy3": [
+    "Dùng lại tài khoản đã có, đối chiếu đúng mã nhân viên; trường hợp trùng tên hoặc thiếu hồ sơ cần HR kiểm tra. Hệ thống không tự gán lại liên kết sau khi HR sửa hoặc bỏ liên kết.",
+    "使用既有帳號並核對員工編號；同名或資料不完整時由人事確認。人事修改或解除連結後，系統不會自動重新指派。"
+  ],
+  "compactPolicy4": [
+    "Phạm vi áp dụng và thiết lập tài khoản",
+    "適用範圍與帳號設定"
+  ],
+  "compactPolicy5": [
+    "HR chuẩn bị dữ liệu nhân viên và quyền truy cập tại Quản trị.",
+    "人事於管理功能準備員工資料及存取權限。"
+  ],
+  "compactPolicy6": [
+    "Thời điểm trình duyệt",
+    "送審時點"
+  ],
+  "compactPolicy7": [
+    "Đăng ký và gửi mục tiêu trước khi bắt đầu thực hiện. Nêu rõ mục tiêu, cách kiểm tra, thời hạn, người đánh giá và phần việc từng người.",
+    "開始執行前須登記並送出目標，載明目標、驗證方式、期限、評估人員及各人分工。"
+  ],
+  "compactPolicy8": [
+    "Lưu nháp và gửi duyệt",
+    "儲存草稿與送審"
+  ],
+  "compactPolicy9": [
+    "Chọn Lưu nháp rồi Gửi duyệt. TỔNG GIÁM ĐỐC Tsai Hung Chiang được điền cố định. Nếu chấm theo giai đoạn, khai báo các giai đoạn và tỷ trọng tổng 100% trong hồ sơ trình duyệt.",
+    "選擇儲存草稿後送審，總經理固定為 Tsai Hung Chiang。如採分階段計分，應於送審資料填寫各階段及總和為 100% 的權重。"
+  ],
+  "compactPolicy10": [
+    "Đăng ký mục tiêu",
+    "登記目標"
+  ],
+  "compactPolicy11": [
+    "Chuẩn bị nội dung, người đánh giá và phần việc trước khi gửi duyệt.",
+    "送審前準備目標內容、評估人及工作分工。"
+  ],
+  "compactPolicy12": [
+    "Mức gợi ý để trình duyệt; cách phê duyệt và ghi điểm được quy định ở các mục bên dưới.",
+    "供送審參考的建議積分；審核及實際計分方式見下方規定。"
+  ],
+  "compactPolicy13": [
+    "Kiểm chứng và duy trì chất lượng",
+    "驗證與品質維持"
+  ],
+  "compactPolicy14": [
+    "Chỉ tiêu duy trì chất lượng cần kết quả 4 tháng liên tục. Trường hợp cần hơn 3 tháng kiểm chứng có thể trình duyệt 3 điểm; không tự tăng điểm vì thực tế kéo dài.",
+    "品質維持指標須具備連續 4 個月成果。需要超過 3 個月驗證者可提出 3 分審核；實際延長期間不會自動增加積分。"
+  ],
+  "compactPolicy15": [
+    "Thời hạn dự án nhóm",
+    "團隊專案期限"
+  ],
+  "compactPolicy16": [
+    "Đến 6 tháng: định hướng mức điểm thấp; trên 6 đến 12 tháng: xem xét độ khó và phạm vi; trên 12 tháng: thường xem xét mức cao. Thời gian không tự quyết định mức điểm.",
+    "6 個月以內以較低建議積分為方向；超過 6 至 12 個月依難度與範圍考量；超過 12 個月通常考慮較高積分。期間長短不會自動決定積分。"
+  ],
+  "compactPolicy17": [
+    "Thời hạn và phân công dự án",
+    "專案期限與分工"
+  ],
+  "compactPolicy18": [
+    "Xác định thời hạn theo loại dự án, độ khó và phạm vi thực hiện.",
+    "依專案類型、難度及執行範圍訂定期限。"
+  ],
+  "compactPolicy19": [
+    "Trả sửa và kiểm soát hồ sơ",
+    "退回修改與案件管控"
+  ],
+  "compactPolicy20": [
+    "TỔNG GIÁM ĐỐC có thể trả sửa đăng ký khi chưa có báo cáo hoặc kết quả. Khi đã thực hiện báo cáo, dùng nhận xét và yêu cầu bổ sung minh chứng, không đưa hồ sơ về nháp làm mất lịch sử. Thành viên không tự duyệt hay tự nghiệm thu. Mọi quyết định lưu người thực hiện, thời gian và phiên bản; bản cũ bị chặn khi có cập nhật đồng thời.",
+    "尚無報告或成果時，總經理可退回登記修改。已有報告後，以意見及補充佐證要求處理，不退回草稿而遺失歷史。成員不得自行核分或驗收。決定均保留操作人、時間及版本；並行更新時阻擋舊版本。"
+  ],
+  "compactPolicy21": [
+    "Thông báo phê duyệt",
+    "審核通知"
+  ],
+  "compactPolicy22": [
+    "Khi Gửi duyệt (không phải Lưu nháp), hệ thống lưu thư báo TỔNG GIÁM ĐỐC cùng lần gửi đăng ký; thư Việt–Trung phồn thể có link mở hồ sơ. Mỗi lần gửi lại hợp lệ tạo một thông báo, không lặp do bấm lưu trùng. Chỉ gửi bằng đúng Gmail HR đã cấu hình; nếu thiếu kết nối thì giữ hàng đợi và lịch bảo trì tự động thử thư đang chờ. Hiển thị trạng thái gửi trong hồ sơ; chỉ báo Đã gửi khi Gmail trả mã thư. Trạng thái chưa rõ cần HR kiểm tra, không tự gửi lại; hồ sơ giả lập không gửi thư thật. Mail không bắt buộc TỔNG GIÁM ĐỐC duyệt ngay và không chặn thực hiện, báo cáo.",
+    "按送審（非儲存草稿）時，系統與登記一併保存通知總經理的中越雙語郵件，附案件連結。每次有效重新送審建立一則通知，不因重複儲存而重寄。僅使用已設定的人資 Gmail；缺少連線時保留佇列，由排程維護嘗試寄送待寄郵件。案件顯示郵件狀態，收到 Gmail 郵件編號才顯示已寄送。結果不明須由人資查核，不自動重寄；模擬案件不寄真實郵件。通知不要求立即核分，也不阻擋執行與回報。"
+  ],
+  "compactPolicy23": [
+    "Đánh giá và phê duyệt theo tài khoản",
+    "依帳號評估與審核"
+  ],
+  "compactPolicy24": [
+    "Thao tác tại Mục tiêu → Đánh giá và phê duyệt.",
+    "於目標 → 評估與審核進行操作。"
+  ],
+  "compactPolicy25": [
+    "Phản hồi báo cáo",
+    "報告回覆"
+  ],
+  "compactPolicy26": [
+    "Người đánh giá được chỉ định phản hồi trong 5 ngày làm việc tính từ ngày tiếp theo ngày gửi, theo giờ Việt Nam. HR xác nhận lịch làm việc và ngày nghỉ tại Báo cáo; chưa có lịch thì hệ thống báo chưa thiết lập, không tự suy đoán hạn.",
+    "指定評估人須自提交次日起 5 個工作日內回覆，以越南時間為準。人事於報告確認工作日及休假日；未設定日曆時系統顯示尚未設定，不自行推算期限。"
+  ],
+  "compactPolicy27": [
+    "Tệp và đường dẫn",
+    "檔案與連結"
+  ],
+  "compactPolicy28": [
+    "Minh chứng là tùy chọn khi gửi: mô tả, tối đa 10 link HTTP/HTTPS (mỗi dòng một link), hoặc tệp PDF, ảnh, Word, Excel, TXT, CSV. Giới hạn 10 MB/tệp và 40 tệp/dự án. Tệp được lưu và tải theo quyền dự án; báo cáo ghi nhận các tệp đã chọn.",
+    "提交時佐證可選填：說明、最多 10 個 HTTP/HTTPS 連結（每行一個），或 PDF、圖片、Word、Excel、TXT、CSV 檔案。每檔上限 10 MB，每專案最多 40 個檔案。依專案權限儲存與下載，報告記錄所選檔案。"
+  ],
+  "compactPolicy29": [
+    "Khi tải hoặc gửi lỗi",
+    "上傳或提交失敗時"
+  ],
+  "compactPolicy30": [
+    "Giữ biểu mẫu, xem thông báo và thử lại; các tệp đã tải thành công vẫn được giữ.",
+    "保留表單，查看提示後重試；已成功上傳的檔案仍會保留。"
+  ],
+  "compactPolicy31": [
+    "Minh chứng báo cáo và kết quả",
+    "報告與成果佐證"
+  ],
+  "compactPolicy32": [
+    "Có thể bổ sung tài liệu khi gửi hoặc theo yêu cầu của người đánh giá.",
+    "可於提交時或依評估人要求補充資料。"
+  ],
+  "compactPolicy33": [
+    "Đạt yêu cầu",
+    "符合要求"
+  ],
+  "compactPolicy34": [
+    "Chỉ ghi nhận điểm sau khi người đánh giá kết luận đạt và TỔNG GIÁM ĐỐC phê duyệt kết quả. Duyệt mức điểm hoặc khai hoàn thành không tự cộng điểm.",
+    "僅在評估人員判定合格且總經理核准成果後認列積分。核准分數或填報完成不會自動加分。"
+  ],
+  "compactPolicy35": [
+    "Ghi điểm theo giai đoạn",
+    "分階段計分"
+  ],
+  "compactPolicy36": [
+    "Chỉ áp dụng khi hồ sơ đã được duyệt chấm theo giai đoạn. Điểm giai đoạn = điểm được duyệt của từng người × tỷ trọng giai đoạn. Khi nghiệm thu toàn dự án đạt, chỉ cộng phần còn lại, không cộng trùng.",
+    "僅適用於已核准分階段計分的案件。階段積分＝每人核准積分 × 階段權重。全案驗收合格時僅補計剩餘部分，不重複加分。"
+  ],
+  "compactPolicy37": [
+    "Nghiệm thu và ghi nhận điểm",
+    "驗收與積分認列"
+  ],
+  "compactPolicy38": [
+    "Người đánh giá đối chiếu kết quả thực tế với hồ sơ đã duyệt.",
+    "評估人依核准案件核對實際成果。"
+  ],
+  "compactPolicy39": [
+    "Tính theo ngày vào làm",
+    "依到職日計算"
+  ],
+  "compactPolicy40": [
+    "Nhân viên mới: HR nhập ngày vào làm, hệ thống tính ngày tăng bậc đầu tiên là ngày 01 cùng tháng của 2 năm sau, bất kể vào làm ngày nào trong tháng. Ví dụ 01–30/11/2026 → 01/11/2028. Các kỳ sau cách 2 năm; kỳ hợp đồng độc lập. HR có thể sửa ngày khi có xác nhận.",
+    "新進員工由人事輸入到職日，系統將首次晉級日計為兩年後同月 1 日，不論該月哪一天到職。例如 2026/11/01–30 → 2028/11/01。之後每兩年一期，與合約週期無關。人事取得確認後可修改日期。"
+  ],
+  "compactPolicy41": [
+    "Mốc kỳ mới sau xác nhận",
+    "確認後的新週期基準"
+  ],
+  "compactPolicy42": [
+    "Chỉ khi HR ghi nhận đã nâng bậc mới đóng kỳ cũ và mở kỳ điểm mới từ 0. Mốc kế hoạch kế tiếp cộng 2 năm; ngày xác nhận thực tế lưu riêng, không tự dời lịch. Lịch sử kỳ cũ được giữ.",
+    "人事確認已晉級後，才結束舊期並開啟從 0 分開始的新期。下次預定日期加兩年；實際確認日期另存，不自動移動排程。舊期歷史保留。"
+  ],
+  "compactPolicy43": [
+    "Ngày tăng bậc theo kế hoạch",
+    "預定晉級日期"
+  ],
+  "compactPolicy44": [
+    "HR quản lý mốc tại Quản trị → Hồ sơ cá nhân.",
+    "人事於管理 → 個人檔案管理日期。"
+  ],
+  "compactPolicy45": [
+    "Kỳ đầy đủ",
+    "完整週期"
+  ],
+  "compactPolicy46": [
+    "Mục tiêu 5 điểm/người/năm; kỳ đủ 2 năm cần 10 điểm nghiệm thu đúng hạn (ví dụ năm đầu 4 điểm, năm sau 6 điểm).",
+    "每人每年目標 5 分；完整兩年週期須取得期限內驗收的 10 分（例如第一年 4 分、第二年 6 分）。"
+  ],
+  "compactPolicy47": [
+    "Hẹn đánh giá lại",
+    "安排重新評估"
+  ],
+  "compactPolicy48": [
+    "Giữ điểm đã đạt của kỳ hiện tại, không đặt lại về 0 khi hẹn đánh giá lại. Điểm được nghiệm thu bổ sung trong thời gian gia hạn được xem xét cho lần đánh giá lại nếu đạt trước hoặc trong hạn chốt mới; chỉ nộp báo cáo hoặc minh chứng chưa được tính là đạt điểm. Kết quả chốt ở mốc ban đầu vẫn được lưu riêng, không sửa thành đạt hồi tố.",
+    "安排重新評估時保留本期已取得積分，不歸零。延期期間新增且於新截止日前或當日驗收通過的積分，可納入重新評估；僅提交報告或佐證不等於取得積分。原定日期的結算結果另行保留，不追溯改為達標。"
+  ],
+  "compactPolicy49": [
+    "Yêu cầu điểm và hạn chốt kỳ xét",
+    "評核週期積分要求與截止日"
+  ],
+  "compactPolicy50": [
+    "Tra cứu ngưỡng điểm, hạn chốt và cách xử lý khi đánh giá lại.",
+    "查閱積分門檻、截止日及重新評估處理方式。"
+  ],
+  "compactPolicy51": [
+    "HR cập nhật thời gian nghỉ",
+    "人事更新休假期間"
+  ],
+  "compactPolicy52": [
+    "Quản trị → Hồ sơ cá nhân → Thời gian nghỉ: nhập loại nghỉ, ngày bắt đầu, ngày nghỉ cuối cùng và căn cứ. Bấm Sửa để gia hạn hoặc chỉnh ngày. Chỉ nhập thời gian đã xác nhận; chưa rõ ngày kết thúc thì cập nhật tiếp khi có xác nhận. Không cần thông tin bệnh lý.",
+    "管理 → 個人檔案 → 休假期間：輸入休假類型、開始日、最後休假日及依據。點選修改可延長或調整日期。僅輸入已確認期間；結束日未定時待確認後續補。不需輸入病況資料。"
+  ],
+  "compactPolicy53": [
+    "Tính lại và lưu lịch sử",
+    "重新計算與歷史記錄"
+  ],
+  "compactPolicy54": [
+    "Sau khi lưu, Mục tiêu tự tính lại điểm yêu cầu từ dữ liệu nghỉ dùng chung. Mỗi lần sửa lưu người cập nhật, thời điểm và dữ liệu trước/sau. Kỳ đã đóng giữ kết quả đã lưu; kỳ được miễn điểm vẫn giữ ngoại lệ.",
+    "儲存後，目標依共用休假資料自動重算所需積分。每次修改記錄更新人、時間及修改前後資料。已結束週期保留原結果；免計分週期仍保留例外。"
+  ],
+  "compactPolicy55": [
+    "Quy định Mục tiêu – Khối văn phòng. Chọn chủ đề để tra cứu; các mốc thời gian tính theo giờ Việt Nam.",
+    "目標規定－辦公部門。選擇主題查閱；各時間以越南時間為準。"
+  ],
+  "cycleDemoTitle": [
+    "Thao tác kỳ xét — giả lập",
+    "評核期操作－模擬"
+  ],
+  "cycleDemoNotice": [
+    "Chỉ thử trên Nhân viên Minh. Thao tác không lưu dữ liệu, không gửi mail và không thay đổi hồ sơ thật. Đóng khung sẽ bỏ kết quả thử.",
+    "僅供 Minh 模擬員工試用。不儲存資料、不寄信，也不變更真實案件。關閉視窗即捨棄試用結果。"
+  ],
+  "cycleDemoPromotion": [
+    "Giả sử công ty đã xét đầy đủ các tiêu chí và có quyết định tăng bậc. HR chỉ ghi nhận quyết định đó để mở kỳ tích lũy điểm mới.",
+    "假設公司已評估所有條件並作出晉級決定。人事僅記錄該決定，以開啟新的積分累計週期。"
+  ],
+  "cycleDemoReassess": [
+    "Thử hẹn ngày xem xét lại và ghi nội dung cần cải thiện. Điểm hiện tại và hạn chốt kế hoạch ban đầu được giữ nguyên.",
+    "試填重新評估日期與改善內容。現有積分與原計畫截止日保持不變。"
+  ],
+  "cycleDemoDecision": [
+    "Quyết định giả lập: công ty đã xem xét các tiêu chí và phê duyệt tăng bậc.",
+    "模擬決定：公司已審查各項條件並核准晉級。"
+  ],
+  "cycleDemoImprove": [
+    "Nội dung giả lập: cần cải thiện kết quả công việc trước lần xem xét lại.",
+    "模擬內容：下次評估前需改善工作成果。"
+  ],
+  "cycleDemoConfirm": [
+    "Tôi đang thử ghi nhận quyết định tăng bậc giả lập, không kết luận từ điểm Mục tiêu.",
+    "我正在模擬記錄晉級決定，並非依目標積分作出結論。"
+  ],
+  "cycleDemoClock": [
+    "Mốc thời gian mô phỏng",
+    "模擬時間基準"
+  ],
+  "cycleDemoRun": [
+    "Thử thao tác",
+    "試用操作"
+  ],
+  "cycleDemoPeriod": [
+    "Kỳ tích lũy điểm",
+    "積分累計週期"
+  ],
+  "cycleDemoPoints": [
+    "Điểm đã đạt trong kỳ",
+    "本期已取得積分"
+  ],
+  "cycleDemoHistory": [
+    "Lịch sử kỳ điểm",
+    "積分週期歷史"
+  ],
+  "cycleDemoCurrent": [
+    "Kỳ hiện tại đang theo dõi",
+    "目前追蹤中的週期"
+  ],
+  "cycleDemoArchived": [
+    "Kỳ cũ và điểm được lưu vào lịch sử (mô phỏng)",
+    "舊週期及積分保留於歷史（模擬）"
+  ],
+  "cycleDemoRetained": [
+    "Giữ kỳ và điểm hiện tại",
+    "保留目前週期與積分"
+  ],
+  "cycleDemoOutcome": [
+    "Kết quả thử — trước và sau",
+    "試用結果－前後比較"
+  ],
+  "cycleDemoItem": [
+    "Thông tin",
+    "資訊"
+  ],
+  "cycleDemoBefore": [
+    "Trước thao tác",
+    "操作前"
+  ],
+  "cycleDemoAfter": [
+    "Sau thao tác giả lập",
+    "模擬操作後"
+  ],
+  "cycleDemoNoDecision": [
+    "Đây không phải chức năng xét duyệt tăng bậc. Đủ điểm Mục tiêu chỉ là một tiêu chí; quyết định tăng bậc phải được xem xét và phê duyệt riêng.",
+    "此功能不是晉級審核。目標積分達標僅為其中一項條件；晉級決定須另行評估及核准。"
+  ],
+  "cycleDemoReset": [
+    "Thử lại từ đầu",
+    "重新試用"
+  ],
+  "cycleDemoInvalid": [
+    "Nhập ngày hợp lệ không trước mốc kỳ đang thử và ghi rõ nhận xét / lý do.",
+    "請輸入不早於模擬週期基準的有效日期，並填寫評語／理由。"
+  ],
+  "cycleDemoPolicy": [
+    "Thử thao tác kỳ xét tại dòng Nhân viên Minh (giả lập): chọn hẹn đánh giá lại hoặc ghi nhận đã tăng bậc để xem bảng trước/sau. Chỉ mô phỏng trong khung thử, không lưu hay gửi mail. Ghi nhận tăng bậc giả định đã có quyết định được phê duyệt sau khi xét các tiêu chí; điểm Mục tiêu không tự quyết định tăng bậc.",
+    "於 Minh 模擬員工列試用評核期操作：選擇重新評估或記錄已晉級，查看前後比較。僅於試用視窗模擬，不儲存或寄信。記錄晉級是假設已綜合評估各項條件並取得核准決定，目標積分不會自動決定晉級。"
+  ],
+  "profileGoalPoints": [
+    "Điểm Mục tiêu kỳ hiện tại",
+    "本期目標積分"
+  ],
+  "profileEarned": [
+    "Đã đạt",
+    "已取得"
+  ],
+  "profileMissing": [
+    "Còn thiếu",
+    "尚缺"
+  ],
+  "profileNotApplicable": [
+    "Chưa áp dụng Mục tiêu cho khối này",
+    "此部門類別尚未適用目標積分"
+  ],
+  "profilePointsHint": [
+    "Điểm đã đạt là điểm được nghiệm thu trong kỳ hiện tại. Điểm còn thiếu tính theo yêu cầu của kỳ sau khi giảm cho thời gian nghỉ. Đây chỉ là tiêu chí Mục tiêu, không phải kết luận tăng bậc.",
+    "已取得積分為本期驗收通過的積分。尚缺積分依扣除休假期間後的本期要求計算。此為目標條件，並非晉級結論。"
+  ],
+  "profilePointsRule": [
+    "Quản trị → Hồ sơ cá nhân hiển thị điểm Mục tiêu đã đạt và còn thiếu trong kỳ, tự lấy từ kết quả nghiệm thu và yêu cầu điểm đã điều chỉnh thời gian nghỉ. Kỳ được miễn hoặc chưa thiết lập được ghi rõ, không hiển thị thành thiếu điểm. Khối chưa áp dụng không tính điểm Mục tiêu.",
+    "管理 → 個人檔案顯示本期已取得及尚缺的目標積分，自動依驗收成果與休假調整後的要求計算。免計分或尚未設定的週期會明確標示，不視為缺分。未適用的部門類別不計目標積分。"
+  ],
+  "profileExplain": [
+    "Hiện hoặc ẩn giải thích",
+    "顯示或隱藏說明"
+  ],
+  "employeeTrackingTitle": [
+    "Theo dõi mục tiêu theo nhân viên",
+    "依員工追蹤目標"
+  ],
+  "reassessmentPolicy0": [
+    "Đánh giá lại khi xét tăng bậc",
+    "晉級重新評估"
+  ],
+  "reassessmentPolicy1": [
+    "Áp dụng khi chưa đạt điều kiện xét tăng bậc; phân biệt với bổ sung minh chứng cho từng mục tiêu.",
+    "適用於尚未符合晉級條件的情況，與個別目標補充佐證資料分開處理。"
+  ],
+  "reassessmentPolicy2": [
+    "Điều kiện áp dụng",
+    "適用條件"
+  ],
+  "reassessmentPolicy3": [
+    "Đến kỳ xét nhưng chưa đủ điểm hoặc chưa đạt yêu cầu, người phụ trách vẫn phải báo cáo và người đánh giá phải đánh giá theo quy định. Chỉ sau khi có đánh giá, TỔNG GIÁM ĐỐC mới xem xét cho đánh giá lại; không tự gia hạn vì thiếu điểm hoặc thiếu minh chứng.",
+    "到評核期但積分不足或未達要求時，負責人仍須回報，評估人仍須依規定評估。完成評估後，總經理才可考慮重新評估；積分或佐證不足不會自動延期。"
+  ],
+  "reassessmentPolicy4": [
+    "Phân biệt bổ sung minh chứng",
+    "與補充佐證資料的區別"
+  ],
+  "reassessmentPolicy5": [
+    "Người đánh giá trả hồ sơ mục tiêu để bổ sung minh chứng là bước xử lý của mục tiêu đó, không tự dời ngày xét tăng bậc. Chỉ chuyển sang đánh giá lại kỳ xét khi có quyết định gia hạn được phê duyệt.",
+    "評估人退回目標案件要求補充佐證，屬於該目標的處理步驟，不會自行延後晉級評核日期。只有核准延期後，才進入晉級重新評估。"
+  ],
+  "reassessmentPolicy6": [
+    "Phê duyệt và thông báo",
+    "核准與通知"
+  ],
+  "reassessmentPolicy7": [
+    "TỔNG GIÁM ĐỐC ghi nhận quyết định, lý do, nội dung cần cải thiện và ngày đánh giá lại tại hồ sơ kết quả đã được đánh giá. Không ghi nhận trực tiếp ở danh sách nhân viên. Quản lý thông báo quyết định cho nhân viên; HR theo dõi.",
+    "總經理於已完成評估的成果案件記錄決定、原因、改善事項及重新評估日期，不在員工名單直接登記。主管通知員工決定；人資追蹤。"
+  ],
+  "reassessmentPolicy8": [
+    "Giữ điểm và ghi nhận bổ sung",
+    "保留積分及補充認列"
+  ],
+  "reassessmentPolicy9": [
+    "Giữ điểm đã đạt của kỳ hiện tại, không đặt lại về 0 khi hẹn đánh giá lại. Điểm được nghiệm thu bổ sung trong thời gian gia hạn được xem xét cho lần đánh giá lại nếu đạt trước hoặc trong hạn chốt mới; chỉ nộp báo cáo hoặc minh chứng chưa được tính là đạt điểm. Kết quả chốt ở mốc ban đầu vẫn được lưu riêng, không sửa thành đạt hồi tố.",
+    "安排重新評估時保留本期已取得積分，不歸零。延期期間新增且於新截止日前或當日驗收通過的積分，可納入重新評估；僅提交報告或佐證不等於取得積分。原定日期的結算結果另行保留，不追溯改為達標。"
+  ],
+  "reassessmentPolicy10": [
+    "Hạn chốt khi đánh giá lại",
+    "重新評估截止日"
+  ],
+  "reassessmentPolicy11": [
+    "Giữ cách chốt theo quy định cũ: ngày 15 của tháng liền trước tháng đánh giá lại, đến hết ngày theo giờ Việt Nam, kể cả thứ Bảy, Chủ nhật hoặc ngày lễ. Điểm và minh chứng cần được hoàn tất, kiểm tra và xác nhận trong hạn này. Ví dụ đánh giá lại ngày 01/03/2028 thì hạn chốt là 15/02/2028.",
+    "沿用原截止規則：重新評估月份前一個月的15日，以越南時間當日結束為準，包含週六、週日及假日。積分與佐證須於此期限內完成、查核並確認。例如重新評估日期為2028/03/01，截止日為2028/02/15。"
+  ],
+  "reassessmentPolicy12": [
+    "Kết quả và thời điểm tăng bậc",
+    "評估結果與晉級生效時間"
+  ],
+  "reassessmentPolicy13": [
+    "Nếu đánh giá lại đạt đầy đủ các tiêu chí và được TỔNG GIÁM ĐỐC phê duyệt, tăng bậc theo tháng đánh giá lại được duyệt, không truy hồi về mốc ban đầu. Nếu chưa đạt, chưa ghi nhận tăng bậc; việc hẹn tiếp phải có quyết định mới, không tự gia hạn.",
+    "重新評估符合全部條件且經總經理核准後，依核准的重新評估月份晉級，不追溯至原定月份。若仍未達標，不記錄為已晉級；再次延期須另有決定，不自動延長。"
+  ],
+  "reassessmentPolicy14": [
+    "Kỳ xét tiếp theo — tạm thời",
+    "下一評核期 — 暫行規定"
+  ],
+  "reassessmentPolicy15": [
+    "Tạm thời giữ mốc kế hoạch cũ cho kỳ xét tiếp theo, không lấy ngày tăng bậc bị lùi cộng thêm 2 năm. Ví dụ mốc ban đầu 01/01/2028, đánh giá lại và tăng bậc 01/03/2028 thì mốc kế tiếp vẫn là 01/01/2030. Chỉ khi đã được tăng bậc mới bắt đầu tích lũy điểm kỳ mới từ 0; lưu lịch sử và không cộng trùng điểm kỳ trước.",
+    "下一評核期暫時維持原計畫日期，不以延後的晉級日期再加兩年。例如原定2028/01/01，重新評估後於2028/03/01晉級，下一評核日仍為2030/01/01。實際獲准晉級後才開始新期積分，從0分累積；保留歷史且不重複計入上期積分。"
+  ],
+  "viewEvaluation": [
+    "Xem đánh giá",
+    "查看評估"
+  ],
+  "viewApproval": [
+    "Xem phê duyệt",
+    "查看審核"
+  ],
+  "pointsAwaitApproval": [
+    "Chưa duyệt điểm",
+    "分數尚未核准"
+  ],
+  "pointsAlreadyApproved": [
+    "Mức điểm đã được phê duyệt. Xem điểm, người duyệt và lịch sử trong hồ sơ.",
+    "分數已核准。可在案件中查看分數、審核人及歷史。"
+  ],
+  "asyncApprovalHint": [
+    "TỔNG GIÁM ĐỐC có thể duyệt và điều chỉnh điểm sau khi gửi đăng ký. Nhân viên vẫn thực hiện, báo cáo tháng và nộp kết quả trong lúc chờ. Chỉ cộng điểm khi TỔNG GIÁM ĐỐC phê duyệt kết quả đạt sau bước đánh giá.",
+    "登記送出後，總經理可核准及調整分數。待核期間，員工仍須執行、按月回報及提交成果。經評估並由總經理核准達標成果後，才計入積分。"
+  ],
+  "evaluationBeforePoints": [
+    "Vẫn đánh giá được khi chưa duyệt điểm. Chỉ kết luận đạt mới trình TỔNG GIÁM ĐỐC duyệt điểm và kết quả; chưa đạt thì yêu cầu bổ sung.",
+    "尚未核分仍可評估。僅合格結論送總經理核准分數及成果；未達標則要求補件。"
+  ],
+  "approvalMailLabel": [
+    "Mail báo TỔNG GIÁM ĐỐC",
+    "通知總經理郵件"
+  ],
+  "approvalMail_sent": [
+    "Đã gửi",
+    "已寄送"
+  ],
+  "approvalMail_queued": [
+    "Chờ gửi từ Gmail HR",
+    "等待人資 Gmail 寄送"
+  ],
+  "approvalMail_sending": [
+    "Đang gửi — chờ xác nhận",
+    "寄送中 — 等待確認"
+  ],
+  "approvalMail_uncertain": [
+    "Cần HR kiểm tra kết quả gửi; không tự gửi lại",
+    "須由人資確認寄送結果；不自動重寄"
+  ],
+  "approvalMail_skipped": [
+    "Không gửi do hồ sơ hoặc người nhận đã thay đổi",
+    "案件或收件人變更，未寄送"
+  ],
+  "GOAL_APPROVER_EMAIL_REQUIRED": [
+    "Tài khoản TỔNG GIÁM ĐỐC cần đang hoạt động, có quyền duyệt và email hợp lệ trước khi gửi đăng ký.",
+    "送出登記前，總經理帳號須啟用、具審核權限及有效電子郵件。"
+  ],
+  "asyncPolicy0": [
+    "Người đăng ký chọn người đánh giá. Đánh giá và phản hồi chỉ do tài khoản được chỉ định thực hiện; TỔNG GIÁM ĐỐC được chỉ định duyệt mức điểm bất kỳ lúc nào sau gửi đăng ký, kể cả đã có báo cáo hoặc kết quả đánh giá. HR có nút Xem đánh giá / Xem phê duyệt để theo dõi, không thay quyền quyết định. Hồ sơ mẫu chỉ đọc được ghi rõ.",
+    "登記人指定評估人，僅該帳號可評估及回覆。指定總經理可於送出登記後隨時核分，包括已有報告或評估結果時。人資以查看評估／查看審核追蹤，不代替決策；唯讀範例會明確標示。"
+  ],
+  "asyncPolicy1": [
+    "TỔNG GIÁM ĐỐC có thể trả sửa đăng ký khi chưa có báo cáo hoặc kết quả. Khi đã thực hiện báo cáo, dùng nhận xét và yêu cầu bổ sung minh chứng, không đưa hồ sơ về nháp làm mất lịch sử. Thành viên không tự duyệt hay tự nghiệm thu. Mọi quyết định lưu người thực hiện, thời gian và phiên bản; bản cũ bị chặn khi có cập nhật đồng thời.",
+    "尚無報告或成果時，總經理可退回登記修改。已有報告後，以意見及補充佐證要求處理，不退回草稿而遺失歷史。成員不得自行核分或驗收。決定均保留操作人、時間及版本；並行更新時阻擋舊版本。"
+  ],
+  "asyncPolicy2": [
+    "Khi Gửi duyệt (không phải Lưu nháp), hệ thống lưu thư báo TỔNG GIÁM ĐỐC cùng lần gửi đăng ký; thư Việt–Trung phồn thể có link mở hồ sơ. Mỗi lần gửi lại hợp lệ tạo một thông báo, không lặp do bấm lưu trùng. Chỉ gửi bằng đúng Gmail HR đã cấu hình; nếu thiếu kết nối thì giữ hàng đợi và lịch bảo trì tự động thử thư đang chờ. Hiển thị trạng thái gửi trong hồ sơ; chỉ báo Đã gửi khi Gmail trả mã thư. Trạng thái chưa rõ cần HR kiểm tra, không tự gửi lại; hồ sơ giả lập không gửi thư thật. Mail không bắt buộc TỔNG GIÁM ĐỐC duyệt ngay và không chặn thực hiện, báo cáo.",
+    "按送審（非儲存草稿）時，系統與登記一併保存通知總經理的中越雙語郵件，附案件連結。每次有效重新送審建立一則通知，不因重複儲存而重寄。僅使用已設定的人資 Gmail；缺少連線時保留佇列，由排程維護嘗試寄送待寄郵件。案件顯示郵件狀態，收到 Gmail 郵件編號才顯示已寄送。結果不明須由人資查核，不自動重寄；模擬案件不寄真實郵件。通知不要求立即核分，也不阻擋執行與回報。"
+  ],
+  "asyncExtraTitle0": [
+    "Duyệt điểm độc lập với thực hiện",
+    "核分與執行分開"
+  ],
+  "asyncExtraBody0": [
+    "TỔNG GIÁM ĐỐC có thể duyệt điểm ngay khi gửi đăng ký hoặc sau đó. Trong lúc chờ, nhân viên vẫn thực hiện, báo cáo tháng và gửi kết quả để đánh giá. Chỉ ghi nhận điểm khi có cả mức điểm được duyệt và kết quả nghiệm thu đạt.",
+    "總經理可於送出登記時或稍後核定分數。等待期間員工仍可執行、按月回報及提交成果評估。分數核准且驗收通過後才認列積分。"
+  ],
+  "asyncExtraTitle1": [
+    "Đánh giá trước khi duyệt điểm",
+    "核分前評估"
+  ],
+  "asyncExtraBody1": [
+    "Có thể đánh giá kết quả dù chưa duyệt điểm. Nếu xác nhận đạt, kết quả được lưu và chờ TỔNG GIÁM ĐỐC duyệt mức điểm mới ghi nhận tích lũy; không lấy điểm gợi ý để tự cộng.",
+    "尚未核分仍可評估成果。確認達標後保留結果，待總經理核定分數才認列積分；不以建議分數自動加分。"
+  ],
+  "asyncExtraTitle2": [
+    "Thời điểm ghi nhận điểm",
+    "積分認列時間"
+  ],
+  "asyncExtraBody2": [
+    "Chỉ ghi nhận điểm sau khi người đánh giá kết luận đạt và TỔNG GIÁM ĐỐC phê duyệt kết quả. Duyệt mức điểm hoặc khai hoàn thành không tự cộng điểm.",
+    "僅在評估人員判定合格且總經理核准成果後認列積分。核准分數或填報完成不會自動加分。"
+  ],
+  "systemOwnerAction": [
+    "Chủ hệ thống",
+    "系統擁有者"
+  ],
+  "ownerDecisionHint": [
+    "Bạn đang thao tác bằng quyền Chủ hệ thống. Quyết định trên hồ sơ thật sẽ được lưu bằng đúng tài khoản của bạn, có đánh dấu Chủ hệ thống; không ghi thay tên người đánh giá hoặc TỔNG GIÁM ĐỐC.",
+    "您正使用系統擁有者權限操作。正式案件的決定將以您的帳號記錄並標示系統擁有者，不冒用評估人或總經理姓名。"
+  ],
+  "reviewTrialTitle": [
+    "Kết quả kiểm thử đánh giá / phê duyệt",
+    "評估／審核測試結果"
+  ],
+  "reviewTrialHint": [
+    "Chủ hệ thống đang thử trên bản sao hồ sơ giả lập. Có thể nhập điểm, đánh giá và xem kết quả trước/sau; không lưu hồ sơ thật, không cộng điểm thật và không gửi mail. Đóng khung hoặc làm lại để bắt đầu lượt thử mới.",
+    "系統擁有者正在模擬案件副本上測試。可輸入分數、評估並查看前後結果；不儲存正式案件、不加實際積分、不寄郵件。關閉或重新測試可開始新一輪。"
+  ],
+  "reviewTrialReset": [
+    "Làm lại lượt thử",
+    "重新測試"
+  ],
+  "ownerPolicyTitle": [
+    "Quyền Chủ hệ thống và kiểm thử",
+    "系統擁有者權限與測試"
+  ],
+  "ownerPolicyBody": [
+    "Chủ hệ thống được mở đầy đủ Đánh giá / Phê duyệt và thực hiện trên hồ sơ thật khi đúng trạng thái, nhưng không tự duyệt hoặc nghiệm thu mục tiêu mà mình là thành viên. Lịch sử ghi đúng người thao tác và đánh dấu quyền Chủ hệ thống. Với hồ sơ giả lập, các nút mở bản sao để thử nhập điểm, đánh giá và xem kết quả; không lưu dữ liệu thật, không cộng điểm thật hoặc gửi mail. HR thông thường vẫn chỉ xem theo dõi nếu không được chỉ định.",
+    "系統擁有者可完整開啟評估／審核，在狀態允許時處理正式案件，但不得核准或驗收自己參與的目標。歷史記錄實際操作人並標示系統擁有者權限。模擬案件按鈕會開啟副本以試填分數、評估及查看結果，不儲存正式資料、不加實際積分、不寄郵件。一般人資若未被指定，仍僅能追蹤檢視。"
+  ],
+  "approve-result": [
+    "Phê duyệt kết quả",
+    "核准成果"
+  ],
+  "return-result": [
+    "Trả kết quả",
+    "退回成果"
+  ],
+  "result-pending": [
+    "Chờ TỔNG GIÁM ĐỐC duyệt kết quả",
+    "待總經理核准成果"
+  ],
+  "confirmResult": [
+    "Xác nhận phê duyệt kết quả",
+    "確認核准成果"
+  ],
+  "evaluationConclusion": [
+    "Kết luận đánh giá",
+    "評估結論"
+  ],
+  "evaluationPass": [
+    "Đạt yêu cầu",
+    "符合要求"
+  ],
+  "evaluationFail": [
+    "Chưa đạt / cần bổ sung",
+    "未達標／需補件"
+  ],
+  "resultDecisionNote": [
+    "Nhận xét phê duyệt / lý do điều chỉnh điểm",
+    "核准意見／調整分數原因"
+  ],
+  "returnTo": [
+    "Trả về cho",
+    "退回對象"
+  ],
+  "resultReturnHint": [
+    "Trả về người đánh giá để đánh giá lại, hoặc người phụ trách để bổ sung. Khi yêu cầu người phụ trách bổ sung, cần nhập hạn nộp.",
+    "可退回評估人員重新評估，或退回負責人補件。要求負責人補件時，須填寫期限。"
+  ],
+  "resultApprovalHint": [
+    "Kiểm tra kết luận từng người và minh chứng trước khi xác nhận. Có thể điều chỉnh mức điểm tại đây; phải ghi lý do nếu thay đổi. Người được đánh giá đạt chỉ nhận điểm sau phê duyệt kết quả này. Muốn thay đổi kết luận đánh giá, trả hồ sơ để đánh giá lại.",
+    "確認前請檢查每人的評估結論及佐證。可在此調整分數，變更時須說明原因。評估合格者僅於本次成果核准後取得積分。若需變更評估結論，請退回重新評估。"
+  ],
+  "pointChanges": [
+    "Lịch sử điều chỉnh điểm",
+    "分數調整紀錄"
+  ],
+  "oldPoints": [
+    "Điểm cũ",
+    "原分數"
+  ],
+  "newPoints": [
+    "Điểm mới",
+    "新分數"
+  ],
+  "GOAL_POINTS_BELOW_EARNED": [
+    "Mức điểm mới không được thấp hơn điểm giai đoạn đã ghi nhận hoặc làm tổng điểm giai đoạn vượt mức được duyệt.",
+    "新分數不得低於已認列的階段分數，亦不得導致階段總分超過核准分數。"
+  ],
+  "walkthrough_12": [
+    "TỔNG GIÁM ĐỐC đã duyệt kết quả, ghi nhận 1 điểm giả lập.",
+    "總經理已核准成果，認列 1 分模擬積分。"
+  ],
+  "resultMailLabel": [
+    "Mail trình phê duyệt kết quả",
+    "成果核准通知郵件"
+  ],
+  "guide": [
+    "Hướng dẫn",
+    "操作說明"
+  ],
+  "lookup": [
+    "Tra cứu",
+    "查詢"
+  ],
+  "lookupQuery": [
+    "Tìm tên mục tiêu, mã hoặc người tham gia",
+    "搜尋目標名稱、編號或參與人員"
+  ],
+  "lookupAll": [
+    "Tất cả trạng thái",
+    "所有狀態"
+  ],
+  "lookupReset": [
+    "Xóa lọc",
+    "清除篩選"
+  ],
+  "lookupCount": [
+    "hồ sơ",
+    "筆案件"
+  ],
+  "cutoff_unreported": [
+    "Chưa đạt tiêu chí Mục tiêu — thiếu báo cáo trong hạn chốt",
+    "未達目標條件 — 截止日前缺少報告"
+  ],
+  "directorReassess": [
+    "TỔNG GIÁM ĐỐC ghi nhận đánh giá lại",
+    "總經理登記重新評估"
+  ],
+  "reassessDate": [
+    "Ngày đánh giá lại",
+    "重新評估日期"
+  ],
+  "GOAL_REASSESS_REVIEW_REQUIRED": [
+    "Phải có đánh giá của người phụ trách trước; TỔNG GIÁM ĐỐC ghi nhận đánh giá lại trong hồ sơ kết quả.",
+    "須先由負責評估人完成評估；總經理於成果案件中登記重新評估。"
+  ],
+  "reassessDecisionHelp": [
+    "Ghi rõ nội dung cần cải thiện và ngày đánh giá lại. Hạn chốt là ngày 15 tháng trước; giữ điểm hiện tại và mốc kế hoạch kỳ tiếp theo. Quyết định này không tự cộng điểm hoặc xác nhận tăng bậc.",
+    "請記錄需改善事項及重新評估日期。截止日為前月15日；保留本期積分與下一期原定日期。此決定不自動加分或確認晉級。"
+  ],
+  "lookupPolicy": [
+    "Tra cứu và quyền xem",
+    "查詢及檢視權限"
+  ],
+  "lookupPolicyText": [
+    "Nhập từ khóa và nhấn Enter để tìm mục tiêu theo tên, mã hoặc người tham gia; chọn trạng thái để lọc ngay. Xóa từ khóa rồi nhấn Enter để xem lại danh sách. Mỗi trang tối đa 5 hồ sơ; thanh chuyển trang ở góc phải dưới bảng, gồm số dòng/tổng số, nút trước–sau và số trang. Nhân viên chỉ xem mục tiêu liên quan theo quyền; HR quản trị và chủ hệ thống xem theo quyền được cấp.",
+    "輸入關鍵字並按 Enter，依名稱、編號或參與人員搜尋；選擇狀態即篩選。清除關鍵字後按 Enter 可恢復清單。每頁最多5筆；表格右下方顯示資料範圍／總數、上一頁／下一頁與頁碼。員工僅查看權限相關目標；人資與系統擁有者依授權檢視。"
+  ],
+  "noReportPolicy": [
+    "Không báo cáo khi đến hạn xét",
+    "到評核期限仍未回報"
+  ],
+  "noReportPolicyText": [
+    "Đã được nhắc nhưng không thực hiện báo cáo mục tiêu khi đến hạn xét thì chưa đạt yêu cầu và không đủ điều kiện điểm Mục tiêu để xét. Hệ thống kiểm tra các báo cáo đến hạn trong kỳ tại ngày chốt, kể cả khi tổng điểm đã đủ; lưu riêng lỗi thiếu báo cáo, không xóa điểm đã đạt. Người đánh giá vẫn phải đánh giá trước khi TỔNG GIÁM ĐỐC xem xét đánh giá lại. Chưa đạt mục tiêu thì yêu cầu bổ sung, không tự trình duyệt kết quả chưa đạt.",
+    "經提醒但到評核期限仍未回報目標者，視為未達要求且不符合目標積分評核條件。系統於截止日檢查本期到期報告，即使總積分已足夠亦同；另行記錄缺報，不刪除既得積分。評估人仍須先完成評估，總經理才能考慮重新評估。目標未達要求時應要求補件，不自動送審未達標成果。"
+  ],
+  "memberReviewTitle": [
+    "Đánh giá kết quả từng thành viên",
+    "逐一評估成員成果"
+  ],
+  "memberResult": [
+    "Kết quả / minh chứng của thành viên",
+    "成員成果／佐證"
+  ],
+  "memberNote": [
+    "Nhận xét từng người",
+    "個別評語"
+  ],
+  "memberResultMissing": [
+    "Chưa có kết quả riêng; xem báo cáo cá nhân bên dưới và yêu cầu bổ sung nếu cần.",
+    "尚無個別成果；請查看下方個人報告，必要時要求補件。"
+  ],
+  "inlineEvaluationHint": [
+    "Nhập nhận xét trước khi quyết định. Với nhóm, chọn kết luận và ghi nhận xét từng người; người cần bổ sung phải có hạn nộp. Chỉ người được đánh giá đạt được trình duyệt điểm kết quả.",
+    "請先填寫評語再決定。團隊須逐一選擇結論並填寫評語；需補件者須填期限。僅達標者送審成果積分。"
+  ],
+  "GOAL_MEMBER_REVIEW_REQUIRED": [
+    "Cần kết luận và nhận xét riêng cho từng thành viên.",
+    "每位成員均須有個別結論及評語。"
+  ],
+  "GOAL_MEMBER_RESULTS_REQUIRED": [
+    "Cần kết quả hoàn thành riêng của đầy đủ thành viên.",
+    "須填寫所有成員的個別完成成果。"
+  ],
+  "GOAL_SUPPLEMENT_MEMBER_REQUIRED": [
+    "Chọn ít nhất một người cần bổ sung và nhập hạn nộp.",
+    "請至少選擇一位需補件者並填期限。"
+  ],
+  "GOAL_ALREADY_AWARDED": [
+    "Thành viên này đã được ghi nhận điểm cho kết quả này.",
+    "此成員的本項成果已認列積分。"
+  ],
+  "memberPolicy": [
+    "Đánh giá và ghi điểm từng thành viên",
+    "成員個別評估與積分"
+  ],
+  "memberPolicyText": [
+    "Khi nộp kết quả nhóm, ghi kết quả và minh chứng theo từng thành viên. Người đánh giá nhập nhận xét, kết luận từng người ngay trong khung Đánh giá; người chưa đạt cần nội dung bổ sung và hạn nộp. Chỉ người đạt được trình TỔNG GIÁM ĐỐC duyệt kết quả. Duyệt mức điểm hoặc đánh giá đạt chưa cộng điểm; sau phê duyệt kết quả, điểm từng người tự cập nhật vào Hồ sơ cá nhân và Theo dõi mục tiêu, không cộng trùng. Người cần bổ sung chưa nhận điểm và hồ sơ tiếp tục theo dõi.",
+    "提交團隊成果時，須逐一填寫成員成果與佐證。評估人在評估視窗直接輸入個別評語及結論；未達者須記錄補件內容與期限。僅達標者送總經理核准成果。核准配分或評估通過不加分；成果核准後，各人積分自動更新至個人檔案及目標追蹤，不重複計分。需補件者尚不取得積分，案件持續追蹤。"
+  ],
+  "alreadyRecorded": [
+    "Đã ghi nhận điểm",
+    "已認列積分"
+  ],
+  "send-report-review": [
+    "Gửi đánh giá",
+    "送交評估"
+  ],
+  "reviewSent": [
+    "Đã gửi đánh giá",
+    "已送交評估"
+  ],
+  "reviewMailSent": [
+    "Đã gửi mail",
+    "通知信已寄出"
+  ],
+  "reviewMailQueued": [
+    "Mail đang chờ gửi",
+    "通知信待寄送"
+  ],
+  "reviewMailUncertain": [
+    "Chưa xác minh được mail đã gửi; HR kiểm tra lịch sử gửi",
+    "尚未確認寄送成功；請人事查閱寄送紀錄"
+  ],
+  "sendReviewHint": [
+    "Gửi báo cáo cho người đánh giá và tạo mail thông báo. Hạn phản hồi tính từ ngày báo cáo cộng 5 ngày làm việc, không tính Chủ nhật và ngày lễ.",
+    "將報告送交評估人員並建立通知信。回覆期限為回報日期加五個工作日，不含週日及國定假日。"
+  ],
+  "GOAL_REVIEWER_EMAIL_REQUIRED": [
+    "Người đánh giá cần có tài khoản đang hoạt động và email hợp lệ.",
+    "評估人員須有有效帳號及電子郵件。"
+  ],
+  "goalPolicyIntro": [
+    "Áp dụng cho Khối văn phòng. Tra cứu theo nhóm hoặc tìm trong toàn bộ quy định. Từ khóa khớp được tô vàng; xóa từ khóa để bỏ màu tô.",
+    "適用於辦公部門。可依群組或搜尋全部規定。符合關鍵字以黃色標示；清除關鍵字即可取消標示。"
+  ],
+  "goalPolicySearch": [
+    "Tìm quy định",
+    "搜尋規定"
+  ],
+  "goalPolicyPlaceholder": [
+    "Nhập nội dung, vai trò hoặc mốc thời gian cần tìm…",
+    "輸入要查詢的內容、角色或時點…"
+  ],
+  "goalPolicyClear": [
+    "Xóa tìm kiếm",
+    "清除搜尋"
+  ],
+  "goalPolicyGroups": [
+    "Nhóm quy định",
+    "規定群組"
+  ],
+  "goalPolicyTopics": [
+    "chủ đề",
+    "主題"
+  ],
+  "goalPolicyEmpty": [
+    "Không có chủ đề phù hợp. Thử từ khóa khác.",
+    "無符合主題，請嘗試其他關鍵字。"
+  ],
+  "goalPolicyChoose": [
+    "Chọn chủ đề bên dưới để xem nội dung chi tiết.",
+    "選擇下方主題查看詳細內容。"
+  ],
+  "goalPolicyMatches": [
+    "chủ đề phù hợp trong toàn bộ quy định",
+    "個符合主題（搜尋全部規定）"
+  ],
+  "expectedResult": [
+    "Kết quả cần đạt",
+    "預期成果"
+  ],
+  "GOAL_EXPECTED_RESULT_REQUIRED": [
+    "Vui lòng nhập Kết quả cần đạt.",
+    "請填寫預期成果。"
+  ],
+  "legacyDepartment": [
+    "Chưa khớp danh mục",
+    "尚未對應部門清單"
+  ],
+  "linkedDepartmentHint": [
+    "Bộ phận lấy từ hồ sơ cá nhân đã liên kết.",
+    "部門取自已連結的個人檔案。"
+  ],
+  "MASTER_DEPARTMENT_INVALID": [
+    "Hãy chọn bộ phận đang hoạt động trong Quản trị → Bộ phận.",
+    "請選取「管理 → 部門」中的啟用部門。"
+  ],
+  "trackingDepartmentUnlinked": [
+    "Chưa khớp danh mục bộ phận",
+    "尚未對應部門清單"
+  ],
+  "originalReview": [
+    "Mốc xét ban đầu",
+    "原訂審查日期"
+  ],
+  "promotionMasterHelp": [
+    "HR xác nhận tại Hồ sơ cá nhân sau khi có quyết định nâng bậc. Đủ điểm chỉ là đạt tiêu chí Mục tiêu, không tự động nâng bậc.",
+    "人資於取得晉級決定後在個人檔案確認。分數足夠僅代表達成目標條件，不會自動晉級。"
+  ],
+  "masterSelectedCount": [
+    "Đã chọn",
+    "已選取"
+  ],
+  "masterSelectPage": [
+    "Chọn trang này",
+    "選取本頁"
+  ],
+  "masterClearSelection": [
+    "Bỏ chọn tất cả",
+    "取消全部選取"
+  ],
+  "batchUnavailable": [
+    "Hồ sơ không còn hoạt động hoặc chưa có kỳ xét; hãy bỏ chọn và kiểm tra",
+    "檔案已停用或尚未設定審查週期，請取消選取並確認"
+  ],
+  "batchPromotionHelp": [
+    "Danh sách bao gồm những người đã chọn ở các trang. Nhập ngày nâng bậc thực tế và nội dung quyết định chung; ngày này không được trước mốc xét hoặc gia hạn của bất kỳ người nào. Kiểm tra từng người trước khi xác nhận.",
+    "清單包含跨頁已選員工。請填寫實際晉級日期及共同決定內容；日期不得早於任何人的審查或延期日期。確認前請逐一檢查。"
+  ],
+  "batchPromotionPartial": [
+    "Một số hồ sơ chưa lưu được. Những dòng đã lưu không được gửi lại khi thử lại; kiểm tra lỗi từng dòng. Nếu dữ liệu đã thay đổi, đóng và mở lại danh sách để kiểm tra mới.",
+    "部分檔案未儲存。重試不會重送已儲存項目；請檢查各列錯誤。若資料已變更，請關閉並重新開啟清單檢查。"
+  ],
+  "extensionApproved": [
+    "Được gia hạn đánh giá lại",
+    "已核准延期重新評估"
+  ],
+  "extensionCutoff": [
+    "Hạn chốt sau gia hạn",
+    "延期後截止日"
+  ],
+  "extensionSampleTitle": [
+    "Mẫu gia hạn — SAMPLE-WALK",
+    "延期範例 — SAMPLE-WALK"
+  ],
+  "extensionSampleName": [
+    "Nhân viên Minh (giả lập)",
+    "員工 Minh（模擬）"
+  ],
+  "extensionSampleNotice": [
+    "Chỉ minh họa cách hiển thị; không thay đổi hồ sơ thật, không gửi email và không ghi nhận nâng bậc.",
+    "僅展示畫面，不變更真實檔案、不寄送郵件亦不記錄晉級。"
+  ],
+  "sampleExtensionReason": [
+    "Cần hoàn tất phần việc còn lại và bổ sung minh chứng; TỔNG GIÁM ĐỐC cho đánh giá lại ngày 01/09/2028.",
+    "須完成剩餘工作並補充佐證；總經理核准於2028年9月1日重新評估。"
+  ],
+  "reassessmentColumn": [
+    "Đánh giá lại",
+    "重新評估"
+  ]
+}

@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import {reviewScenarioProjects,reviewPreview,awards} from '../lib/goals-domain.mjs';
+const [evaluate,approve]=reviewScenarioProjects();
+assert.deepEqual(reviewScenarioProjects(),[evaluate,approve]);
+assert.equal(evaluate.status,'submitted');assert.equal(approve.status,'result-pending');
+assert.equal(evaluate.submissions.at(-1).evaluation,null);assert.equal(approve.submissions.at(-1).evaluation.outcome,'pass');
+assert.equal(reviewPreview(approve).status,'result-pending');assert.equal(reviewPreview(evaluate).status,'submitted');
+const before=JSON.stringify(approve),result=reviewPreview(approve,[{action:'approve-result',points:2,note:'Test adjustment'}]);
+assert.equal(result.sampleAwards[0].points,2);assert.deepEqual(awards(result),[]);assert.equal(JSON.stringify(approve),before);
+const supplement=reviewPreview(evaluate,[{action:'request-evidence',note:'Missing evidence',due:'2027-12-01'}],'2027-03-26T08:00:00Z');assert.equal(supplement.status,'changes');assert.deepEqual(supplement.sampleAwards,[]);
+console.log('PASS: two stable ready-to-review scenarios, preserve start state, isolated decisions, no real points, supplement path');

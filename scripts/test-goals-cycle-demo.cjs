@@ -1,0 +1,14 @@
+const fs=require('fs'),vm=require('vm'),assert=require('node:assert/strict');
+const code=fs.readFileSync('public/goals-cycle-demo.js','utf8');const context={};vm.createContext(context);vm.runInContext(code,context);
+const row={id:'SAMPLE-WALK',sample:true,cycle:{start:'2027-01-01',end:'2028-07-01',nextReview:'2028-07-01'},summary:{earned:2.2},reviewCheck:{target:7.5}};
+const before=JSON.stringify(row);
+const reassess=context.geCycleDemoResult(row,'reassess','2028-08-01','Review again');
+assert.equal(reassess.points,2.2);assert.equal(reassess.end,'2028-07-01');assert.equal(reassess.next,'2028-08-01');assert.equal(reassess.archived,false);
+const promote=context.geCycleDemoResult(row,'promote','2028-07-01','Decision already approved');
+assert.equal(promote.points,0);assert.equal(promote.start,'2028-07-01');assert.equal(promote.next,'2030-07-01');assert.equal(promote.archived,true);
+assert.equal(JSON.stringify(row),before);
+assert.throws(()=>context.geCycleDemoResult({...row,id:'REAL-EMPLOYEE'},'promote','2028-07-01','Reason'),/DEMO_ONLY/);
+assert.throws(()=>context.geCycleDemoResult(row,'reassess','2028-02-30','Reason'),/GOAL_DATE_INVALID/);
+assert.throws(()=>context.geCycleDemoResult(row,'reassess','2028-06-30','Reason'),/GOAL_DATE_INVALID/);
+assert(!/\b(gApi|fetch|loadGoals|localStorage|sessionStorage)\s*[.(]/.test(code));
+console.log('PASS: sample-only, before/after values, retained points on reassessment, archived period on promotion, invalid dates, no record mutation or persistence/API calls');

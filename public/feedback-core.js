@@ -1,0 +1,1 @@
+function feedbackKind(message,kind){if(kind==='success'||kind==='error')return kind;return /^(Đã(?:\s|$)|HR đã(?:\s|$)|Đủ chữ ký(?:\s|$)|Người khảo hạch đã(?:\s|$)|TỔNG GIÁM ĐỐC đã(?:\s|$))/iu.test(String(message).trim())?'success':'error';}

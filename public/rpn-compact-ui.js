@@ -1,0 +1,53 @@
+function rpnCompactOptions(key,value){return rpnStandard.dimensions[key].rows.map(row=>'<option value="'+row.id+'" '+(row.id===value?'selected':'')+'>'+row.score+' — '+esc(row.label)+'</option>').join('');}
+function mountCompactRpn(c,form){
+ const analysis=form.querySelector('#reportSection2>.panelbody>.formgrid');if(!analysis)return;
+ const r=c.report||{},star='<span class="report-required">*</span>';
+ if(r.primaryCauseGroup){const legacy=document.createElement('input');legacy.type='hidden';legacy.name='primaryCauseGroup';legacy.value=r.primaryCauseGroup;form.append(legacy);}
+ const box=document.createElement('section');box.className='full rpn-compact-panel rpn-simple';
+ box.innerHTML=`<div class="rpn-compact-head"><h3>RPN ban đầu <small lang="en" translate="no">/ Initial RPN</small></h3><button type="button" data-rpn-car>Lấy từ CAR</button></div>
+ <input type="hidden" name="rpnInputVersion" value="compact-v1"><input type="hidden" name="rpnCompactProposal" value="${esc(r.rpnCompactProposal||'')}">
+ <div class="rpn-simple-body"><p class="rpn-entry-hint">${star} Thông tin để tính RPN ban đầu</p>
+ <div class="rpn-compact-row"><label for="rpnCompactS"><b>S</b><span>Mức độ nghiêm trọng ${star}<small lang="en" translate="no">Severity</small></span></label><select id="rpnCompactS" name="rpnImpact"><option value="">Chọn mức ảnh hưởng của lỗi</option>${rpnCompactOptions('sev',r.rpnImpact)}</select></div>
+ <div class="rpn-compact-row rpn-probability"><label for="rpnCompactFailure"><b>P</b><span>Tỷ lệ phát sinh<small lang="en" translate="no">Probability</small></span></label><div class="rpn-probability-inputs"><div class="rpn-counts">
+ <div><label for="rpnCompactFailure">Số lỗi ${star}</label><input id="rpnCompactFailure" name="rpnFailureCount" type="number" min="0" step="1" value="${esc(r.rpnFailureCount??'')}"></div>
+ <div><label for="rpnCompactTotal">Tổng số ${star}</label><input id="rpnCompactTotal" name="rpnOpportunityCount" type="number" min="1" step="1" value="${esc(r.rpnOpportunityCount??'')}"></div>
+ <div><label for="rpnCompactScope">Phạm vi thống kê</label><select id="rpnCompactScope" name="rpnScope">${[['car','CAR này'],['lot','Lô sản phẩm'],['period','Kỳ thống kê']].map(([v,t])=>'<option value="'+v+'" '+((r.rpnScope||'car')===v?'selected':'')+'>'+t+'</option>').join('')}</select></div>
+ <div class="rpn-rate"><span>Tỷ lệ</span><output data-rpn-rate>—</output></div></div>
+ <div class="rpn-scope-reference" hidden><label for="rpnScopeRef"><span data-rpn-scope-label>Mã lô</span> ${star}</label><input id="rpnScopeRef" name="rpnScopeRef" value="${esc(r.rpnScopeRef||'')}" placeholder=""></div></div></div>
+ <div class="rpn-compact-row"><label for="rpnCompactD"><b>D</b><span>Khả năng phát hiện ${star}<small lang="en" translate="no">Detectability</small></span></label><select id="rpnCompactD" name="rpnDetection"><option value="">Chọn khả năng phát hiện của kiểm soát hiện có</option>${rpnCompactOptions('det',r.rpnDetection)}</select></div>
+ <details class="rpn-compact-evidence"><summary>Căn cứ bổ sung (nếu cần)</summary><div class="rpn-evidence-fields"><div class="rpn-inspection-field"><label for="rpnInspectionRef">Phiếu kiểm tra / chứng từ liên quan</label><input id="rpnInspectionRef" name="rpnInspectionRef" value="${esc(r.rpnInspectionRef||'')}" placeholder="Số phiếu, tên chứng từ hoặc đường dẫn"></div><div><label for="rpnEvidenceNote">Căn cứ mức ảnh hưởng</label><textarea id="rpnEvidenceNote" name="rpnEvidenceNote" rows="2">${esc(r.rpnEvidenceNote||'')}</textarea></div><div><label for="rpnControlNote">Kiểm soát trước khi xảy ra lỗi</label><textarea id="rpnControlNote" name="rpnControlNote" rows="2">${esc(r.rpnControlNote||'')}</textarea></div></div></details></div>
+ <div class="rpn-compact-scores" aria-live="polite"><span class="rpn-component-scores">S: <b data-rpn-s>—</b> · P: <b data-rpn-p>—</b> · D: <b data-rpn-d>—</b></span><span class="rpn-result">RPN: <b data-rpn-total>Chưa đủ dữ liệu</b></span><button type="button" data-rpn-propose>Đề xuất điểm</button></div><p class="rpn-compact-message" data-rpn-message hidden></p>`;
+ analysis.append(box);let interacted=false;
+ const read=()=>reportDraft?.locked?{...r,rpnInputVersion:'compact-v1'}:Object.fromEntries(new FormData(form));
+ const update=()=>{
+  const report=read(),inference=rpnInferCurrentCar({...c,report});
+  for(const [key,selector] of [['sev','s'],['prob','p'],['det','d']])box.querySelector('[data-rpn-'+selector+']').textContent=inference.scores[key]??'—';
+  box.querySelector('[data-rpn-total]').textContent=inference.rpn??'Chưa đủ dữ liệu';
+  const a=Number(report.rpnFailureCount),b=Number(report.rpnOpportunityCount),valid=report.rpnFailureCount!==''&&report.rpnFailureCount!=null&&report.rpnOpportunityCount!==''&&b>0&&a>=0&&a<=b;
+  box.querySelector('[data-rpn-rate]').textContent=valid?(a/b*100).toLocaleString('vi-VN',{maximumFractionDigits:4})+'%':inference.scores.prob!=null?'Từ CAR':'—';
+  box.querySelector('[data-rpn-rate]').title=inference.evidence.prob?.text||'';
+  box.querySelector('#rpnCompactFailure').setCustomValidity(report.rpnFailureCount!==''&&report.rpnOpportunityCount!==''&&a>b?'Số lỗi không được vượt tổng số.':'');
+  const scope=report.rpnScope||'car',scopeRef=box.querySelector('.rpn-scope-reference');scopeRef.hidden=scope==='car';
+  box.querySelector('[data-rpn-scope-label]').textContent=scope==='period'?'Kỳ thống kê':'Mã lô';
+  box.querySelector('#rpnScopeRef').placeholder=scope==='period'?'Ví dụ: Tháng 11/2026':'Ví dụ: Lô A01';
+  const message=box.querySelector('[data-rpn-message]');let text=inference.conflicts.length?'Căn cứ S, P, D chưa thống nhất. Kiểm tra lại trước khi đề xuất.':a===0&&report.rpnFailureCount!==''?'Chưa ghi nhận lỗi trong mẫu không đủ để mặc định P thấp. Người giám sát kiểm tra lịch sử và cỡ mẫu.':scope!=='car'&&!inference.scope?.reference&&(report.rpnFailureCount||report.rpnOpportunityCount)?'Nhập mã lô hoặc kỳ thống kê ngay dưới số liệu P.':'';
+  message.hidden=!interacted||!text;message.textContent=text;
+  const footer=form.querySelector('#rpnReportSuggestion');if(footer&&!c.hrRisk)footer.innerHTML=rpnReportReadOnlyMarkup(inference);return inference;
+ };
+ const copyFromCar=()=>{const inference=rpnInferExistingCar({...c,report:read()});for(const [key,id] of [['sev','rpnCompactS'],['det','rpnCompactD']]){const field=box.querySelector('#'+id);if(!field.value&&inference.criteria[key])field.value=inference.criteria[key];}update();};
+ box.querySelector('[data-rpn-car]').onclick=()=>{interacted=true;copyFromCar();form.dispatchEvent(new Event('input',{bubbles:true}));toast('Đã lấy phần đủ căn cứ từ CAR; thông tin chưa rõ được để trống.','success');};
+ box.querySelector('[data-rpn-propose]').onclick=()=>{
+  interacted=true;const inference=update();
+  if(!inference.complete){
+   const ids=[!box.querySelector('#rpnCompactS').value?'rpnCompactS':null,!box.querySelector('#rpnCompactFailure').value?'rpnCompactFailure':null,!box.querySelector('#rpnCompactTotal').value?'rpnCompactTotal':null,read().rpnScope!=='car'&&!inference.scope?.reference?'rpnScopeRef':null,!box.querySelector('#rpnCompactD').value?'rpnCompactD':null].filter(Boolean);
+   if(ids.length)box.querySelector('#'+ids[0]).focus();else box.querySelector('details').open=true;
+   toast('Chưa đủ căn cứ S, P, D hoặc dữ liệu chưa thống nhất. Bổ sung thông tin để đề xuất điểm.','error');return;
+  }
+  box.querySelector('[name=rpnCompactProposal]').value=JSON.stringify({standardId:inference.standardId,criteria:inference.criteria,scores:inference.scores,rpn:inference.rpn,scope:inference.scope,at:new Date().toISOString()});if(reportDraft)reportDraft.changed=true;const saveState=form.querySelector('#reportSaveState');if(saveState)saveState.textContent='Có đề xuất RPN chưa lưu';toast('Đã lập đề xuất RPN '+inference.rpn+'. Lưu nháp hoặc Ký & gửi để lưu cùng CAR.','success');
+ };
+ let timer;form.addEventListener('input',event=>{if(box.contains(event.target))interacted=true;if(event.target?.name!=='rpnCompactProposal')box.querySelector('[name=rpnCompactProposal]').value='';clearTimeout(timer);timer=setTimeout(update,150);});form.addEventListener('change',event=>{if(box.contains(event.target))interacted=true;update();});copyFromCar();update();
+}
+function compactDocumentList(form){const column=form.querySelector('.report-attachment-column'),entry=column?.querySelector('.document-entry'),heading=column?.querySelector(':scope>h3');if(!entry||!heading)return;const details=document.createElement('details');details.className='report-document-disclosure';const summary=document.createElement('summary');summary.innerHTML=heading.innerHTML+'<span class="report-document-chevron" aria-hidden="true">⌄</span>';details.append(summary);heading.replaceWith(details);const rows=document.createElement('div');rows.className='report-document-rows';const inputs=[...entry.querySelectorAll('input[name]')];for(const input of inputs){const row=input.parentElement;row.classList.add('report-document-row');rows.append(row);}details.append(rows);entry.remove();const createRow=()=>{const max=Math.max(0,...[...rows.querySelectorAll('input')].map(input=>Number(input.name.slice(3)))),row=document.createElement('div'),label=document.createElement('label'),input=document.createElement('input');row.className='report-document-row';label.htmlFor='r_doc'+(max+1);label.textContent='Chứng từ / Attachment '+(max+1);input.id=label.htmlFor;input.name='doc'+(max+1);input.type='text';input.placeholder='Tên / mô tả chứng từ · ↓ thêm dòng';row.append(label,input);rows.append(row);return input;};rows.addEventListener('keydown',event=>{const input=event.target;if(!input.matches('input'))return;const list=[...rows.querySelectorAll('input')],index=list.indexOf(input);if(event.key==='ArrowDown'){event.preventDefault();const next=list[index+1]||(input.value.trim()?createRow():null);next?.focus();}else if(event.key==='ArrowUp'&&index>0){event.preventDefault();list[index-1].focus();}});rows.addEventListener('focusout',event=>{const input=event.target;if(!input.matches('input'))return;setTimeout(()=>{if(!input.value.trim())input.closest('.report-document-row')?.remove();},80);});details.addEventListener('toggle',()=>{if(details.open&&!rows.querySelector('input'))createRow();});for(const input of [...rows.querySelectorAll('input')])if(!input.value.trim())input.closest('.report-document-row').remove();}
+const reportBeforeCompactRpn=editReport;
+editReport=function(id){reportBeforeCompactRpn(id);const c=state.cars.find(c=>c.id===id),form=$('#fullReportForm');if(!c||!form)return;if(!reportDraft?.locked)mountCompactRpn(c,form);compactDocumentList(form);};
+if(location.hash.startsWith('#work/'))followEmailHash();

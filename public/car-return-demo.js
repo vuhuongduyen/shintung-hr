@@ -1,0 +1,22 @@
+// One isolated browser-local example. Never reset a CAR the viewer has already edited.
+function ensureCarReturnExample(){
+ if(state.cars.some(c=>c.sourceKey==='participant-return-example'))return false;
+ const date=today(),computed=computeMonitoringDeadline(date,3);if(!computed||!state.admin?.users)return false;
+ const department=state.admin.departments.find(d=>d.active&&/Sản xuất/i.test(d.name))||state.admin.departments.find(d=>d.active),departmentId=department?.id;
+ const roster=[{id:'return-example-owner',name:'Nguyễn Minh An (giả lập)',email:'return.owner@example.com',roles:['supervisor','participant']},{id:'return-example-member',name:'Trần Thu Hà (giả lập)',email:'return.member@example.com',roles:['participant']},{id:'return-example-other',name:'Lê Quang Huy (giả lập)',email:'return.other@example.com',roles:['participant']}];
+ for(const user of roster)if(!state.admin.users.some(u=>u.id===user.id))state.admin.users.push({...user,departmentId,active:true});
+ const [owner,member,other]=roster,id=Math.max(Number(state.last)||0,...state.cars.map(c=>Number(c.id)||0))+1;
+ const reason='1. Bổ sung ảnh nhận diện khay nhãn trước và sau cải tiến.\n2. Ghi rõ người phụ trách và hạn hoàn thành cho từng hành động.\n3. Nêu cách kiểm chứng hiệu quả, số lô và thời gian theo dõi.\nTôi chưa ký báo cáo; đề nghị người giám sát bổ sung các nội dung trên rồi gửi lại để xem xét.';
+ const c={id,sourceKey:'participant-return-example',demo:true,title:'[Giả lập] Trả hồ sơ — nhận diện khay nhãn đóng gói',description:'Hồ sơ minh họa: người giám sát đã lập CAR và gửi hai người tham gia ký. Trần Thu Hà chưa ký, chọn Trả hồ sơ và ghi rõ nội dung cần bổ sung. Toàn bộ dữ liệu, chữ ký và email là giả lập.',type:'Nội bộ',dept:department?.name||'Bộ phận giả lập',owner:owner.name,email:owner.email,status:1,issued:date,received:date,submit:reviewMonthOffset(date,1),start:date,due:computed.due,evaluate:'',rpn:'',newRpn:'',history:['HR phát hành CAR giả lập riêng để minh họa người tham gia trả hồ sơ.'],reportReady:true,reportSavedAt:new Date().toLocaleString('vi-VN'),isInternalAudit:false,isTargetRelated:false};
+ c.report={start:date,prepared:owner.name,participantIds:[member.id,other.id],participants:[member.name,other.name].join(', '),customerEnabled:false,supplierEnabled:false,procedureRevision:false,fmea:'',pfmea:'',who:'Nhóm đóng gói và người phụ trách cấp phát nhãn (giả lập).',where:'Khu vực chuẩn bị nhãn đóng gói (giả lập).',when:date,what:'Khay chứa hai loại nhãn đặt cạnh nhau, dấu nhận diện chưa rõ nên có nguy cơ lấy nhầm nhãn.',how:'Chưa có bước đối chiếu mã nhãn độc lập trước khi cấp phát cho đóng gói.',why:'Chưa phân tách khay theo mã nhãn; chưa quy định người kiểm tra và cách lưu bằng chứng đối chiếu.',man:'Người chuẩn bị và người nhận nhãn chưa thực hiện đối chiếu chéo.',process:'Chưa xác định rõ trách nhiệm kiểm chứng kết quả.',method:'Dấu nhận diện khay chưa phân biệt rõ từng mã nhãn.',machine:'Không liên quan trong tình huống minh họa.',material:'Nhãn có hình thức tương tự nhau.',environment:'Các khay đặt sát nhau tại bàn chuẩn bị.',temporary:'Tách hai loại nhãn vào hai khay riêng và đối chiếu mã trước khi tiếp tục đóng gói.',preventive:'Bổ sung nhận diện khay theo mã nhãn, phân công kiểm tra chéo và theo dõi các lô sau cải tiến.',monitorMonths:'3',submittedDue:computed.due,doc1:'Dự kiến bổ sung ảnh nhận diện trước/sau.',doc2:'Dự kiến bổ sung bảng theo dõi kiểm chứng.',doc3:'',doc4:'',training:'yes',trainingNote:'Hướng dẫn nhóm đóng gói nhận diện và đối chiếu mã nhãn (giả lập).'};
+ c.cause=c.report.why;c.action=c.report.preventive;state.last=id;state.cars.unshift(c);
+ log(c,'Người giám sát đã lập đầy đủ báo cáo để gửi ký; nội dung cần hoàn thiện sẽ được người tham gia phản hồi (giả lập).');
+ startReportSigning(c,computed);
+ const event=applyCarReturn('report',c,state,'member:'+member.id,reason,new Date().toISOString(),crypto.randomUUID());
+ log(c,member.name+' chưa ký, chọn Trả hồ sơ về '+owner.name+': '+reason+' (giả lập).');
+ state.mails.unshift({id:crypto.randomUUID(),car:c.id,to:owner.email,subject:'Trả hồ sơ yêu cầu bổ sung · '+code(c),body:carReturnMessage(event),date:new Date().toLocaleString('vi-VN'),createdAt:event.at,flowKind:'reportReturn',senderName:member.name,senderDepartment:'Người tham gia · Minh họa trả hồ sơ',reportVersion:c.reportVersion});
+ persist();return true;
+}
+const renderBeforeCarReturnExample=render;
+render=function(){renderBeforeCarReturnExample();if(ensureCarReturnExample())renderBeforeCarReturnExample();};
+render();

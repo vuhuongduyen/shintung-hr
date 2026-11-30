@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import {departmentNamesFromHistory,trackingDepartment} from '../lib/employee-master.mjs';
+const current=[{id:'D1',name:'Sản xuất',active:true},{id:'D2',name:'Kho',active:true}];
+const rows=departmentNamesFromHistory(current,[[{id:'D1',name:'Sản xuất-bảo trì'}],[{id:'D1',name:'Sản xuất',previousNames:['SX cũ']}]]);
+for(const department of ['Sản xuất-bảo trì','SX cũ'])assert.equal(trackingDepartment({department},rows).department,'Sản xuất');
+assert.equal(trackingDepartment({departmentId:'D1',department:'Stale'},rows).department,'Sản xuất');
+assert.equal(trackingDepartment({department:'Sản xuất-bảo trì'},current).departmentUnlinked,true);
+assert.equal(trackingDepartment({department:'Unrelated'},rows).departmentUnlinked,true);
+assert.deepEqual(current[0],{id:'D1',name:'Sản xuất',active:true});
+assert.equal(departmentNamesFromHistory([{id:'NEW',name:'New'}],[[{id:'OLD',name:'Old'}]])[0].previousNames.length,0);
+console.log('PASS auto resolve historical renames by stable ID; unrelated/deleted IDs not reassigned; source unchanged');

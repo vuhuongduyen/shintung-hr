@@ -1,0 +1,10 @@
+const fs=require('fs'),vm=require('vm'),assert=require('node:assert/strict');
+const ctx=vm.createContext({page:'other',render(){},rulePages:[],hrGuideGroups:[{id:'mail',topics:[]}],esc:x=>String(x),gt:x=>x,ruleTable:()=>'<table></table>'});
+for(const f of ['goals-overview.js','mail-policy.js','goals-policy-groups.js'])vm.runInContext(fs.readFileSync('public/'+f,'utf8'),ctx);
+const counts=vm.runInContext('({total:goalsPolicySections.length,indices:goalPolicyGroups.flatMap(g=>g.indices),groups:goalPolicyGroups.length})',ctx);
+assert.equal(counts.groups,5);assert.equal(counts.indices.length,counts.total);assert.equal(new Set(counts.indices).size,counts.total);
+assert.equal(vm.runInContext("goalPolicyMatches(goalsPolicySections[10],'danh gia lai')",ctx),true);
+const html=vm.runInContext('goalsPolicyHtml()',ctx);assert.ok(html.includes('goalPolicySearch'));assert.equal((html.match(/data-goal-policy-topic=/g)||[]).length,counts.total);
+const translations=vm.runInNewContext(fs.readFileSync('public/i18n-catalog.js','utf8')+';CAR_ZH_HANT');
+for(const text of vm.runInContext('goalsPolicySections.flatMap(s=>[s.title,s.summary,...s.rows.flat()])',ctx))assert.ok(translations[text],text);
+console.log('PASS five groups, every topic once, accent-insensitive search, full translation coverage');

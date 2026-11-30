@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import {canSee,reviewEligibility,recordReassessment} from '../lib/goals-domain.mjs';
+const p={id:'p',ownerId:'lead',reviewerId:'reviewer',approverId:'DG01',members:[{userId:'member',employeeId:'E'}],status:'active',start:'2027-01-01',reports:[],submissions:[]};
+for(const personId of ['lead','member','reviewer','DG01'])assert.equal(canSee(p,{personId}),true);
+assert.equal(canSee(p,{personId:'stranger'}),false);assert.equal(canSee(p,{isHr:true}),true);
+const profile={id:'E',cycle:{start:'2027-01-01',end:'2028-01-01',nextReview:'2028-01-01',target:5},history:[]};
+const actor={personId:'DG01',isDirector:true,name:'Director'};
+assert.throws(()=>recordReassessment(profile,p,{date:'2028-03-01',note:'Review'},actor,'2028-01-01T00:00:00Z'),/REVIEW_REQUIRED/);
+p.submissions=[{evaluation:{at:'2027-12-01T00:00:00Z',by:'Reviewer',outcome:'pass'}}];
+assert.throws(()=>recordReassessment(profile,p,{date:'2028-03-01',note:'Review'},{personId:'hr',isHr:true},'2028-01-01T00:00:00Z'),/FORBIDDEN/);
+const next=recordReassessment(profile,p,{date:'2028-03-01',note:'Improve evidence'},actor,'2028-01-01T00:00:00Z');
+assert.deepEqual(next.cycle,profile.cycle);assert.equal(next.reassessment.deadline,'2028-02-15');assert.equal(next.reassessmentHistory.length,1);assert.equal(profile.reassessment,undefined);
+const check=reviewEligibility(profile,[],'2028-01-01',[p]);assert.equal(check.status,'unreported');assert.ok(check.unreported.length>0);
+p.reports=Array.from({length:11},(_,i)=>({userId:'member',month:`2027-${String(i+2).padStart(2,'0')}`,at:`2027-${String(i+2).padStart(2,'0')}-01T00:00:00Z`}));
+assert.equal(reviewEligibility(profile,[],'2028-01-01',[p]).status,'ineligible');
+assert.equal(reviewEligibility(profile,[],'2027-06-01',[p]).status,'pending');
+assert.equal(reviewEligibility({...profile,cycle:{...profile.cycle,initialDayPolicy:'exempt'}},[],'2028-01-01',[p]).status,'exempt');
+console.log('PASS: scope includes participants, denies strangers; director-only assessment prerequisite; unchanged cycle anchors; missing-report cutoff, recovery and exempt period');

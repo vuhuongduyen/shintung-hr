@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import {recordReassessment,reviewEligibility,employeeOverview,activeReassessment} from '../lib/goals-domain.mjs';
+const profile={id:'E1',name:'Employee',history:[],cycle:{start:'2027-01-01',end:'2028-01-01',nextReview:'2028-01-01',target:5}};
+const project={id:'P1',approverId:'DG',members:[{employeeId:'E1'}],submissions:[{evaluation:{at:'2028-01-02T00:00:00Z'}}]};
+assert.throws(()=>recordReassessment(profile,project,{date:'2028-03-01',note:'Improve'},{personId:'HR'},'2028-01-03T00:00:00Z'),/GOAL_FORBIDDEN/);
+const p=recordReassessment(profile,project,{date:'2028-03-01',note:'Improve'},{personId:'DG',isDirector:true,name:'Director'},'2028-01-03T00:00:00Z');
+const points=[{points:3,at:'2027-12-01T00:00:00Z'},{points:2,at:'2028-02-10T00:00:00Z'}];
+const check=reviewEligibility(p,points,'2028-02-14',[]);
+assert.equal(check.deadline,'2028-02-15');assert.equal(check.status,'met');assert.equal(check.earned,5);assert.equal(check.originalCheck.earned,3);assert.equal(check.originalCheck.status,'ineligible');assert.equal(p.cycle.end,'2028-01-01');
+const row=employeeOverview([{id:'E1',name:'Employee'}],[p],[],'2028-02-14')[0];assert.equal(row.cycle.nextReview,'2028-01-01');assert.equal(row.reassessment.date,'2028-03-01');assert.equal(row.followingReview,'2030-01-01');
+assert.equal(activeReassessment({...p,cycle:{...p.cycle,end:'2030-01-01'}}),null);
+assert.equal(reviewEligibility(p,[...points.slice(0,1),{points:2,at:'2028-02-16T00:00:00Z'}],'2028-02-17',[]).status,'ineligible');
+console.log('PASS director-only extension, extended cutoff, original result retained, stable next cycle and expired extension ignored');

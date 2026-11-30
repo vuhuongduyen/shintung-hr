@@ -1,0 +1,17 @@
+import assert from 'node:assert/strict';
+import {employeeGoalSummaries} from '../lib/employee-goal-summary.mjs';
+const emp={id:'E1',name:'Test',hire:'2020-01-01',workBlock:'office',status:'Đang làm',sharedMaster:true,salaryNextReview:'2029-01-01',salaryLastReview:'2027-01-01'};
+const project={id:'G1',title:'Test',approvedAt:'2027-01-02',members:[{employeeId:'E1',approvedPoints:3}],stages:[],finalDecision:{passed:['E1'],at:'2027-03-01T00:00:00Z'}};
+const calc=(employees=[emp],projects=[project],profiles=[])=>employeeGoalSummaries(employees,profiles,projects,null);
+let s=calc().get('E1');assert.equal(s.earned,3);assert.equal(s.missing,7);assert.equal(s.target,10);
+assert.equal(calc([emp],[{...project,finalDecision:null}]).get('E1').earned,0);
+assert.equal(calc([emp],[{...project,sample:true}]).get('E1').earned,0);
+assert.equal(calc([{...emp,workBlock:'production'}]).get('E1').status,'notApplicable');
+assert.equal(calc([{...emp,salaryNextReview:'2027-01-01',salaryLastReview:'2025-01-01'}]).get('E1').status,'exempt');
+assert.equal(calc([{...emp,salaryNextReview:''}]).get('E1').missing,null);
+assert.equal(calc([emp],[{...project,members:[{employeeId:'OTHER',approvedPoints:3}]}]).get('E1').earned,0);
+assert.equal(calc([emp],[{...project,members:[{employeeId:'E1',approvedPoints:12}]}]).get('E1').missing,0);
+s=calc([{...emp,leavePeriods:[{kind:'maternity',start:'2027-01-01',end:'2027-06-30'}]}]).get('E1');assert(s.target<10);assert(s.missing<7);assert.equal(s.earned,3);
+const p={id:'E1',cycle:{start:'2029-01-01',end:'2031-01-01',nextReview:'2031-01-01',target:10,openedAt:'2029-01-01T00:00:00Z'}};
+s=calc([{...emp,salaryNextReview:'2031-01-01'}],[project],[p]).get('E1');assert.equal(s.earned,0);
+console.log('PASS: earned and missing, no points on approval alone, sample exclusion, employee isolation, exemption, unset cycle, production, leave reduction, new cycle');

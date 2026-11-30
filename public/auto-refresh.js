@@ -1,0 +1,13 @@
+// Read-only refresh of the active workspace. Never submit, approve or send mail here.
+let siteRefreshPending=false,siteRefreshLast=0;
+function siteRefreshBlocked(){return !!(document.hidden||document.querySelector('dialog[open]')||document.querySelector('#fullReportForm')||document.activeElement?.closest('#content input,#content textarea,#content select')||(typeof goalBusy!=='undefined'&&goalBusy)||(typeof hrBusy!=='undefined'&&hrBusy));}
+function siteRefreshNotice(message){let el=document.querySelector('#siteRefreshNotice');if(!message){el?.remove();return;}const host=document.querySelector('#content');if(!host)return;if(!el){el=document.createElement('div');el.id='siteRefreshNotice';el.className='hr-snapshot-status hr-snapshot-warning';el.setAttribute('role','status');host.append(el);}if(el.textContent!==message)el.textContent=message;}
+// Match disclosures by identity, not DOM order (rows can move during refresh).
+function siteDetailEntries(root){const seen=new Map();return [...root.querySelectorAll('details')].map(e=>{const summary=e.querySelector('summary');const base=e.id||e.getAttribute('data-view-key')||summary?.getAttribute('data-i18n-key')||summary?.textContent?.trim()||'details';const n=seen.get(base)||0;seen.set(base,n+1);return [base+'::'+n,e];});}
+function sitePreserveView(renderView){const root=document.querySelector('#content');if(!root)return renderView();const open=new Map(siteDetailEntries(root).map(([key,e])=>[key,e.open])),positions=[document.scrollingElement,...root.querySelectorAll('*')].filter(e=>e&&(e.scrollTop||e.scrollLeft)).map(e=>({element:e,id:e.id,top:e.scrollTop,left:e.scrollLeft}));const result=renderView();for(const [key,e] of siteDetailEntries(root))if(open.has(key))e.open=open.get(key);for(const p of positions){const el=p.element.isConnected?p.element:p.id?document.getElementById(p.id):null;if(el){el.scrollTop=p.top;el.scrollLeft=p.left;}}return result;}
+
+async function siteAutoRefresh(){if(siteRefreshPending||siteRefreshBlocked()||Date.now()-siteRefreshLast<10000)return;siteRefreshPending=true;siteRefreshLast=Date.now();try{if(page==='goals'&&(goalView!=='summary'||goalsOverviewTab==='summary'))await loadGoals({background:true});else if(page==='admin'&&adminTab==='employees')await loadEmployeeMaster({background:true});else if(page==='admin'&&adminTab==='users')await loadSharedUsersAdmin({background:true});else if(page==='employeeEvaluation')await hrLoad({force:false,background:true});}finally{siteRefreshPending=false;}}
+setInterval(siteAutoRefresh,30000);
+window.addEventListener('focus',siteAutoRefresh);
+window.addEventListener('online',()=>{siteRefreshLast=0;siteAutoRefresh();});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)siteAutoRefresh();});

@@ -1,0 +1,13 @@
+const fs=require('fs'),vm=require('vm'),assert=require('node:assert/strict');
+const source=fs.readFileSync('public/search-highlight.js','utf8'),ctx=vm.createContext({});
+vm.runInContext(source.slice(0,source.indexOf('const siteSearchInputs')),ctx);
+const match=(text,q)=>JSON.parse(JSON.stringify(vm.runInContext(`siteSearchMatchOffsets(${JSON.stringify(text)},${JSON.stringify(q)})`,ctx)));
+assert.deepEqual(match('Đánh giá lại và ĐÁNH GIÁ','danh gia'),[[0,8],[16,24]]);
+assert.deepEqual(match('Đánh giá',''),[]);assert.deepEqual(match('Đánh giá','zz'),[]);
+assert.deepEqual(match('通知通知','通知'),[[0,2],[2,4]]);
+assert.deepEqual(match('A <b> [x]','<b>'),[[2,5]]);
+assert.deepEqual(match('a\u0301','a'),[[0,2]]);
+assert.deepEqual(match('😀 đánh','danh'),[[3,7]]);
+assert.ok(source.includes("goalLookup.query"));assert.ok(!source.includes('.innerHTML'));
+for(const id of ['ruleSearch','hrGuideSearch','goalPolicySearch','masterSearch','search','geSearch','hrEvaluationSearch','defectSearch','mailHistorySearch'])assert.ok(source.includes('#'+id));
+console.log('PASS accent/case folding, repeated VI/ZH matches, literal markup, combining marks, emoji offsets, clear query, search scopes; highlighting does not rewrite DOM');
